@@ -1,0 +1,140 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/source-serif-4";
+
+/*
+  TLRI design tokens. Colours are taken from the TLRI logo:
+  navy #113A50 (figure and "TIPS"), orange #DC6E32, lime green #A8CE57.
+  Text colours were checked for at least 4.5:1 contrast.
+*/
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+  --font-serif: "Source Serif 4 Variable", Georgia, "Times New Roman", serif;
+
+  --color-navy-950: #071a26;
+  --color-navy-900: #0b2536;
+  --color-navy-800: #113a50; /* logo navy */
+  --color-navy-700: #1a4d69;
+  --color-navy-600: #2a6385;
+  --color-navy-200: #c4d7e3;
+  --color-navy-100: #e3edf3;
+  --color-navy-50: #f1f6f9;
+
+  --color-ember-700: #a9481a; /* orange for text and buttons */
+  --color-ember-600: #b4531c;
+  --color-ember-500: #dc6e32; /* logo orange, decorative */
+  --color-ember-100: #fbe7da;
+  --color-ember-50: #fdf4ee;
+
+  --color-leaf-700: #4d6a17; /* green for text */
+  --color-leaf-500: #a8ce57; /* logo green, decorative */
+  --color-leaf-100: #eef6dd;
+  --color-leaf-50: #f6faee;
+
+  --color-paper: #fbf8f3; /* warm page background */
+  --color-ink: #1b2733;
+  --color-muted: #4a5867;
+  --color-line: #e6e0d6;
+
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    color: var(--color-ink);
+    background: var(--color-paper);
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: 6rem;
+  }
+  @media (min-width: 1024px) {
+    html { scroll-padding-top: 9rem; }
+  }
+  body {
+    font-family: var(--font-sans);
+    font-feature-settings: "cv11", "ss01";
+    line-height: 1.65;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    color: var(--color-navy-900);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  p { text-wrap: pretty; }
+  :focus-visible {
+    outline: 3px solid var(--color-ember-500);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  ::selection { background: var(--color-leaf-100); color: var(--color-navy-900); }
+}
+
+@layer components {
+  .container-page { width: 100%; max-width: 76rem; margin-inline: auto; padding-inline: 1.25rem; }
+  @media (min-width: 640px) { .container-page { padding-inline: 2rem; } }
+
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-ember-700);
+  }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+    min-height: 2.875rem; padding: 0.7rem 1.35rem; border-radius: 999px;
+    font-weight: 600; font-size: 0.975rem; line-height: 1.2; text-decoration: none;
+    transition: transform 0.25s var(--ease-soft), box-shadow 0.25s var(--ease-soft), background-color 0.2s;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-primary { background: var(--color-navy-800); color: #fff; box-shadow: 0 6px 18px -8px rgb(17 58 80 / 0.6); }
+  .btn-primary:hover { background: var(--color-navy-900); }
+  .btn-accent { background: var(--color-ember-600); color: #fff; box-shadow: 0 6px 18px -8px rgb(180 83 28 / 0.7); }
+  .btn-accent:hover { background: var(--color-ember-700); }
+  .btn-ghost { background: #fff; color: var(--color-navy-800); box-shadow: inset 0 0 0 1.5px var(--color-navy-200); }
+  .btn-ghost:hover { box-shadow: inset 0 0 0 1.5px var(--color-navy-800); }
+
+  .card {
+    background: #fff; border-radius: 1.25rem; border: 1px solid var(--color-line);
+    box-shadow: 0 1px 2px rgb(11 37 54 / 0.04);
+    transition: transform 0.35s var(--ease-soft), box-shadow 0.35s var(--ease-soft), border-color 0.35s;
+  }
+  .card-lift:hover, .card-lift:focus-within {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px -20px rgb(11 37 54 / 0.35);
+    border-color: var(--color-navy-200);
+  }
+
+  /* Long-form text from Markdown (pathways, bios, later blog posts) */
+  .prose-tlri { color: var(--color-ink); max-width: 68ch; }
+  .prose-tlri > * + * { margin-top: 1em; }
+  .prose-tlri h2 { font-size: 1.6rem; margin-top: 1.8em; }
+  .prose-tlri h3 { font-size: 1.25rem; margin-top: 1.6em; }
+  .prose-tlri ul { list-style: none; padding-left: 0; }
+  .prose-tlri li { position: relative; padding-left: 1.5rem; margin-top: 0.45em; }
+  .prose-tlri li::before {
+    content: ""; position: absolute; left: 0.2rem; top: 0.7em; width: 0.5rem; height: 0.5rem;
+    border-radius: 999px; background: var(--color-leaf-500);
+  }
+  .prose-tlri a { color: var(--color-navy-700); text-decoration: underline; text-underline-offset: 3px; }
+  .prose-tlri strong { color: var(--color-navy-900); }
+}
+
+/* Scroll reveal: elements are hidden only when JavaScript has confirmed motion is allowed. */
+.motion-ok [data-reveal] { opacity: 0; transform: translateY(18px); }
+
+/* Reduced motion: switch everything off (CLAUDE.md rule 8, PRD F10). */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  [data-reveal] { opacity: 1 !important; transform: none !important; }
+  .btn:hover, .card-lift:hover, .card-lift:focus-within { transform: none !important; }
+}

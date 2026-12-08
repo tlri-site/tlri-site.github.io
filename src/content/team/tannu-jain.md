@@ -1,0 +1,8 @@
+---
+name: Tannu Jain
+role: Trainer and Core Team member
+photo: ../../assets/team/tannu-jain.jpg
+photoAlt: Portrait of Tannu Jain
+order: 1
+---
+Tannu knows how hard it can be to keep up with frameworks, pedagogies and curriculum changes while still building real understanding in class. Her mission is to make complex academic ideas simple, doable and teacher-friendly. She is a certified concept-based curriculum and instruction (CBCI) trainer and an experienced IB PYP educator. Through workshops, instructional design and hands-on training, she helps schools move from covering the curriculum to conceptual clarity, one clear step at a time.

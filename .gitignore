@@ -1,0 +1,21 @@
+# build output
+dist/
+.astro/
+
+# dependencies
+node_modules/
+
+# editor and tool files
+.codemap/
+.vscode/
+.claude/settings.local.json
+*.log
+.DS_Store
+Thumbs.db
+
+# Drafts never go into this public repository (CLAUDE.md rule 2).
+# Webinar summaries and other drafts wait here until Madan approves them.
+drafts/
+
+# Playwright screenshots and snapshots (local checks only)
+.playwright-mcp/

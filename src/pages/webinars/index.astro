@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import site from '../../data/site.json';
+
+const playlists = site.themePlaylists as Record<string, string>;
+---
+
+<BaseLayout title="Webinars" description="Free professional learning recordings for teachers, in six themes: curriculum, teaching and learning, assessment, technology, wellbeing and self-development.">
+  <PageHeader
+    eyebrow="Webinars"
+    title="Free recordings for teachers"
+    intro="Professional learning sessions for Early Years to Secondary teachers, in six themes. Each recording is getting its own page here, with a summary and key takeaways. Until then, watch them on YouTube."
+  />
+  <section class="container-page py-16" aria-labelledby="themes-h">
+    <h2 id="themes-h" class="text-3xl" data-reveal>Browse by theme</h2>
+    <ul class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3" data-reveal-group>
+      {
+        site.themes.map((t, i) => (
+          <li data-reveal>
+            <a href={`https://www.youtube.com/playlist?list=${playlists[t]}`} target="_blank" rel="noopener" class="card card-lift relative flex h-full flex-col overflow-hidden p-7">
+              <span aria-hidden="true" class:list={['absolute inset-x-0 top-0 h-1.5', ['bg-navy-700', 'bg-ember-500', 'bg-leaf-500'][i % 3]]} />
+              <span class="font-serif text-2xl font-semibold text-navy-900">{t}</span>
+              <span class="mt-auto pt-6 text-sm font-semibold text-navy-700">Watch the playlist on YouTube →</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+</BaseLayout>

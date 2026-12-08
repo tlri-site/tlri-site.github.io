@@ -1,0 +1,62 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/brand/tlri-logo.png';
+import site from '../data/site.json';
+import SocialButtons from './SocialButtons.astro';
+
+const year = new Date().getFullYear();
+const explore = [
+  { href: '/resources/', label: 'Resource library' },
+  { href: '/webinars/', label: 'Webinars' },
+  { href: '/blog/', label: 'Blog: The Learning Loop' },
+  { href: '/events/', label: 'Events' },
+  { href: '/search/', label: 'Search' },
+];
+const tlri = [
+  { href: '/work-with-us/', label: 'Work With Us' },
+  { href: '/about/', label: 'About' },
+  { href: '/contact/', label: 'Contact' },
+  { href: '/privacy/', label: 'Privacy' },
+];
+---
+
+<footer class="mt-24 bg-navy-900 text-navy-100" data-pagefind-ignore>
+  <div class="h-1.5 w-full bg-[linear-gradient(90deg,var(--color-navy-700)_0_33%,var(--color-ember-500)_33%_66%,var(--color-leaf-500)_66%)]"></div>
+  <div class="container-page grid gap-12 py-16 md:grid-cols-12">
+    <div class="md:col-span-5">
+      <a href="/" class="inline-block rounded-2xl bg-white px-4 py-3" aria-label="TLRI home">
+        <Image src={logo} alt="TIPS Learning and Research Institute" width={464} height={112} class="h-11 w-auto" />
+      </a>
+      <p class="mt-6 font-serif text-2xl leading-snug text-white">{site.tagline}</p>
+      <p class="mt-3 max-w-sm text-[0.95rem] text-navy-200">
+        The teacher training wing of The Indian Public School. Free resources and recordings for teachers in every school.
+      </p>
+      <div class="mt-6"><SocialButtons dark /></div>
+    </div>
+
+    <nav aria-label="Curricula" class="md:col-span-2">
+      <h2 class="font-sans text-sm font-semibold uppercase tracking-[0.12em] text-leaf-500">Curricula</h2>
+      <ul class="mt-4 space-y-2.5">
+        {site.curricula.map((c) => <li><a class="hover:text-white" href={`/${c.slug}/`}>{c.name}</a></li>)}
+      </ul>
+    </nav>
+    <nav aria-label="Explore" class="md:col-span-3">
+      <h2 class="font-sans text-sm font-semibold uppercase tracking-[0.12em] text-leaf-500">Explore</h2>
+      <ul class="mt-4 space-y-2.5">
+        {explore.map((l) => <li><a class="hover:text-white" href={l.href}>{l.label}</a></li>)}
+      </ul>
+    </nav>
+    <nav aria-label="TLRI" class="md:col-span-2">
+      <h2 class="font-sans text-sm font-semibold uppercase tracking-[0.12em] text-leaf-500">TLRI</h2>
+      <ul class="mt-4 space-y-2.5">
+        {tlri.map((l) => <li><a class="hover:text-white" href={l.href}>{l.label}</a></li>)}
+      </ul>
+    </nav>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="container-page flex flex-col gap-2 py-6 text-sm text-navy-200 sm:flex-row sm:items-center sm:justify-between">
+      <p>{site.addressShort} · <a class="underline underline-offset-2 hover:text-white" href={`mailto:${site.email}`}>{site.email}</a></p>
+      <p>© {year} {site.name}</p>
+    </div>
+  </div>
+</footer>

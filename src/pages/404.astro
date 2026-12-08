@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import site from '../data/site.json';
+---
+
+<BaseLayout title="Page not found" noindex>
+  <section class="container-page py-24 text-center">
+    <p class="eyebrow">Page not found</p>
+    <h1 class="mt-3 text-4xl sm:text-5xl">We could not find that page</h1>
+    <p class="mx-auto mt-5 max-w-xl text-lg text-muted">It may have moved. Pick your curriculum, or search the site.</p>
+    <ul class="mt-8 flex flex-wrap justify-center gap-2">
+      {site.curricula.map((c) => <li><a href={`/${c.slug}/`} class="btn btn-ghost !min-h-10 !py-2 text-sm">{c.name}</a></li>)}
+    </ul>
+    <div class="mt-8 flex justify-center gap-3">
+      <a href="/" class="btn btn-primary">Go to the home page</a>
+      <a href="/search/" class="btn btn-ghost">Search</a>
+    </div>
+  </section>
+</BaseLayout>

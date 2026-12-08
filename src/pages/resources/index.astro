@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import site from '../../data/site.json';
+---
+
+<BaseLayout title="Resource library" description="Free lesson plans, activities, ideas, task sheets, templates and rubrics for teachers. Free to use in your classroom.">
+  <PageHeader
+    eyebrow="Resource library"
+    title="Free resources for your classroom"
+    intro="Lesson plans, activities, ideas, task sheets, templates and rubrics. Every item is checked and approved by the TLRI team, and every download is free."
+  />
+  <section class="container-page py-16">
+    <div class="card p-8" data-reveal>
+      <h2 class="text-2xl">The first resources are being added</h2>
+      <p class="mt-3 max-w-2xl text-muted">Pick your curriculum to see what is ready, or share your own lesson plan or activity with other teachers.</p>
+      <ul class="mt-6 flex flex-wrap gap-2">
+        {site.curricula.map((c) => <li><a href={`/${c.slug}/`} class="btn btn-ghost !min-h-10 !py-2 text-sm">{c.name}</a></li>)}
+      </ul>
+      <a href="/contact/" class="btn btn-primary mt-8">Share a resource</a>
+    </div>
+  </section>
+</BaseLayout>

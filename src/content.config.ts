@@ -1,0 +1,120 @@
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+import site from './data/site.json';
+
+// Shared tags (PRD section 7). The lists live in src/data/site.json.
+const curriculum = z.enum(['CBSE', 'Cambridge', 'IB PYP', 'Early Years', 'General']);
+const theme = z.enum(site.themes as [string, ...string[]]);
+const allStages = site.curricula.flatMap((c) => c.stages);
+const stage = z.enum(allStages as [string, ...string[]]);
+const subject = z.enum(site.subjects as [string, ...string[]]);
+const resourceType = z.enum(site.resourceTypes as [string, ...string[]]);
+
+const resources = defineCollection({
+  loader: glob({ base: './src/content/resources', pattern: '**/[^_]*.md' }),
+  schema: z.object({
+    title: z.string(),
+    type: resourceType,
+    description: z.string(),
+    learningObjective: z.string(),
+    curriculum: z.array(curriculum).min(1),
+    stage: z.array(stage).default([]),
+    subject: z.array(subject).min(1),
+    timeNeeded: z.string(),
+    howToUse: z.string(),
+    // Path inside public/, for example /files/my-resource.pdf. The build fails if the file is missing.
+    file: z.string().startsWith('/files/'),
+    editableFile: z.string().startsWith('/files/').optional(),
+    previewImage: z.string(),
+    contributor: z.string(),
+    approvedBy: z.string().min(1, 'Only approved resources are published.'),
+    dateAdded: z.coerce.date(),
+    relatedWebinar: z.string().optional(),
+    relatedBlog: z.string().optional(),
+  }),
+});
+
+const webinars = defineCollection({
+  loader: glob({ base: './src/content/webinars', pattern: '**/[^_]*.md' }),
+  schema: z.object({
+    title: z.string(),
+    date: z.coerce.date(),
+    youtubeId: z.string().regex(/^[\w-]{11}$/),
+    theme,
+    series: z.string().optional(),
+    curriculum: z.array(curriculum).min(1),
+    speakers: z.array(z.string()).default([]),
+    summary: z.string(),
+    takeaways: z.array(z.string()).length(3),
+    relatedResources: z.array(z.string()).default([]),
+  }),
+});
+
+const blog = defineCollection({
+  loader: glob({ base: './src/content/blog', pattern: '**/[^_]*.md' }),
+  schema: z.object({
+    title: z.string(),
+    // The slug is the last part of the old address and must never change.
+    slug: z.string(),
+    date: z.coerce.date(),
+    author: z.string(),
+    authorRole: z.string().default(''),
+    audience: z.array(z.enum(['educators', 'parents', 'students'])).min(1),
+    curriculum: z.array(curriculum).default([]),
+    theme: z.array(theme).default([]),
+    coverImage: z.string().optional(),
+    coverAlt: z.string().optional(),
+    summary: z.string(),
+  }),
+});
+
+const events = defineCollection({
+  loader: glob({ base: './src/content/events', pattern: '**/[^_]*.md' }),
+  schema: z.object({
+    title: z.string(),
+    series: z.enum(['The Learning Edge', 'Educator Masterclasses', 'Training Nexus', 'Other']),
+    // Write it with the IST offset, for example 2027-01-16T18:00:00+05:30
+    startDateTime: z.string().regex(/\+05:30$/, 'Write the time in IST with +05:30 at the end.'),
+    mode: z.enum(['Online', 'Onsite', 'Online and onsite']),
+    speakers: z.array(z.string()).default([]),
+    registrationLink: z.url().optional(),
+    recordingLink: z.url().optional(),
+  }),
+});
+
+const offerings = defineCollection({
+  loader: glob({ base: './src/content/offerings', pattern: '**/[^_]*.md' }),
+  schema: z.object({
+    kind: z.enum(['course', 'partnership', 'pathway']),
+    title: z.string(),
+    anchor: z.string().regex(/^[a-z0-9-]+$/),
+    order: z.number(),
+    summary: z.string(),
+    audience: z.array(z.string()).default([]),
+    outcomes: z.array(z.string()).default([]),
+    mode: z.string().optional(),
+    duration: z.string().optional(),
+    certificate: z.string().optional(),
+    trainer: z.string().optional(),
+    includes: z.array(z.string()).default([]),
+    // A pathway with no content yet shows "Details on request".
+    detailsOnRequest: z.boolean().default(false),
+  }),
+});
+
+const team = defineCollection({
+  loader: glob({ base: './src/content/team', pattern: '**/[^_]*.md' }),
+  schema: ({ image }) =>
+    z.object({
+      name: z.string(),
+      role: z.string(),
+      photo: image(),
+      photoAlt: z.string(),
+      link: z.url().optional(),
+      founder: z.boolean().default(false),
+      order: z.number(),
+    }),
+});
+
+export const collections = { resources, webinars, blog, events, offerings, team };

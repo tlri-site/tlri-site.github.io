@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+---
+
+<BaseLayout title="Search" description="Search TLRI resources, recordings, blogs and pages.">
+  <PageHeader eyebrow="Search" title="Find what you need" intro="Search resources, recordings, blogs and pages." />
+  <section class="container-page py-12" data-pagefind-ignore>
+    <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+    <div id="search" class="tlri-search"></div>
+    <noscript><p class="mt-4 text-muted">Search needs JavaScript. You can browse by curriculum from the menu instead.</p></noscript>
+  </section>
+  <script is:inline src="/pagefind/pagefind-ui.js"></script>
+  <script is:inline>
+    (function () {
+      function start() {
+        var el = document.getElementById('search');
+        if (!el || el.dataset.ready || typeof PagefindUI === 'undefined') return;
+        el.dataset.ready = '1';
+        new PagefindUI({ element: '#search', showSubResults: true, resetStyles: false });
+        var q = new URLSearchParams(location.search).get('q');
+        if (q) {
+          var input = el.querySelector('input');
+          if (input) { input.value = q; input.dispatchEvent(new Event('input', { bubbles: true })); }
+        }
+      }
+      start();
+      document.addEventListener('astro:page-load', start);
+    })();
+  </script>
+</BaseLayout>
+
+<style is:global>
+  .tlri-search {
+    --pagefind-ui-scale: 1;
+    --pagefind-ui-primary: #113a50;
+    --pagefind-ui-text: #1b2733;
+    --pagefind-ui-background: #ffffff;
+    --pagefind-ui-border: #e6e0d6;
+    --pagefind-ui-tag: #f1f6f9;
+    --pagefind-ui-border-radius: 14px;
+    --pagefind-ui-font: "Inter Variable", system-ui, sans-serif;
+  }
+</style>

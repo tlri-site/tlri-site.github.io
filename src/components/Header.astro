@@ -1,0 +1,120 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/brand/tlri-logo.png';
+import site from '../data/site.json';
+
+const path = Astro.url.pathname;
+const main = [
+  { href: '/webinars/', label: 'Webinars' },
+  { href: '/blog/', label: 'Blog' },
+  { href: '/events/', label: 'Events' },
+  { href: '/work-with-us/', label: 'Work With Us' },
+  { href: '/about/', label: 'About' },
+];
+const curricula = site.curricula.map((c) => ({ href: `/${c.slug}/`, label: c.name }));
+const isActive = (href: string) => path === href || (href !== '/' && path.startsWith(href));
+---
+
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/85 border-b border-line">
+  <div class="container-page flex h-[4.5rem] items-center gap-3 lg:h-20">
+    <a href="/" class="mr-auto shrink-0 rounded-lg" aria-label="TLRI home">
+      <Image src={logo} alt="TIPS Learning and Research Institute" width={464} height={112} class="h-10 w-auto lg:h-14" loading="eager" fetchpriority="high" />
+    </a>
+
+    <nav aria-label="Main" class="hidden lg:block">
+      <ul class="flex items-center gap-1">
+        {
+          main.map((item) => (
+            <li>
+              <a
+                href={item.href}
+                class:list={[
+                  'rounded-full px-3.5 py-2 text-[0.95rem] font-medium transition-colors',
+                  isActive(item.href) ? 'bg-navy-50 text-navy-800' : 'text-ink hover:bg-navy-50 hover:text-navy-800',
+                ]}
+                aria-current={isActive(item.href) ? 'page' : undefined}>{item.label}</a
+              >
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <a href="/search/" class="hidden lg:inline-flex h-11 w-11 items-center justify-center rounded-full text-navy-800 hover:bg-navy-50" aria-label="Search the site">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+    </a>
+
+    <a href="/work-with-us/#enquire" class="btn btn-accent !min-h-11 !px-4 text-sm lg:!px-5">Enquire</a>
+
+    <button
+      type="button"
+      class="lg:hidden inline-flex h-11 w-11 items-center justify-center rounded-full text-navy-800 hover:bg-navy-50"
+      aria-expanded="false"
+      aria-controls="mobile-menu"
+      data-menu-toggle>
+      <span class="sr-only">Menu</span>
+      <svg data-icon-open aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      <svg data-icon-close class="hidden" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+    </button>
+  </div>
+
+  <!-- Curriculum strip: curriculum first, always one click away on larger screens -->
+  <div class="hidden lg:block border-t border-line bg-paper/70">
+    <nav aria-label="Curricula" class="container-page flex h-11 items-center gap-1 text-sm">
+      <span class="mr-2 font-semibold text-muted">Choose your curriculum</span>
+      {
+        curricula.map((c) => (
+          <a
+            href={c.href}
+            class:list={[
+              'rounded-full px-3 py-1 font-medium transition-colors',
+              isActive(c.href) ? 'bg-navy-800 text-white' : 'text-navy-800 hover:bg-navy-100',
+            ]}
+            aria-current={isActive(c.href) ? 'page' : undefined}>
+            {c.label}
+          </a>
+        ))
+      }
+    </nav>
+  </div>
+
+  <!-- Phone menu -->
+  <div id="mobile-menu" class="lg:hidden hidden border-t border-line bg-white max-h-[calc(100dvh-4.5rem)] overflow-y-auto" data-menu-panel>
+    <div class="container-page py-5">
+      <form action="/search/" method="get" role="search" class="mb-5">
+        <label for="m-search" class="sr-only">Search the site</label>
+        <input
+          id="m-search"
+          name="q"
+          type="search"
+          placeholder="Search resources, recordings, blogs"
+          class="w-full rounded-full border border-line bg-paper px-5 py-3 text-base outline-none focus:border-navy-600"
+        />
+      </form>
+      <p class="eyebrow mb-2">Choose your curriculum</p>
+      <ul class="grid grid-cols-2 gap-2 mb-6">
+        {
+          curricula.map((c, i) => (
+            <li class={i === curricula.length - 1 ? "col-span-2" : undefined}>
+              <a href={c.href} class="flex min-h-12 items-center rounded-xl bg-navy-50 px-4 font-semibold text-navy-800">
+                {c.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <ul class="divide-y divide-line border-y border-line">
+        {
+          [{ href: '/', label: 'Home' }, ...main, { href: '/contact/', label: 'Contact' }].map((item) => (
+            <li>
+              <a href={item.href} class="flex min-h-13 items-center justify-between py-3 text-lg font-medium text-ink">
+                {item.label}
+                <span aria-hidden="true" class="text-muted">→</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </div>
+</header>

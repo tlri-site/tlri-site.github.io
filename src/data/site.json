@@ -1,0 +1,116 @@
+{
+  "name": "TIPS Learning and Research Institute",
+  "shortName": "TLRI",
+  "tagline": "Empowering educators, Transforming learning",
+  "description": "Free lesson plans, activities, ideas and recordings for CBSE, Cambridge, IB PYP and Early Years teachers, from the teacher training wing of The Indian Public School, Erode.",
+  "headline": {
+    "value": 400,
+    "suffix": "+",
+    "label": "teachers trained thrice a year"
+  },
+  "email": "tlri@tipse.info",
+  "address": [
+    "TIPS Learning and Research Institute",
+    "The Indian Public School",
+    "Senapathypalayam, Chennimalai Road",
+    "Goundachipalayam Post",
+    "Erode 638112, Tamil Nadu"
+  ],
+  "addressShort": "The Indian Public School, Erode, Tamil Nadu",
+  "motto": "Dive, Strive, Thrive",
+  "social": {
+    "youtube": "https://www.youtube.com/@TipsLearningResearchInstitute",
+    "whatsappCommunity": "https://chat.whatsapp.com/IHNJFEXaA9SHntegZDmnss",
+    "linkedin": ""
+  },
+  "curricula": [
+    {
+      "slug": "cbse",
+      "name": "CBSE",
+      "tag": "CBSE",
+      "blurb": "Classes 1 to 12",
+      "stages": ["Primary (Classes 1 to 5)", "Middle (6 to 8)", "Secondary (9 and 10)", "Senior Secondary (11 and 12)"],
+      "pathway": "cbse-pathway",
+      "intro": "Practical lesson plans, activities and ideas for CBSE teachers from Class 1 to Class 12. They are shaped by more than 20 years as a CBSE school and are in step with NEP 2020 and NCF 2023."
+    },
+    {
+      "slug": "cambridge",
+      "name": "Cambridge",
+      "tag": "Cambridge",
+      "blurb": "Primary to A Level",
+      "stages": ["Primary", "Lower Secondary", "IGCSE", "AS and A Level"],
+      "pathway": "cambridge-pathway",
+      "intro": "Resources for Cambridge Primary, Lower Secondary, IGCSE and AS and A Level teachers, shared by educators who teach the programme every day."
+    },
+    {
+      "slug": "ib-pyp",
+      "name": "IB PYP",
+      "tag": "IB PYP",
+      "blurb": "Inquiry, concepts, agency",
+      "stages": ["Early Years (PYP)", "Primary Years"],
+      "pathway": "ib-pyp-pathway",
+      "intro": "Inquiry, concepts and student agency, made practical. Planners, provocations and classroom ideas for PYP teachers in the Early Years and Primary Years."
+    },
+    {
+      "slug": "early-years",
+      "name": "Early Years",
+      "tag": "Early Years",
+      "blurb": "Nursery and Kindergarten",
+      "stages": ["Nursery", "Kindergarten"],
+      "pathway": "early-years-pathway",
+      "intro": "Play, routines and hands-on learning for Nursery and Kindergarten. Ideas you can use with young children the very next morning."
+    },
+    {
+      "slug": "every-educator",
+      "name": "For Every Educator",
+      "tag": "General",
+      "blurb": "Ideas for any curriculum",
+      "stages": [],
+      "pathway": "courses",
+      "intro": "Ideas that work in any classroom and any curriculum, grouped by the six themes of our free recordings."
+    }
+  ],
+  "themes": [
+    "Curriculum and Teaching",
+    "Teaching and Learning",
+    "Assessment",
+    "Technology",
+    "Inclusivity and Wellbeing",
+    "Self-Development"
+  ],
+  "themePlaylists": {
+    "Curriculum and Teaching": "PLnsqgPnYadCIhQINJwZs_dzf65tmZxeru",
+    "Teaching and Learning": "PLnsqgPnYadCLRp2DmHs77ZTxYMHUjaOE2",
+    "Assessment": "PLnsqgPnYadCId-Byaub84S36Oeq3evImy",
+    "Technology": "PLnsqgPnYadCLyLyFd2oYR9tCPfW0xzeSs",
+    "Inclusivity and Wellbeing": "PLnsqgPnYadCIg3TziduTQByTMC7C0tyY4",
+    "Self-Development": "PLnsqgPnYadCK3WzfiUYeZwe2pdccpxv-A"
+  },
+  "resourceTypes":["Lesson plan", "Activity", "Idea", "Task sheet", "Template", "Rubric"],
+  "subjects": [
+    "English",
+    "Hindi",
+    "Tamil",
+    "French",
+    "Mathematics",
+    "Science",
+    "Physics",
+    "Chemistry",
+    "Biology",
+    "Social Science",
+    "History",
+    "Geography",
+    "Economics",
+    "Business Studies",
+    "Accountancy",
+    "Computer Science",
+    "Art and Design",
+    "Music",
+    "Physical Education",
+    "Early Literacy",
+    "Early Numeracy",
+    "Transdisciplinary",
+    "Wellbeing",
+    "Cross-curricular"
+  ]
+}

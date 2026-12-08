@@ -1,0 +1,239 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import SocialButtons from '../components/SocialButtons.astro';
+import site from '../data/site.json';
+
+const all = (await getCollection('offerings')).sort((a, b) => a.data.order - b.data.order);
+const courses = all.filter((o) => o.data.kind === 'course');
+const partnerships = all.filter((o) => o.data.kind === 'partnership');
+const pathways = await Promise.all(
+  all.filter((o) => o.data.kind === 'pathway').map(async (o) => ({ ...o, Content: (await render(o)).Content })),
+);
+const mail = `mailto:${site.email}?subject=${encodeURIComponent('Enquiry from the TLRI website')}`;
+---
+
+<BaseLayout
+  title="Work With Us"
+  description="Certified courses for educators, term, annual and customised partnerships for schools, and training pathways for CBSE, IB PYP, Cambridge and Early Years.">
+  <PageHeader
+    eyebrow="Work with us"
+    title="Training that changes what happens in class"
+    intro="Practical, certified professional learning for individual teachers and for whole schools, online or onsite.">
+    <div class="mt-9 grid max-w-2xl gap-3 sm:grid-cols-2">
+      <a href="#courses" class="card card-lift p-5">
+        <span class="block font-serif text-xl font-semibold text-navy-900">I am an educator</span>
+        <span class="mt-1 block text-[0.95rem] text-muted">Courses and certificates →</span>
+      </a>
+      <a href="#partnerships" class="card card-lift p-5">
+        <span class="block font-serif text-xl font-semibold text-navy-900">I lead a school</span>
+        <span class="mt-1 block text-[0.95rem] text-muted">Partnerships and pathways →</span>
+      </a>
+    </div>
+  </PageHeader>
+
+  <!-- Courses -->
+  <section id="courses" class="container-page py-20" aria-labelledby="courses-h">
+    <div class="max-w-2xl" data-reveal>
+      <p class="eyebrow">For educators</p>
+      <h2 id="courses-h" class="mt-3 text-3xl sm:text-4xl">Courses</h2>
+      <p class="mt-4 text-lg text-muted">Short, high-impact courses with practical classroom tools. Open a course to see who it is for and what you will gain.</p>
+    </div>
+    <div class="mt-10 space-y-4" data-reveal-group>
+      {
+        courses.map((c) => (
+          <details id={c.data.anchor} class="card group open:shadow-lg open:border-navy-200" data-reveal data-hash-target>
+            <summary class="flex cursor-pointer list-none items-start gap-5 p-6 sm:p-7 [&::-webkit-details-marker]:hidden">
+              <div class="flex-1">
+                <h3 class="text-2xl">{c.data.title}</h3>
+                <p class="mt-2 text-muted">{c.data.summary}</p>
+                <p class="mt-3 flex flex-wrap gap-2 text-sm">
+                  {c.data.duration && <span class="rounded-full bg-navy-50 px-3 py-1 font-medium text-navy-800">{c.data.duration}</span>}
+                  {c.data.trainer && <span class="rounded-full bg-leaf-50 px-3 py-1 font-medium text-leaf-700">Led by {c.data.trainer}</span>}
+                </p>
+              </div>
+              <span aria-hidden="true" class="mt-1 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-navy-800 text-white transition-transform duration-300 group-open:rotate-45">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14" /></svg>
+              </span>
+            </summary>
+            <div class="grid gap-8 border-t border-line px-6 pb-7 pt-6 sm:px-7 md:grid-cols-2">
+              <div>
+                <h4 class="font-sans text-sm font-semibold uppercase tracking-[0.12em] text-ember-700">Who it is for</h4>
+                <ul class="prose-tlri mt-3">{c.data.audience.map((a) => <li>{a}</li>)}</ul>
+              </div>
+              <div>
+                <h4 class="font-sans text-sm font-semibold uppercase tracking-[0.12em] text-ember-700">What you will gain</h4>
+                <ul class="prose-tlri mt-3">{c.data.outcomes.map((o) => <li>{o}</li>)}</ul>
+              </div>
+              <dl class="grid gap-4 rounded-2xl bg-paper p-5 text-[0.95rem] sm:grid-cols-3 md:col-span-2">
+                <div><dt class="font-semibold text-navy-900">Duration</dt><dd class="mt-1 text-muted">{c.data.duration}</dd></div>
+                <div><dt class="font-semibold text-navy-900">Mode</dt><dd class="mt-1 text-muted">{c.data.mode}</dd></div>
+                <div><dt class="font-semibold text-navy-900">Certificate</dt><dd class="mt-1 text-muted">{c.data.certificate}</dd></div>
+              </dl>
+              <div class="md:col-span-2 flex flex-wrap gap-3">
+                <a href="#enquire" class="btn btn-accent">Ask about this course</a>
+                <a href={`#${c.data.anchor}`} class="btn btn-ghost" data-copy-link>Copy link</a>
+              </div>
+            </div>
+          </details>
+        ))
+      }
+    </div>
+
+    <div id="certificate" class="mt-10 flex flex-col gap-5 rounded-[1.5rem] bg-navy-800 p-7 text-white sm:flex-row sm:items-center sm:p-9" data-reveal>
+      <span aria-hidden="true" class="inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-leaf-500 text-navy-900">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6" /><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7" /></svg>
+      </span>
+      <div>
+        <h3 class="text-2xl text-white">TLRI Professional Learning Certificate</h3>
+        <p class="mt-1 text-navy-100">Every course ends with a certificate endorsed by TIPS Learning and Research Institute and The Indian Public School.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partnerships -->
+  <section id="partnerships" class="border-y border-line bg-white py-20" aria-labelledby="partnerships-h">
+    <div class="container-page">
+      <div class="max-w-2xl" data-reveal>
+        <p class="eyebrow">For schools</p>
+        <h2 id="partnerships-h" class="mt-3 text-3xl sm:text-4xl">Partnerships</h2>
+        <p class="mt-4 text-lg text-muted">Choose the partnership that fits your school's needs and calendar.</p>
+      </div>
+      <ul class="mt-10 grid gap-5 md:grid-cols-3" data-reveal-group>
+        {
+          partnerships.map((p, i) => (
+            <li id={p.data.anchor} data-reveal class="card card-lift relative flex flex-col overflow-hidden p-7">
+              <span aria-hidden="true" class:list={['absolute inset-x-0 top-0 h-1.5', ['bg-navy-700', 'bg-ember-500', 'bg-leaf-500'][i % 3]]} />
+              <h3 class="text-2xl">{p.data.title}</h3>
+              {p.data.duration && <p class="mt-2 font-semibold text-ember-700">{p.data.duration}</p>}
+              <p class="mt-3 text-muted">{p.data.summary}</p>
+              <ul class="prose-tlri mt-5 text-[0.95rem]">{p.data.includes.map((x) => <li>{x}</li>)}</ul>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <!-- Pathways -->
+  <section id="pathways" class="container-page py-20" aria-labelledby="pathways-h">
+    <div class="max-w-2xl" data-reveal>
+      <p class="eyebrow">Training pathways</p>
+      <h2 id="pathways-h" class="mt-3 text-3xl sm:text-4xl">A pathway for your curriculum</h2>
+    </div>
+    <div class="mt-8" data-tabs>
+      <div role="tablist" aria-label="Training pathways" class="hidden flex-wrap gap-2 [.tabs-ready_&]:flex">
+        {
+          pathways.map((p, i) => (
+            <button
+              type="button"
+              role="tab"
+              id={`tab-${p.data.anchor}`}
+              aria-controls={p.data.anchor}
+              aria-selected={i === 0 ? 'true' : 'false'}
+              tabindex={i === 0 ? 0 : -1}
+              class="min-h-11 rounded-full px-5 py-2 font-semibold text-navy-800 ring-1 ring-line transition-colors aria-selected:bg-navy-800 aria-selected:text-white aria-selected:ring-navy-800 hover:ring-navy-200">
+              {p.data.title}
+            </button>
+          ))
+        }
+      </div>
+      {
+        pathways.map((p) => (
+          <div id={p.data.anchor} role="tabpanel" aria-labelledby={`tab-${p.data.anchor}`} class="card mt-6 p-7 sm:p-9" data-tab-panel data-hash-target>
+            <h3 class="text-2xl">{p.data.title} pathway</h3>
+            <p class="mt-3 max-w-3xl text-lg text-muted">{p.data.summary}</p>
+            {p.data.detailsOnRequest ? (
+              <div class="mt-6 flex flex-col gap-4 rounded-2xl bg-paper p-6 sm:flex-row sm:items-center sm:justify-between">
+                <p class="font-serif text-xl font-semibold text-navy-900">Details on request</p>
+                <a href="#enquire" class="btn btn-accent">Enquire</a>
+              </div>
+            ) : (
+              <div class="prose-tlri mt-2">
+                <p.Content />
+              </div>
+            )}
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- Enquiry -->
+  <section id="enquire" class="container-page" aria-labelledby="enquire-h">
+    <div class="relative overflow-hidden rounded-[1.75rem] bg-navy-900 px-6 py-14 text-center text-white sm:px-12" data-reveal>
+      <div aria-hidden="true" class="absolute -left-16 -top-16 h-48 w-48 rounded-full bg-ember-500/25 blur-2xl"></div>
+      <div aria-hidden="true" class="absolute -bottom-20 -right-10 h-56 w-56 rounded-full bg-leaf-500/20 blur-2xl"></div>
+      <h2 id="enquire-h" class="relative text-3xl text-white sm:text-4xl">Tell us what you need</h2>
+      <p class="relative mx-auto mt-4 max-w-xl text-lg text-navy-100">Write to us about a course, a partnership or a training pathway.</p>
+      <div class="relative mt-8 flex flex-wrap justify-center gap-3">
+        <a href={mail} class="btn bg-white text-navy-900 hover:bg-navy-50">Email {site.email}</a>
+      </div>
+      <div class="relative mt-6 flex justify-center"><SocialButtons dark labels /></div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  // Tabs for pathways, opening a course from a shared link, and copying a link.
+  document.addEventListener('astro:page-load', () => {
+    const tabsRoot = document.querySelector<HTMLElement>('[data-tabs]');
+    if (tabsRoot) {
+      tabsRoot.classList.add('tabs-ready');
+      const tabs = Array.from(tabsRoot.querySelectorAll<HTMLButtonElement>('[role="tab"]'));
+      const panels = Array.from(tabsRoot.querySelectorAll<HTMLElement>('[data-tab-panel]'));
+      const select = (id: string, focus = false) => {
+        tabs.forEach((t) => {
+          const on = t.getAttribute('aria-controls') === id;
+          t.setAttribute('aria-selected', String(on));
+          t.tabIndex = on ? 0 : -1;
+          if (on && focus) t.focus();
+        });
+        panels.forEach((p) => (p.hidden = p.id !== id));
+      };
+      tabs.forEach((t, i) => {
+        t.addEventListener('click', () => {
+          const id = t.getAttribute('aria-controls')!;
+          select(id);
+          history.replaceState(null, '', `#${id}`);
+        });
+        t.addEventListener('keydown', (e) => {
+          const dir = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+          if (!dir) return;
+          e.preventDefault();
+          select(tabs[(i + dir + tabs.length) % tabs.length].getAttribute('aria-controls')!, true);
+        });
+      });
+      select(tabs[0].getAttribute('aria-controls')!);
+    }
+
+    const openFromHash = () => {
+      const id = decodeURIComponent(location.hash.slice(1));
+      if (!id) return;
+      const el = document.getElementById(id);
+      if (!el) return;
+      // A link can point at a course, a pathway, or a heading inside a pathway (for example from search).
+      const panel = el.closest<HTMLElement>('[data-tab-panel]');
+      if (panel) document.querySelector<HTMLButtonElement>(`[aria-controls="${panel.id}"]`)?.click();
+      const details = el.closest('details');
+      if (details) details.open = true;
+      if (panel || details) el.scrollIntoView({ block: 'start' });
+    };
+    openFromHash();
+    window.addEventListener('hashchange', openFromHash);
+
+    document.querySelectorAll<HTMLAnchorElement>('[data-copy-link]').forEach((a) => {
+      a.addEventListener('click', async (e) => {
+        e.preventDefault();
+        const url = new URL(a.getAttribute('href')!, location.href).href;
+        try {
+          await navigator.clipboard.writeText(url);
+          a.textContent = 'Link copied';
+        } catch {
+          location.hash = a.getAttribute('href')!;
+        }
+      });
+    });
+  });
+</script>

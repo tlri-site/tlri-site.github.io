@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import SocialButtons from '../components/SocialButtons.astro';
+import site from '../data/site.json';
+---
+
+<BaseLayout title="Contact" description="Contact TIPS Learning and Research Institute: address, email and community links.">
+  <PageHeader eyebrow="Contact" title="We would love to hear from you" intro="Write to us about training, partnerships or sharing a resource with other teachers." />
+
+  <section class="container-page grid gap-6 py-20 md:grid-cols-2" data-reveal-group>
+    <div class="card p-8" data-reveal>
+      <h2 class="text-2xl">Email</h2>
+      <p class="mt-3 text-muted">The quickest way to reach the TLRI team.</p>
+      <a href={`mailto:${site.email}`} class="mt-6 inline-block break-all font-serif text-2xl font-semibold text-navy-800 underline decoration-leaf-500 decoration-4 underline-offset-8 hover:text-ember-700">
+        {site.email}
+      </a>
+    </div>
+
+    <div class="card p-8" data-reveal>
+      <h2 class="text-2xl">Address</h2>
+      <address class="mt-4 not-italic text-lg leading-relaxed text-ink">
+        {site.address.map((line) => <span class="block">{line}</span>)}
+      </address>
+    </div>
+
+    <div class="card p-8 md:col-span-2" data-reveal>
+      <h2 class="text-2xl">Community</h2>
+      <p class="mt-3 max-w-2xl text-muted">Join the WhatsApp community to hear about new resources and events first. Every free recording is on our YouTube channel.</p>
+      <div class="mt-6"><SocialButtons labels /></div>
+    </div>
+  </section>
+</BaseLayout>

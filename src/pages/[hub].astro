@@ -1,0 +1,108 @@
+---
+// Curriculum hubs: /cbse/, /cambridge/, /ib-pyp/, /early-years/, /every-educator/ (PRD F3).
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import site from '../data/site.json';
+
+export function getStaticPaths() {
+  return site.curricula.map((c) => ({ params: { hub: c.slug }, props: { hub: c } }));
+}
+
+const { hub } = Astro.props;
+const tagged = <T extends { data: { curriculum: string[] } }>(items: T[]) => items.filter((i) => i.data.curriculum.includes(hub.tag));
+const resources = tagged(await getCollection('resources'));
+const webinars = tagged(await getCollection('webinars'));
+const posts = tagged(await getCollection('blog'));
+const groups = site.resourceTypes
+  .map((type) => ({ type, items: resources.filter((r) => r.data.type === type) }))
+  .filter((g) => g.items.length > 0);
+const isGeneral = hub.tag === 'General';
+---
+
+<BaseLayout title={hub.name} description={hub.intro}>
+  <PageHeader eyebrow={isGeneral ? 'Any curriculum' : 'Curriculum hub'} title={hub.name} intro={hub.intro}>
+    <ul class="mt-8 flex flex-wrap gap-2" aria-label={isGeneral ? 'Themes' : 'Stages'}>
+      {
+        (isGeneral ? site.themes : hub.stages).map((s) => (
+          <li class="rounded-full bg-navy-50 px-4 py-1.5 text-sm font-medium text-navy-800 ring-1 ring-navy-100">{s}</li>
+        ))
+      }
+    </ul>
+  </PageHeader>
+
+  <section class="container-page py-16" aria-labelledby="resources-h">
+    <h2 id="resources-h" class="text-3xl" data-reveal>Resources</h2>
+    {
+      groups.length === 0 ? (
+        <div class="card mt-6 flex flex-col gap-4 p-7 sm:flex-row sm:items-center sm:justify-between" data-reveal>
+          <p class="text-lg text-ink">Lesson plans and activities for this curriculum are being added.</p>
+          <a href="/contact/" class="btn btn-ghost shrink-0">Share a resource</a>
+        </div>
+      ) : (
+        groups.map((g) => (
+          <div class="mt-8">
+            <h3 class="text-xl">{g.type}s</h3>
+            <ul class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {g.items.map((r) => (
+                <li>
+                  <a href={`/resources/${r.id}/`} class="card card-lift block h-full p-6">
+                    <span class="font-serif text-lg font-semibold text-navy-900">{r.data.title}</span>
+                    <span class="mt-2 block text-sm text-muted">{r.data.description}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      )
+    }
+  </section>
+
+  {
+    webinars.length > 0 && (
+      <section class="container-page pb-16" aria-labelledby="webinars-h">
+        <h2 id="webinars-h" class="text-3xl">Recordings</h2>
+        <ul class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {webinars.map((w) => (
+            <li>
+              <a href={`/webinars/${w.id}/`} class="card card-lift block h-full p-6 font-serif text-lg font-semibold text-navy-900">
+                {w.data.title}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  {
+    posts.length > 0 && (
+      <section class="container-page pb-16" aria-labelledby="blogs-h">
+        <h2 id="blogs-h" class="text-3xl">Blogs</h2>
+        <ul class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {posts.map((p) => (
+            <li class="card p-6 font-serif text-lg font-semibold text-navy-900">{p.data.title}</li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  <section class="container-page" aria-label="Training">
+    <a
+      href={`/work-with-us/#${hub.pathway}`}
+      class="group flex flex-col gap-3 rounded-[1.5rem] bg-navy-800 p-8 text-white transition-colors hover:bg-navy-900 sm:flex-row sm:items-center sm:justify-between"
+      data-reveal>
+      <span>
+        <span class="eyebrow !text-leaf-500">Training</span>
+        <span class="mt-2 block font-serif text-2xl font-semibold">
+          {isGeneral ? 'Courses for every educator' : `The ${hub.name} training pathway`}
+        </span>
+      </span>
+      <span class="inline-flex items-center gap-2 font-semibold">
+        See how we can help <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">→</span>
+      </span>
+    </a>
+  </section>
+</BaseLayout>

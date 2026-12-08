@@ -1,0 +1,212 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SocialButtons from '../components/SocialButtons.astro';
+import NextEvent from '../components/NextEvent.astro';
+import site from '../data/site.json';
+import heroPhoto from '../assets/photos/teachers-group-work.jpg';
+import sidePhoto from '../assets/photos/workshop-table.jpg';
+import teaserPhoto from '../assets/photos/teachers-laptops.jpg';
+
+// Latest additions: shown only when there is something to show (no empty boxes).
+const byDate = <T extends { data: Record<string, any> }>(items: T[], key: string) =>
+  items.sort((a, b) => +new Date(b.data[key]) - +new Date(a.data[key]))[0];
+const latestResource = byDate(await getCollection('resources'), 'dateAdded');
+const latestWebinar = byDate(await getCollection('webinars'), 'date');
+const latestBlog = byDate(await getCollection('blog'), 'date');
+const blogHref = (p: { data: { date: Date; slug: string } }) => {
+  const d = p.data.date;
+  const mm = String(d.getUTCMonth() + 1).padStart(2, '0');
+  const dd = String(d.getUTCDate()).padStart(2, '0');
+  return `/${d.getUTCFullYear()}/${mm}/${dd}/${p.data.slug}/`;
+};
+const latest = [
+  latestResource && { kind: 'New resource', title: latestResource.data.title, href: `/resources/${latestResource.id}/` },
+  latestWebinar && { kind: 'New recording', title: latestWebinar.data.title, href: `/webinars/${latestWebinar.id}/` },
+  latestBlog && { kind: 'New blog', title: latestBlog.data.title, href: blogHref(latestBlog) },
+].filter(Boolean) as { kind: string; title: string; href: string }[];
+
+// One colour per curriculum, all from the logo. Text colours keep at least 4.5:1 contrast.
+const accents = [
+  'from-navy-900 to-navy-700 text-white',
+  'from-ember-700 to-ember-600 text-white',
+  'from-[#3f5912] to-leaf-700 text-white',
+  'from-leaf-500 to-[#cfe59a] text-navy-900',
+  'from-navy-700 to-navy-600 text-white',
+];
+---
+
+<BaseLayout>
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-[radial-gradient(60rem_30rem_at_110%_-10%,var(--color-leaf-50),transparent_60%),radial-gradient(40rem_24rem_at_-10%_110%,var(--color-ember-50),transparent_60%)]"></div>
+    <div class="container-page relative grid items-center gap-12 py-14 sm:py-20 lg:grid-cols-12 lg:gap-10 lg:py-24">
+      <div class="lg:col-span-6">
+        <p class="eyebrow">TIPS Learning and Research Institute</p>
+        <h1 class="mt-4 text-[2.5rem] leading-[1.08] sm:text-6xl lg:text-[3.5rem] xl:text-[3.9rem]">
+          <span class="block">Empowering educators,</span>{" "}
+          <span class="block">
+            <span class="relative inline-block text-ember-600">
+              transforming
+              <svg aria-hidden="true" viewBox="0 0 300 18" class="absolute -bottom-2 left-0 h-3 w-full" preserveAspectRatio="none"><path d="M3 12 C 80 2, 200 2, 297 9" fill="none" stroke="var(--color-leaf-500)" stroke-width="6" stroke-linecap="round"></path></svg>
+            </span>{' '}learning
+          </span>
+        </h1>
+        <p class="mt-7 max-w-xl text-lg text-muted sm:text-xl">
+          Free lesson plans, activities, ideas and recordings for CBSE, Cambridge, IB PYP and Early Years teachers. Shared by
+          teachers, for teachers in every school.
+        </p>
+        <div class="mt-9 flex flex-wrap gap-3">
+          <a href="/resources/" class="btn btn-primary">Explore resources <span aria-hidden="true">→</span></a>
+          <a href="/work-with-us/" class="btn btn-ghost">Work with us</a>
+        </div>
+      </div>
+
+      <div class="relative lg:col-span-6">
+        <div class="relative ml-auto max-w-xl">
+          <div aria-hidden="true" class="absolute -left-5 -top-5 h-24 w-24 rounded-3xl bg-leaf-500/80 sm:-left-8 sm:-top-8 sm:h-32 sm:w-32"></div>
+          <div aria-hidden="true" class="absolute -bottom-5 -right-3 h-20 w-40 rounded-full bg-ember-500/85 sm:-right-6"></div>
+          <Image
+            src={heroPhoto}
+            alt="Teachers working together on a group task at a TLRI workshop"
+            widths={[480, 720, 960, 1200]}
+            sizes="(min-width: 1024px) 560px, 92vw"
+            class="relative aspect-[4/3] w-full rounded-[1.75rem] object-cover shadow-2xl shadow-navy-900/20"
+            loading="eager"
+            fetchpriority="high"
+          />
+          <Image
+            src={sidePhoto}
+            alt="Teachers discussing ideas around a table during a training session"
+            widths={[240, 360, 480]}
+            sizes="(min-width: 640px) 220px, 40vw"
+            class="absolute -bottom-10 -left-4 hidden aspect-square w-44 rounded-2xl border-4 border-white object-cover shadow-xl sm:block sm:w-52"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Choose your curriculum -->
+  <section class="container-page py-20 sm:py-24" aria-labelledby="choose">
+    <div class="max-w-2xl" data-reveal>
+      <p class="eyebrow">Start here</p>
+      <h2 id="choose" class="mt-3 text-3xl sm:text-4xl">Choose your curriculum</h2>
+      <p class="mt-4 text-lg text-muted">Each curriculum has its own home: lesson plans, activities, ideas, recordings and blogs, in your stage names.</p>
+    </div>
+    <ul class="mt-10 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5" data-reveal-group>
+      {
+        site.curricula.map((c, i) => (
+          <li data-reveal class={i === site.curricula.length - 1 ? "col-span-2 lg:col-span-1" : undefined}>
+            <a
+              href={`/${c.slug}/`}
+              data-pointer-card
+              class:list={[
+                'group relative flex h-full min-h-40 flex-col sm:min-h-44 overflow-hidden rounded-[1.4rem] bg-gradient-to-br p-5 shadow-lg sm:p-6 shadow-navy-900/10',
+                'transition-[transform,box-shadow] duration-300 ease-[var(--ease-soft)] hover:shadow-2xl hover:shadow-navy-900/25 will-change-transform',
+                accents[i],
+              ]}>
+              <span
+                aria-hidden="true"
+                class="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100 bg-[radial-gradient(16rem_circle_at_var(--mx,50%)_var(--my,50%),rgb(255_255_255/0.22),transparent_60%)]"
+              />
+              <span class="relative text-sm font-medium">{c.blurb}</span>
+              <span class="relative mt-auto pt-6 font-serif text-[1.35rem] sm:text-2xl font-semibold leading-tight">{c.name}</span>
+              <span class="relative mt-3 inline-flex items-center gap-1.5 text-sm font-semibold">
+                Open hub <span aria-hidden="true" class="transition-transform duration-300 group-hover:translate-x-1">→</span>
+              </span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  {
+    latest.length > 0 && (
+      <section class="container-page pb-20" aria-labelledby="latest">
+        <h2 id="latest" class="text-3xl" data-reveal>
+          Latest additions
+        </h2>
+        <ul class="mt-8 grid gap-4 md:grid-cols-3" data-reveal-group>
+          {latest.map((item) => (
+            <li data-reveal>
+              <a href={item.href} class="card card-lift flex h-full flex-col p-6">
+                <span class="eyebrow">{item.kind}</span>
+                <span class="mt-3 font-serif text-xl font-semibold text-navy-900">{item.title}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  <NextEvent />
+
+  <!-- Proof strip -->
+  <section class="relative overflow-hidden bg-navy-800 text-white" aria-label="TLRI in numbers">
+    <div aria-hidden="true" class="absolute -right-20 top-1/2 h-64 w-64 -translate-y-1/2 rounded-full bg-leaf-500/15 blur-2xl"></div>
+    <div class="container-page relative grid gap-10 py-16 sm:grid-cols-3 sm:py-20" data-reveal-group>
+      <div data-reveal>
+        <p class="font-serif text-6xl font-semibold leading-none text-white sm:text-7xl">
+          <span data-count={site.headline.value}>{site.headline.value}</span><span class="text-leaf-500">{site.headline.suffix}</span>
+        </p>
+        <p class="mt-3 text-lg text-navy-100">{site.headline.label}</p>
+      </div>
+      <div data-reveal>
+        <p class="font-serif text-6xl font-semibold leading-none sm:text-7xl">{site.curricula.length - 1}</p>
+        <p class="mt-3 text-lg text-navy-100">curricula: {site.curricula.filter((c) => c.tag !== 'General').map((c) => c.name).join(', ')}</p>
+      </div>
+      <div data-reveal>
+        <p class="font-serif text-6xl font-semibold leading-none sm:text-7xl">{site.themes.length}</p>
+        <p class="mt-3 text-lg text-navy-100">learning themes in our free recordings</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work with us teaser -->
+  <section class="container-page py-20 sm:py-24" aria-labelledby="work">
+    <div class="grid items-center gap-12 lg:grid-cols-2">
+      <div class="relative order-last lg:order-first" data-reveal>
+        <Image
+          src={teaserPhoto}
+          alt="Teachers learning together on laptops during a TLRI course"
+          widths={[480, 720, 960]}
+          sizes="(min-width: 1024px) 560px, 92vw"
+          class="aspect-[5/4] w-full rounded-[1.75rem] object-cover shadow-xl shadow-navy-900/15"
+        />
+        <div aria-hidden="true" class="absolute -right-4 -top-4 h-20 w-20 rounded-2xl bg-ember-500/85"></div>
+      </div>
+      <div data-reveal>
+        <p class="eyebrow">Work with us</p>
+        <h2 id="work" class="mt-3 text-3xl sm:text-4xl">Training for teachers and whole schools</h2>
+        <p class="mt-5 text-lg text-muted">
+          Short certified courses for educators. Term, annual and customised partnerships for schools. Training pathways for CBSE, IB PYP,
+          Cambridge and Early Years teams.
+        </p>
+        <div class="mt-8 grid gap-3 sm:grid-cols-2">
+          <a href="/work-with-us/#courses" class="card card-lift p-5">
+            <span class="block font-serif text-xl font-semibold text-navy-900">I am an educator</span>
+            <span class="mt-1 block text-[0.95rem] text-muted">See courses and certificates →</span>
+          </a>
+          <a href="/work-with-us/#partnerships" class="card card-lift p-5">
+            <span class="block font-serif text-xl font-semibold text-navy-900">I lead a school</span>
+            <span class="mt-1 block text-[0.95rem] text-muted">See partnerships and pathways →</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community -->
+  <section class="container-page" aria-labelledby="community">
+    <div class="card relative overflow-hidden px-6 py-12 text-center sm:px-12" data-reveal>
+      <div aria-hidden="true" class="absolute inset-x-0 top-0 h-1.5 bg-[linear-gradient(90deg,var(--color-navy-700)_0_33%,var(--color-ember-500)_33%_66%,var(--color-leaf-500)_66%)]"></div>
+      <h2 id="community" class="text-3xl">Learn with the TLRI community</h2>
+      <p class="mx-auto mt-4 max-w-xl text-lg text-muted">Hear about new resources and events first, and watch every free recording on our YouTube channel.</p>
+      <div class="mt-8 flex justify-center"><SocialButtons labels /></div>
+    </div>
+  </section>
+</BaseLayout>

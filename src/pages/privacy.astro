@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import site from '../data/site.json';
+---
+
+<BaseLayout title="Privacy" description="How the TLRI website treats your privacy.">
+  <PageHeader eyebrow="Privacy" title="Your privacy" />
+  <section class="container-page py-16">
+    <div class="prose-tlri text-lg">
+      <p>This website does not ask you to log in, does not set tracking cookies and does not collect your personal details.</p>
+      <h2>Videos</h2>
+      <p>Recordings are shown with YouTube's privacy-enhanced mode. A video only loads from YouTube after you press play.</p>
+      <h2>Forms and links</h2>
+      <p>Registration forms are Google Forms. When you fill one in, Google's privacy policy applies. Links to YouTube and WhatsApp take you to those services, which have their own policies.</p>
+      <h2>Downloads</h2>
+      <p>All resources are free to download without giving an email address.</p>
+      <h2>Questions</h2>
+      <p>Write to <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
+    </div>
+  </section>
+</BaseLayout>

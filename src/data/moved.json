@@ -1,0 +1,19 @@
+{
+  "_note": "Old tlriindia.com pages (not blog posts) and where they now live. Each gets a short 'this page has moved' page (PRD F7). Blog addresses are never listed here: they keep their exact address.",
+  "pages": [
+    { "from": "courses", "to": "/work-with-us/#courses", "title": "Courses" },
+    { "from": "training-course", "to": "/work-with-us/#concept-based-approach", "title": "Re-Imagine Classrooms through Concept-Based Approach" },
+    { "from": "tlri-long-course", "to": "/work-with-us/#early-childhood-development", "title": "Early Childhood Development Course" },
+    { "from": "nlp-in-action", "to": "/work-with-us/#nlp-in-action", "title": "NLP in Action" },
+    { "from": "ai-for-educators", "to": "/work-with-us/#courses", "title": "AI for Educators" },
+    { "from": "cbse-training-ecosystem", "to": "/work-with-us/#cbse-pathway", "title": "CBSE Training Pathways" },
+    { "from": "ib-pyp-training-pathways", "to": "/work-with-us/#ib-pyp-pathway", "title": "IB PYP Training Pathways" },
+    { "from": "ib-pyp-foundation-course", "to": "/work-with-us/#ib-pyp-pathway", "title": "IB PYP Foundation Course" },
+    { "from": "training-nexus", "to": "/events/", "title": "Training Nexus" },
+    { "from": "virtual-conference", "to": "/events/", "title": "The Learning Edge Virtual Conference" },
+    { "from": "masterclass-series", "to": "/events/", "title": "Masterclass Series" },
+    { "from": "about-us", "to": "/about/", "title": "About Us" },
+    { "from": "tlri-blogs-the-learning-loop", "to": "/blog/", "title": "The Learning Loop" },
+    { "from": "tlri-blogs-the-learning-loop-2", "to": "/blog/", "title": "The Learning Loop" }
+  ]
+}
