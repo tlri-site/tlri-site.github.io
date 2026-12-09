@@ -4,6 +4,8 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import BlogCard from '../components/BlogCard.astro';
+import WebinarCard from '../components/WebinarCard.astro';
+import { allWebinars } from '../lib/webinars';
 import { allPosts } from '../lib/blog';
 import site from '../data/site.json';
 
@@ -14,7 +16,7 @@ export function getStaticPaths() {
 const { hub } = Astro.props;
 const tagged = <T extends { data: { curriculum: string[] } }>(items: T[]) => items.filter((i) => i.data.curriculum.includes(hub.tag));
 const resources = tagged(await getCollection('resources'));
-const webinars = tagged(await getCollection('webinars'));
+const webinars = tagged(await allWebinars());
 const posts = tagged(await allPosts());
 const groups = site.resourceTypes
   .map((type) => ({ type, items: resources.filter((r) => r.data.type === type) }))
@@ -65,15 +67,18 @@ const isGeneral = hub.tag === 'General';
     webinars.length > 0 && (
       <section class="container-page pb-16" aria-labelledby="webinars-h">
         <h2 id="webinars-h" class="text-3xl">Recordings</h2>
-        <ul class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {webinars.map((w) => (
+        <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {webinars.slice(0, 6).map((w) => (
             <li>
-              <a href={`/webinars/${w.id}/`} class="card card-lift block h-full p-6 font-serif text-lg font-semibold text-navy-900">
-                {w.data.title}
-              </a>
+              <WebinarCard webinar={w} />
             </li>
           ))}
         </ul>
+        {webinars.length > 6 && (
+          <a href={`/webinars/?curriculum=${encodeURIComponent(hub.tag)}`} class="btn btn-ghost mt-8">
+            See all {webinars.length} recordings →
+          </a>
+        )}
       </section>
     )
   }

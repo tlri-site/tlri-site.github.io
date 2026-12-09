@@ -3,7 +3,7 @@ title: "Foodie Fridays: Little Chefs, Big Lessons"
 slug: "foodie-fridays-little-chefs-big-lessons"
 date: 2025-09-25
 author: "Priyadharshini N"
-authorRole: "Early Years Facilitator, TIPS IB, Erode"
+authorRole: "Early Years Facilitator, The Indian Public School - International Baccalaureate, Erode"
 audience: ["educators","parents"]
 curriculum: ["Early Years"]
 theme: ["Teaching and Learning"]

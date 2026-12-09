@@ -4,7 +4,7 @@ seoTitle: "Intellectual Grooming for Critical Thinking and EQ"
 slug: "intellectual-grooming-for-critical-thinking-and-emotional-intelligence"
 date: 2025-10-22
 author: "Cynthia Shirley"
-authorRole: "CBSE Math Facilitator and Grade 8 Lead, The Indian Public School, Erode"
+authorRole: "Math Facilitator and Grade 8 Lead, The Indian Public School, Erode CBSE"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Self-Development"]

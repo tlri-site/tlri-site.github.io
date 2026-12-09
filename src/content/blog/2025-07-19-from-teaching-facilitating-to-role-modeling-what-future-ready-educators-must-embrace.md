@@ -4,7 +4,7 @@ seoTitle: "What Future-Ready Educators Must Embrace"
 slug: "from-teaching-facilitating-to-role-modeling-what-future-ready-educators-must-embrace"
 date: 2025-07-19
 author: "Sreela Sujikumar"
-authorRole: ""
+authorRole: "Principal, The Indian Public School, Trichy Campus"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Self-Development"]

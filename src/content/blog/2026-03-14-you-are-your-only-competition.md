@@ -3,7 +3,7 @@ title: "You Are Your Only Competition"
 slug: "you-are-your-only-competition"
 date: 2026-03-14
 author: "Madan Kumar PC"
-authorRole: "Future Pathways Head and Trainer"
+authorRole: "Future Pathways Head and Trainer, TIPS Learning and Research Institute - The Indian Public School"
 audience: ["students","educators"]
 curriculum: ["General"]
 theme: ["Self-Development"]

@@ -4,7 +4,7 @@ seoTitle: "From Lessons to Journeys: Reflection, Voice, Transformation"
 slug: "from-lessons-to-journeys-reflection-voice-and-transformati"
 date: 2026-02-20
 author: "Pradeep Kumar"
-authorRole: "English Department, The Indian Public School CBSE, Erode"
+authorRole: "Facilitator, English Department, The Indian Public School - Erode CBSE"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]

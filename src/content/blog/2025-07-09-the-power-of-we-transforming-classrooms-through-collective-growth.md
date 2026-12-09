@@ -4,7 +4,7 @@ seoTitle: "The Power of “We”: Transforming Classrooms Together"
 slug: "the-power-of-we-transforming-classrooms-through-collective-growth"
 date: 2025-07-09
 author: "Bharathi J. R."
-authorRole: "Trainer and Core Team member"
+authorRole: "Trainer and Core Team member, TIPS Learning and Research Institute"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]

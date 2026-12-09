@@ -3,7 +3,7 @@ title: "Creative Learning-An Erudition of an Education Journey"
 slug: "creative-learning-an-erudition-of-an-education-journey"
 date: 2025-09-08
 author: "Abilashini Anand"
-authorRole: "Grade 5 IB PYP Facilitator, The Indian Public School, Erode International"
+authorRole: "Grade 5 International Baccalaureate Primary Year Programme Facilitator, The Indian Public School, Erode International"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]

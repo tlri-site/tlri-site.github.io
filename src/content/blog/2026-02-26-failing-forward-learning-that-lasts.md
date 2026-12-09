@@ -3,7 +3,7 @@ title: "Failing Forward: Learning That Lasts"
 slug: "failing-forward-learning-that-lasts"
 date: 2026-02-26
 author: "Pradeep Sharma"
-authorRole: "SME, Cambridge Global Perspectives and Social Science, The Indian Public School, Erode"
+authorRole: "Subject Matter Expert, Cambridge Global Perspectives and Social Science, The Indian Public School, Erode"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]

@@ -162,7 +162,7 @@ for (const id of ids) {
 
   const front = [
     '---',
-    `title: ${yaml(v.title.replace(/\s+/g, ' ').replace(/\s+([,:])/g, '$1').trim())}`,
+    `title: ${yaml(v.title.replace(/\s+/g, ' ').replace(/\s+([,:])/g, '$1').replace(/[\s,;:]+$/, '').trim())}`,
     `date: ${date}`,
     `youtubeId: ${yaml(id)}`,
     theme ? `theme: ${yaml(theme)}` : null,

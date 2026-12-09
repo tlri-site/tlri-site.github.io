@@ -3,7 +3,7 @@ title: "Growth Mindset in Math & Life"
 slug: "growth-mindset-in-math-life"
 date: 2025-09-08
 author: "Sriram C"
-authorRole: "Secondary Math Facilitator, TIPS Erode (CBSE)"
+authorRole: "Secondary Math Facilitator, The Indian Public School - Erode (CBSE)"
 audience: ["educators","students"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]

@@ -3,7 +3,7 @@ title: "Walk Towards Your Passion, Not Just a Profession"
 slug: "walk-towards-your-passion-not-just-a-profession"
 date: 2025-08-21
 author: "Amutha A"
-authorRole: ""
+authorRole: "Future Pathways Counsellor, The Indian Public School, Salem"
 audience: ["students"]
 curriculum: ["General"]
 theme: ["Self-Development"]

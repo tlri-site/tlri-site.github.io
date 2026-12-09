@@ -2,6 +2,7 @@ import type { APIContext } from 'astro';
 import { getCollection } from 'astro:content';
 import site from '../data/site.json';
 import { allPosts, postUrl } from '../lib/blog';
+import { allWebinars, webinarUrl } from '../lib/webinars';
 
 // /llms.txt: a plain Markdown guide to the site for AI tools (https://llmstxt.org).
 // Everything here comes from site.json and the content collections, so it stays current.
@@ -51,6 +52,13 @@ export async function GET(context: APIContext) {
     ...posts.map((p) => {
       const by = p.data.authorRole ? `${p.data.author}, ${p.data.authorRole}` : p.data.author;
       return link(p.data.title, postUrl(p), `By ${by}${by.endsWith('.') ? '' : '.'} ${p.data.summary}`);
+    }),
+    '',
+    '## Webinars: free recordings',
+    '',
+    ...(await allWebinars()).map((w) => {
+      const parts = [w.data.theme, w.data.series, w.data.speakers.join(', ')].filter(Boolean).join('; ');
+      return link(w.data.title, webinarUrl(w), `${parts ? `${parts}. ` : ''}${w.data.approvedSummary || w.data.summary}`.trim());
     }),
     '',
   ];

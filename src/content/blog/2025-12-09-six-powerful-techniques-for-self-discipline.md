@@ -3,7 +3,7 @@ title: "Six Powerful Techniques for Self-Discipline"
 slug: "six-powerful-techniques-for-self-discipline"
 date: 2025-12-09
 author: "Dr. Shivkumar Chinnusamy"
-authorRole: "Managing Director, TIPS"
+authorRole: "Managing Director, The Indian Public School"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Self-Development"]

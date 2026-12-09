@@ -32,12 +32,100 @@
   --color-leaf-50: #f6faee;
 
   --color-paper: #fbf8f3; /* warm page background */
+  --color-surface: #ffffff; /* cards, header, white sections (use bg-surface, not bg-white) */
   --color-ink: #1b2733;
   --color-muted: #4a5867;
   --color-line: #e6e0d6;
 
   --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
 }
+
+/*
+  Dark mode. The inline script in BaseLayout sets data-theme="dark" or "light" on <html>
+  before the first paint. dark:* utilities follow the same attribute.
+*/
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+/*
+  Dark palette: the same token names, so every utility (text-navy-900, bg-navy-50, border-line...)
+  adapts on its own. Light tints become dark tints; text shades become light.
+  All text pairs were checked for at least 4.5:1 contrast (3:1 for large text and UI parts).
+*/
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-navy-50: #152c3b;
+  --color-navy-100: #1c3748;
+  --color-navy-200: #5d84a0;
+  --color-navy-600: #7fb0cf;
+  --color-navy-700: #9ccbe6;
+  --color-navy-800: #cfe2ee;
+  --color-navy-900: #eef4f8;
+  /* navy-950 stays dark: use it for text on light pills in dark mode */
+
+  --color-ember-700: #f3a072;
+  --color-ember-600: #ec8a52;
+  --color-ember-100: #3b2619;
+  --color-ember-50: #251c17;
+
+  --color-leaf-700: #b9db7c;
+  --color-leaf-100: #263a1a;
+  --color-leaf-50: #17251a;
+
+  --color-paper: #0b1822;
+  --color-surface: #102330;
+  --color-ink: #e4eaef;
+  --color-muted: #a7b6c2;
+  --color-line: #24394a;
+}
+
+/*
+  Brand surfaces keep their light-mode colours in dark mode: navy bands and cards
+  (bg-navy-800, bg-navy-900, such as the proof strip and the footer) and anything marked
+  .brand-surface (the curriculum cards). Inside them, white text and navy-100 text stay readable.
+  Note: dark:* classes on these elements also see the light-mode values.
+*/
+[data-theme="dark"] :is(.bg-navy-800, .bg-navy-900, .brand-surface) {
+  --color-navy-50: #f1f6f9;
+  --color-navy-100: #e3edf3;
+  --color-navy-200: #c4d7e3;
+  --color-navy-600: #2a6385;
+  --color-navy-700: #1a4d69;
+  --color-navy-800: #113a50;
+  --color-navy-900: #0b2536;
+  --color-ember-700: #a9481a;
+  --color-ember-600: #b4531c;
+  --color-ember-100: #fbe7da;
+  --color-ember-50: #fdf4ee;
+  --color-leaf-700: #4d6a17;
+  --color-leaf-100: #eef6dd;
+  --color-leaf-50: #f6faee;
+  --color-paper: #fbf8f3;
+  --color-surface: #ffffff;
+  --color-ink: #1b2733;
+  --color-muted: #4a5867;
+  --color-line: #e6e0d6;
+}
+
+/*
+  Safety net for pages that still use bg-white for a page surface: in dark mode it becomes the
+  dark surface colour. Inside brand surfaces --color-surface is white again, so white pills there
+  stay white. Prefer bg-surface in new code.
+*/
+@layer utilities {
+  :where([data-theme="dark"]) .bg-white { background-color: var(--color-surface); }
+}
+
+/*
+  Selected tabs and chips (aria-selected / aria-current with a navy-800 background) turn into
+  light pills in dark mode: give them dark text.
+*/
+[data-theme="dark"] :is(
+  [aria-selected="true"][class*="aria-selected:bg-navy-800"],
+  [aria-current="true"][class*="aria-[current=true]:bg-navy-800"]
+) { color: var(--color-navy-950); }
+
+/* Navy-tinted shadows would glow on a dark page: use plain dark shadows instead. */
+[data-theme="dark"] [class*="shadow-navy-900"] { --tw-shadow-color: rgb(0 0 0 / 0.45); }
 
 @layer base {
   html {
@@ -96,11 +184,15 @@
   .btn-primary:hover { background: var(--color-navy-900); }
   .btn-accent { background: var(--color-ember-600); color: #fff; box-shadow: 0 6px 18px -8px rgb(180 83 28 / 0.7); }
   .btn-accent:hover { background: var(--color-ember-700); }
-  .btn-ghost { background: #fff; color: var(--color-navy-800); box-shadow: inset 0 0 0 1.5px var(--color-navy-200); }
+  .btn-ghost { background: var(--color-surface); color: var(--color-navy-800); box-shadow: inset 0 0 0 1.5px var(--color-navy-200); }
   .btn-ghost:hover { box-shadow: inset 0 0 0 1.5px var(--color-navy-800); }
+  /* Dark mode: the primary button turns light navy with dark text; the orange stays the logo orange. */
+  [data-theme="dark"] .btn-primary { color: var(--color-navy-950); box-shadow: none; }
+  [data-theme="dark"] .btn-accent { background: #b4531c; box-shadow: none; }
+  [data-theme="dark"] .btn-accent:hover { background: #9a4318; }
 
   .card {
-    background: #fff; border-radius: 1.25rem; border: 1px solid var(--color-line);
+    background: var(--color-surface); border-radius: 1.25rem; border: 1px solid var(--color-line);
     box-shadow: 0 1px 2px rgb(11 37 54 / 0.04);
     transition: transform 0.35s var(--ease-soft), box-shadow 0.35s var(--ease-soft), border-color 0.35s;
   }
@@ -155,6 +247,16 @@
   .prose-post th { background: var(--color-navy-50); color: var(--color-navy-900); }
   .prose-post td p { margin: 0; }
 }
+
+/* Light and dark switch in the header: a lit bulb in light mode, an unlit bulb in dark mode. */
+.theme-toggle { position: relative; }
+.theme-toggle svg {
+  position: absolute; inset: 0; margin: auto;
+  transition: opacity 0.25s var(--ease-soft), transform 0.35s var(--ease-soft);
+}
+.theme-toggle .bulb-unlit { opacity: 0; transform: rotate(-30deg) scale(0.7); }
+[data-theme="dark"] .theme-toggle .bulb-lit { opacity: 0; transform: rotate(30deg) scale(0.7); }
+[data-theme="dark"] .theme-toggle .bulb-unlit { opacity: 1; transform: none; }
 
 /* Scroll reveal: elements are hidden only when JavaScript has confirmed motion is allowed. */
 .motion-ok [data-reveal] { opacity: 0; transform: translateY(18px); }

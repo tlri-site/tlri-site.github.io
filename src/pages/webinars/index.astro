@@ -34,7 +34,7 @@ const filters = [
       {
         themes.map((t) => (
           <li>
-            <a href={`?theme=${encodeURIComponent(t.value)}`} data-chip={t.value} class="inline-flex min-h-11 items-center gap-2 rounded-full bg-white px-4 text-sm font-semibold text-navy-800 ring-1 ring-line transition-colors hover:ring-navy-200 aria-[current=true]:bg-navy-800 aria-[current=true]:text-white aria-[current=true]:ring-navy-800">
+            <a href={`?theme=${encodeURIComponent(t.value)}`} data-chip={t.value} class="inline-flex min-h-11 items-center gap-2 rounded-full bg-surface px-4 text-sm font-semibold text-navy-800 ring-1 ring-line transition-colors hover:ring-navy-200 aria-[current=true]:bg-navy-800 aria-[current=true]:text-white aria-[current=true]:ring-navy-800">
               {t.label} <span class="rounded-full bg-navy-50 px-2 text-xs text-navy-700">{t.n}</span>
             </a>
           </li>
@@ -49,7 +49,7 @@ const filters = [
         filters.map((f) => (
           <label class="flex min-w-[10rem] flex-1 flex-col gap-1.5 text-sm font-semibold text-navy-900 sm:flex-none">
             {f.label}
-            <select name={f.key} class="min-h-11 rounded-full border border-line bg-white px-4 font-normal text-ink outline-none focus:border-navy-600">
+            <select name={f.key} class="min-h-11 rounded-full border border-line bg-surface px-4 font-normal text-ink outline-none focus:border-navy-600">
               <option value="">{f.all}</option>
               {f.options.map((o) => (
                 <option value={o.value}>{o.label}</option>
@@ -60,7 +60,7 @@ const filters = [
       }
       <label class="flex min-w-[8rem] flex-col gap-1.5 text-sm font-semibold text-navy-900">
         Videos per page
-        <select name="per" class="min-h-11 rounded-full border border-line bg-white px-4 font-normal text-ink outline-none focus:border-navy-600">
+        <select name="per" class="min-h-11 rounded-full border border-line bg-surface px-4 font-normal text-ink outline-none focus:border-navy-600">
           <option value="12" selected>12</option>
           <option value="24">24</option>
         </select>
@@ -151,7 +151,7 @@ const filters = [
         b.disabled = Boolean(opts.disabled);
         b.className =
           'min-h-11 min-w-11 rounded-full px-4 text-sm font-semibold ring-1 transition-colors disabled:opacity-40 ' +
-          (opts.current ? 'bg-navy-800 text-white ring-navy-800' : 'bg-white text-navy-800 ring-line hover:ring-navy-200');
+          (opts.current ? 'bg-navy-800 text-white ring-navy-800' : 'bg-surface text-navy-800 ring-line hover:ring-navy-200');
         b.addEventListener('click', () => {
           page = target;
           apply(true, true);

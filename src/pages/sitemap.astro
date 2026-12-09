@@ -4,9 +4,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import { getCollection } from 'astro:content';
 import { allPosts, postUrl, postDate } from '../lib/blog';
+import { allWebinars, webinarUrl, webinarDate } from '../lib/webinars';
 import site from '../data/site.json';
 
 const posts = await allPosts();
+const webinars = await allWebinars();
 const offerings = (await getCollection('offerings')).sort((a, b) => a.data.order - b.data.order);
 const kinds = [
   { kind: 'course', label: 'Courses' },
@@ -74,6 +76,20 @@ const groups = [
           <li class="border-b border-line py-3">
             <a href={postUrl(p)} class="text-navy-800 underline-offset-4 hover:text-ember-700 hover:underline">{p.data.title}</a>
             <span class="mt-0.5 block text-sm text-muted">{p.data.author} · {postDate(p)}</span>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="container-page mt-14" aria-labelledby="sm-webinars">
+    <h2 id="sm-webinars" class="text-2xl">Webinars ({webinars.length})</h2>
+    <ul class="mt-4 grid gap-x-10 md:grid-cols-2">
+      {
+        webinars.map((w) => (
+          <li class="border-b border-line py-3">
+            <a href={webinarUrl(w)} class="text-navy-800 underline-offset-4 hover:text-ember-700 hover:underline">{w.data.title}</a>
+            <span class="mt-0.5 block text-sm text-muted">{[w.data.theme ?? w.data.series, webinarDate(w)].filter(Boolean).join(' · ')}</span>
           </li>
         ))
       }

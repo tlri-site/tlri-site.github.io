@@ -3,7 +3,7 @@ title: "Are We Slowly Losing the Echoes of Our Past? The spark that started it a
 seoTitle: "Are We Losing the Echoes of Our Past? Voices of PYP 5"
 slug: "are-we-slowly-losing-the-echoes-of-our-past-the-spark-that-started-it-all-voices-of-young-pyp-5-inquirers"
 date: 2026-03-19
-author: "Grade 5 PYP students"
+author: "Grade 5 Primary Year Programme students"
 authorRole: ""
 audience: ["educators","parents"]
 curriculum: ["IB PYP"]

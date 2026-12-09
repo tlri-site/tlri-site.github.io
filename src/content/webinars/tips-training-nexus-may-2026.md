@@ -1,5 +1,5 @@
 ---
-title: "TIPS Training Nexus, May 2026,"
+title: "TIPS Training Nexus, May 2026"
 date: 2026-06-23
 youtubeId: "wI6_IRXoAUc"
 series: "Our Impact"

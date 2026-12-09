@@ -4,7 +4,7 @@ seoTitle: "Navigating Adolescence: A Teacher’s Guide"
 slug: "navigating-adolescence-a-teachers-guide-to-connection-empathy-and-growth"
 date: 2025-08-29
 author: "Pradeep Sharma"
-authorRole: "SME, Cambridge Global Perspectives and Social Science, The Indian Public School, Erode"
+authorRole: "Subject Matter Expert, Cambridge Global Perspectives and Social Science, The Indian Public School, Erode"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Inclusivity and Wellbeing"]

@@ -4,7 +4,7 @@ seoTitle: "The Power of Routines in the Early Years"
 slug: "the-power-of-routines-in-early-years-helping-young-children-feel-safe-learn-and-grow"
 date: 2025-10-22
 author: "Uma K"
-authorRole: "KG2 Facilitator, TIPS KG Campus, Erode"
+authorRole: "KG2 Facilitator, The Indian Public School - KG Campus, Erode"
 audience: ["parents","educators"]
 curriculum: ["Early Years"]
 theme: ["Inclusivity and Wellbeing"]

@@ -4,7 +4,7 @@ seoTitle: "Technology in the Classroom and Academic Integrity"
 slug: "technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what"
 date: 2025-07-30
 author: "Vidhya S"
-authorRole: ""
+authorRole: "Facilitator, Global Perspectives, The Indian Public School - Erode International"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Technology"]

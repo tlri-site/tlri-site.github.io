@@ -3,7 +3,7 @@ title: "The Hidden Keys to Learning"
 slug: "the-hidden-keys-to-learning"
 date: 2025-07-30
 author: "Kavitha Ramesh"
-authorRole: "Early Years Coordinator and Trainer"
+authorRole: "Early Years Coordinator and Trainer, The Indian Public School"
 audience: ["educators","parents"]
 curriculum: ["Early Years"]
 theme: ["Teaching and Learning"]

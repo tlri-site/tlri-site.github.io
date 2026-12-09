@@ -4,7 +4,7 @@ seoTitle: "The Power of “No”: Building Resilience in Young Children"
 slug: "guiding-with-love-the-power-of-no-a-parent-guardian-guide-to-building-resilience-from-toddlerhood-to-kindergarten"
 date: 2026-07-28
 author: "Sumita Sen Mazumdar"
-authorRole: "Principal, TIPS Erode KG Campus"
+authorRole: "Principal, The Indian Public School - Erode KG Campus"
 audience: ["parents"]
 curriculum: ["Early Years"]
 theme: ["Inclusivity and Wellbeing"]

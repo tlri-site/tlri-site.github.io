@@ -4,7 +4,7 @@ seoTitle: "Structure of Knowledge (SOK) and Structure of Process (SOP)"
 slug: "the-heart-of-deep-learning-understanding-structure-of-knowledge-sok-and-structure-of-process-sop"
 date: 2025-10-22
 author: "Tannu Jain"
-authorRole: "Trainer and Core Team member"
+authorRole: "Trainer and Core Team member, TIPS Learning and Research Institute"
 audience: ["educators"]
 curriculum: ["IB PYP","General"]
 theme: ["Curriculum and Teaching"]

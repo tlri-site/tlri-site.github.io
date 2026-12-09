@@ -4,7 +4,7 @@ seoTitle: "Let Them Play: Joyful Learning for Little Explorers"
 slug: "let-them-play-nurturing-little-explorers-through-joyful-learning"
 date: 2025-09-25
 author: "Dhyan Aparna M"
-authorRole: "Early Years Facilitator, TIPS IB, Erode"
+authorRole: "Early Years Facilitator, The Indian Public School - International Baccalaureate, Erode"
 audience: ["educators","parents"]
 curriculum: ["Early Years"]
 theme: ["Curriculum and Teaching"]

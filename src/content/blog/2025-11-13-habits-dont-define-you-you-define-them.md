@@ -3,7 +3,7 @@ title: "Habits Don’t Define You — You Define Them"
 slug: "habits-dont-define-you-you-define-them"
 date: 2025-11-13
 author: "Dr. Shivkumar Chinnusamy"
-authorRole: "Managing Director, TIPS"
+authorRole: "Managing Director, The Indian Public School"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Self-Development"]

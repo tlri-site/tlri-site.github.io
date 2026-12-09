@@ -4,7 +4,7 @@ seoTitle: "How Book Reviews Sparked Expression and Joy in Class"
 slug: "bringing-books-to-life-how-book-reviews-sparked-expression-analysis-and-joy-in-my-classroom"
 date: 2025-07-17
 author: "Dr. Ajay Vissnu M. Nair"
-authorRole: ""
+authorRole: "English Department, The Indian Public School - Erode International"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]

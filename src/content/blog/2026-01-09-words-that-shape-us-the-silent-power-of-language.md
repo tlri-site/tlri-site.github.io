@@ -3,7 +3,7 @@ title: "Words That Shape Us: The Silent Power of Language"
 slug: "words-that-shape-us-the-silent-power-of-language"
 date: 2026-01-09
 author: "Atul Runthala"
-authorRole: "Principal, The Indian Public School CBSE, Erode"
+authorRole: "Principal, The Indian Public School - Erode CBSE"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]

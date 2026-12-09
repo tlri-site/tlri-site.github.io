@@ -4,7 +4,7 @@ seoTitle: "Talk About It or Don’t? The Good Touch, Bad Touch Conundrum"
 slug: "talk-about-it-or-dont-the-good-touch-bad-touch-conundrum"
 date: 2025-08-08
 author: "Sumita Sen Mazumdar"
-authorRole: "Principal, TIPS Erode KG Campus"
+authorRole: "Principal, The Indian Public School - Erode KG Campus"
 audience: ["parents","educators"]
 curriculum: ["General"]
 theme: ["Inclusivity and Wellbeing"]
