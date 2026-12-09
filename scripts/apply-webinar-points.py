@@ -27,7 +27,11 @@ def lines(text):
 approved = {}
 for row in load_workbook(book)["Webinar key points"].iter_rows(min_row=2, values_only=True):
     _title, _page, draft, ok, mine, yid = (list(row) + [None] * 6)[:6]
-    if not yid or str(ok or "").strip().lower() not in ("yes", "y"):
+    no_draft = str(draft or "").startswith("No draft")
+    if not yid:
+        continue
+    # Rows with no draft start as "No"; points Madan typed there are used anyway.
+    if str(ok or "").strip().lower() not in ("yes", "y") and not (no_draft and lines(mine)):
         continue
     points = lines(mine) or lines(draft)
     if points and not str(draft or "").startswith("No draft"):
