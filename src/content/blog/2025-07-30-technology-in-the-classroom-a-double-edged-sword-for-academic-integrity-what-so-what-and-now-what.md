@@ -9,13 +9,14 @@ audience: ["educators"]
 curriculum: ["General"]
 theme: ["Technology"]
 coverImage: "/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/01.webp"
-coverAlt: "Cover image for the post: Technology in the Classroom: A Double-Edged Sword for Academic Integrity What, So What and Now What"
+coverAlt: "Person typing on a laptop with glowing icons and a balance scale, showing fairness and ethics in using technology."
+inShort: "AI tools make copying easy, so students need to learn to use information ethically. Teachers can set tasks where students research, analyse and then explain in their own words, and make citation a habit in every task. Assignments that need original thinking, asking students to explain with real-life examples, and group discussion also support academic integrity."
 summary: "In an age where AI tools and instant access to content are just a click away, the challenge isn’t access—it’s authenticity and the line between innovation and imitation is increasingly blurred. What is the challenge?"
 importedFrom: "https://tlriindia.com/2025/07/30/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/"
 ---
 In an age where AI tools and instant access to content are just a click away, the challenge isn’t access—it’s authenticity and the line between innovation and imitation is increasingly blurred.
 
-<img src="/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/01.webp" alt="Image from the post: Technology in the Classroom: A Double-Edged Sword for Academic Integrity What, So What and Now What" width="417" height="233" loading="lazy" decoding="async" />
+<img src="/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/01.webp" alt="Person typing on a laptop with glowing icons and a balance scale, showing fairness and ethics in using technology." width="417" height="233" loading="lazy" decoding="async" />
 
 What is the challenge?
 
@@ -31,7 +32,7 @@ To address this challenge, I’ve developed an approach that focuses on teaching
 
 -   Emphasize the importance of proper citation and referencing, so students understand the value of acknowledging the work of others. Initially, tell them it is okay to have machine-generated work, but citation is crucial. Have this habit of citation in every task.
 
-<img src="/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/02.webp" alt="Image from the post: Technology in the Classroom: A Double-Edged Sword for Academic Integrity What, So What and Now What" width="394" height="263" loading="lazy" decoding="async" />
+<img src="/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/02.webp" alt="Young woman sitting at a laptop with a hand on her chin, thinking about how to use technology honestly." width="394" height="263" loading="lazy" decoding="async" />
 
 Using Real-Life Examples to Kindle Empathy
 
@@ -57,7 +58,7 @@ T – Teaching Students about Intellectual Property: Educators can teach student
 
 Why academic Integrity matters?
 
-<img src="/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/03.webp" alt="Image from the post: Technology in the Classroom: A Double-Edged Sword for Academic Integrity What, So What and Now What" width="300" height="168" loading="lazy" decoding="async" />
+<img src="/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/03.webp" alt="Cartoon of a student with a failed paper telling a teacher he copied everything from the internet." width="300" height="168" loading="lazy" decoding="async" />
 
 By promoting academic integrity and teaching students will know how to use information ethically, educators can help students develop essential skills that will benefit them throughout their academic and professional careers. Some of the benefits include:
 
@@ -83,4 +84,4 @@ Cambridge Global Perspectives Facilitator
 
 The Indian Public School, Erode.
 
-<img src="/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/04.webp" alt="Image from the post: Technology in the Classroom: A Double-Edged Sword for Academic Integrity What, So What and Now What" width="332" height="499" loading="lazy" decoding="async" />
+<img src="/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/04.webp" alt="Vidhya S" width="332" height="499" loading="lazy" decoding="async" />

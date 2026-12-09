@@ -9,13 +9,14 @@ audience: ["educators","parents"]
 curriculum: ["Early Years"]
 theme: ["Curriculum and Teaching"]
 coverImage: "/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/01.webp"
-coverAlt: "Cover image for the post: Let them play – nurturing little explorers through joyful learning"
+coverAlt: "Young children in striped shirts build with wooden blocks and play with a toy car on a classroom floor."
+inShort: "Pushing formal academics too early can stifle creativity, add stress and neglect social and emotional growth. Play is how young children explore and make sense of the world. Adults can support it with a safe space, open-ended and natural materials, and room for movement, art and drama, and by observing and guiding children's play rather than directing it."
 summary: "When we push academics too early, we risk undermining the very foundation of learning."
 importedFrom: "https://tlriindia.com/2025/09/25/let-them-play-nurturing-little-explorers-through-joyful-learning/"
 ---
 When we push academics too early, we risk undermining the very foundation of learning. By introducing formal academics too soon, we can:
 
-<img src="/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/01.webp" alt="Image from the post: Let them play – nurturing little explorers through joyful learning" width="623" height="467" loading="lazy" decoding="async" />
+<img src="/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/01.webp" alt="Young children in striped shirts build with wooden blocks and play with a toy car on a classroom floor." width="623" height="467" loading="lazy" decoding="async" />
 
 When was the last time you saw a child completely lost in play—building, imagining, laughing? That moment of joy is also a moment of learning.
 
@@ -37,7 +38,7 @@ For example, I recall a child who was forced to focus on academics at a young ag
 
 Unlocking the power of Play-Based Learning
 
-<img src="/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/02.webp" alt="Image from the post: Let them play – nurturing little explorers through joyful learning" width="390" height="520" loading="lazy" decoding="async" />
+<img src="/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/02.webp" alt="Two young boys build a tall tower from wooden blocks in a classroom." width="390" height="520" loading="lazy" decoding="async" />
 
 Play-based learning, on the other hand, offers a wealth of benefits, including:
 
@@ -53,7 +54,7 @@ As educators, we can design play-based activities that cater to different learni
 
 Practical Ways to Support Play-Based Learning
 
-<img src="/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/03.webp" alt="Image from the post: Let them play – nurturing little explorers through joyful learning" width="687" height="515" loading="lazy" decoding="async" />
+<img src="/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/03.webp" alt="Group of young children in striped shirts playing in front of a colourful wall mural." width="687" height="515" loading="lazy" decoding="async" />
 
 So, how can we support play-based learning in the Early Years?
 
@@ -83,7 +84,7 @@ A play-rich environment is one that is filled with opportunities for exploration
 
 From Boss to Guide: Shaping Our Role in Children’s Play
 
-<img src="/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/04.webp" alt="Image from the post: Let them play – nurturing little explorers through joyful learning" width="643" height="482" loading="lazy" decoding="async" />
+<img src="/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/04.webp" alt="Teacher at a small table shows a toy to young children seated on the floor around a red circle." width="643" height="482" loading="lazy" decoding="async" />
 
 As adults, our role in play-based learning is to facilitate, not dictate.
 
@@ -117,4 +118,4 @@ Ms.Dhyan Aparna M
 
 TIPS IB,Erode,Early Years Facilitator
 
-<img src="/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/05.webp" alt="Image from the post: Let them play – nurturing little explorers through joyful learning" width="529" height="549" loading="lazy" decoding="async" />
+<img src="/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/05.webp" alt="Dhyan Aparna M" width="529" height="549" loading="lazy" decoding="async" />

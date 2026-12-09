@@ -8,7 +8,8 @@ audience: ["educators"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]
 coverImage: "/images/blog/failing-forward-learning-that-lasts/01.webp"
-coverAlt: "Cover image for the post: Failing Forward: Learning That Lasts"
+coverAlt: "Row of teenage students writing in notebooks at a long wooden desk, focused on their work."
+inShort: "Mistakes are teachers, but written feedback alone often does not stop students repeating them. Reflective questions, such as why an answer missed the criteria and what evidence would strengthen it, move students from correction to reflection. A Reflect, Revise, Resubmit routine, where students rewrite selected answers after an assessment, builds confidence, independence and clearer reasoning."
 summary: "Why Mistakes Matter in Learning As this academic year comes to an end, one powerful truth stands out in my teaching journey: mistakes are not failures—they are teachers."
 importedFrom: "https://tlriindia.com/2026/02/26/failing-forward-learning-that-lasts/"
 ---
@@ -18,7 +19,7 @@ As this academic year comes to an end, one powerful truth stands out in my teach
 
 Rather than treating assessments as endpoints, I began viewing them as opportunities for growth—both for my students and for myself as an educator.
 
-<img src="/images/blog/failing-forward-learning-that-lasts/01.webp" alt="Image from the post: Failing Forward: Learning That Lasts" width="1024" height="683" loading="lazy" decoding="async" />
+<img src="/images/blog/failing-forward-learning-that-lasts/01.webp" alt="Row of teenage students writing in notebooks at a long wooden desk, focused on their work." width="1024" height="683" loading="lazy" decoding="async" />
 
 A Classroom Pattern worth Rethinking
 
@@ -30,7 +31,7 @@ From Telling to Questioning
 
 Instead of pointing out mistakes directly, I started asking reflective questions:
 
--   <img src="/images/blog/failing-forward-learning-that-lasts/02.webp" alt="Image from the post: Failing Forward: Learning That Lasts" width="505" height="337" loading="lazy" decoding="async" />
+-   <img src="/images/blog/failing-forward-learning-that-lasts/02.webp" alt="Marked answer sheet scoring 6 out of 10 beside an improved rewritten response scoring 8 out of 10 after feedback." width="505" height="337" loading="lazy" decoding="async" />
 
     Why do you think this answer did not meet the criteria?
 
@@ -49,7 +50,7 @@ Reflect–Revise–Resubmit: Closing the Learning Loop
 
 To make reflection more structured, I introduced a simple strategy called Reflect–Revise–Resubmit. After assessments, learners revisited their work, identified specific gaps, and rewrote selected responses with clearer arguments, better evidence, and improved structure.
 
-<img src="/images/blog/failing-forward-learning-that-lasts/03.webp" alt="Image from the post: Failing Forward: Learning That Lasts" width="517" height="345" loading="lazy" decoding="async" />
+<img src="/images/blog/failing-forward-learning-that-lasts/03.webp" alt="Circular diagram called The Learning Loop with five arrows: Assess, Reflect, Revise, Revise and Improve." width="517" height="345" loading="lazy" decoding="async" />
 
 My role shifted significantly—from evaluating answers to facilitating thinking. Instead of supplying solutions, I guided learners through probing questions and success criteria. The results were encouraging. Improvement was visible not only in scores, but in confidence and classroom engagement.
 
@@ -61,7 +62,7 @@ Through this process, learners became more articulate, reflective, and independe
 
 The classroom gradually transformed into a safer space—one where questioning was encouraged, risk-taking was valued, and growth was celebrated.
 
-<img src="/images/blog/failing-forward-learning-that-lasts/04.webp" alt="Image from the post: Failing Forward: Learning That Lasts" width="722" height="481" loading="lazy" decoding="async" />
+<img src="/images/blog/failing-forward-learning-that-lasts/04.webp" alt="Teacher standing and talking to teenage students seated at desks with laptops, tablets and notebooks." width="722" height="481" loading="lazy" decoding="async" />
 
 A Teacher Learning Alongside Students
 
@@ -75,7 +76,7 @@ As the year concludes, I am convinced that when learners are taught how to learn
 
 The Learning Loop is not just a strategy—it is a mind-set that sustains growth, curiosity, and confidence for both students and educators.
 
-<img src="/images/blog/failing-forward-learning-that-lasts/05.webp" alt="Image from the post: Failing Forward: Learning That Lasts" width="855" height="1015" loading="lazy" decoding="async" />
+<img src="/images/blog/failing-forward-learning-that-lasts/05.webp" alt="Pradeep Sharma" width="855" height="1015" loading="lazy" decoding="async" />
 
 Blog By
 

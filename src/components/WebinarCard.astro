@@ -1,0 +1,30 @@
+---
+import { webinarUrl, webinarDate, durationLabel, type Webinar } from '../lib/webinars';
+
+interface Props {
+  webinar: Webinar;
+  headingLevel?: 'h2' | 'h3';
+  eager?: boolean;
+}
+const { webinar: w, headingLevel = 'h3', eager = false } = Astro.props;
+const Heading = headingLevel;
+const { title, thumbnail, duration, speakers, theme, series } = w.data;
+---
+
+<a href={webinarUrl(w)} class="card card-lift group flex h-full flex-col overflow-hidden">
+  <span class="relative block aspect-video w-full bg-navy-900">
+    {thumbnail && <img src={thumbnail} alt="" width="480" height="270" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" class="h-full w-full object-cover" />}
+    <span aria-hidden="true" class="absolute inset-0 flex items-center justify-center">
+      <span class="flex h-12 w-12 items-center justify-center rounded-full bg-ember-600/95 text-white shadow-lg ring-2 ring-white/80 transition-transform group-hover:scale-110">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z" /></svg>
+      </span>
+    </span>
+    {duration && <span class="absolute bottom-2 right-2 rounded-md bg-navy-950/85 px-2 py-0.5 text-xs font-semibold text-white">{durationLabel(duration)}</span>}
+  </span>
+  <span class="flex flex-1 flex-col p-5">
+    <span class="text-sm text-muted">{webinarDate(w)}{series && ` · ${series}`}</span>
+    <Heading class="mt-2 text-lg leading-snug group-hover:text-ember-700">{title}</Heading>
+    {speakers.length > 0 && <span class="mt-2 text-sm font-medium text-navy-700">{speakers.join(', ')}</span>}
+    {theme && <span class="mt-auto pt-4 text-xs font-semibold uppercase tracking-[0.1em] text-leaf-700">{theme}</span>}
+  </span>
+</a>

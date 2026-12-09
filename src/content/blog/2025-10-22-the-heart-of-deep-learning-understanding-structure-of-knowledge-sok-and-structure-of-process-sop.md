@@ -9,7 +9,8 @@ audience: ["educators"]
 curriculum: ["IB PYP","General"]
 theme: ["Curriculum and Teaching"]
 coverImage: "/images/blog/the-heart-of-deep-learning-understanding-structure-of-knowledge-sok-and-structure-of-process-sop/01.webp"
-coverAlt: "Cover image for the post: The Heart of Deep Learning- Understanding Structure of Knowledge (SOK) and Structure of Process (SOP)"
+coverAlt: "Diagram comparing the Structure of Knowledge and Structure of Process, each a pyramid from facts up to theory."
+inShort: "Structure of Knowledge (SOK) moves students from facts to concepts to transferable generalisations. Structure of Process (SOP) builds skills, strategies and processes towards a performance. Teachers should decide whether a lesson is about understanding or doing, assess the two separately and avoid mixing them: teach the writing process first, then explore voice."
 summary: "When I first started exploring concept-based learning, one question kept coming back to me: “Should I focus on what my students need to understand, or what they need to do?"
 importedFrom: "https://tlriindia.com/2025/10/22/the-heart-of-deep-learning-understanding-structure-of-knowledge-sok-and-structure-of-process-sop/"
 ---
@@ -17,7 +18,7 @@ When I first started exploring concept-based learning, one question kept coming 
 
 “Should I focus on what my students need to understand, or what they need to do?”
 
-<img src="/images/blog/the-heart-of-deep-learning-understanding-structure-of-knowledge-sok-and-structure-of-process-sop/01.webp" alt="Image from the post: The Heart of Deep Learning- Understanding Structure of Knowledge (SOK) and Structure of Process (SOP)" width="765" height="537" loading="lazy" decoding="async" />
+<img src="/images/blog/the-heart-of-deep-learning-understanding-structure-of-knowledge-sok-and-structure-of-process-sop/01.webp" alt="Diagram comparing the Structure of Knowledge and Structure of Process, each a pyramid from facts up to theory." width="765" height="537" loading="lazy" decoding="async" />
 
 It sounded simple enough — until I realised that the answer lay in two deceptively simple but powerful frameworks: Structure of Knowledge (SOK) and Structure of Process (SOP).
 
@@ -29,7 +30,7 @@ That dual focus — thinking and doing — is, to me, the true heart of a future
 
 SOK helps students see the world through concepts, not just facts. It is the shift from memorising to making meaning.
 
-<img src="/images/blog/the-heart-of-deep-learning-understanding-structure-of-knowledge-sok-and-structure-of-process-sop/02.webp" alt="Image from the post: The Heart of Deep Learning- Understanding Structure of Knowledge (SOK) and Structure of Process (SOP)" width="232" height="217" loading="lazy" decoding="async" />
+<img src="/images/blog/the-heart-of-deep-learning-understanding-structure-of-knowledge-sok-and-structure-of-process-sop/02.webp" alt="Structure of Knowledge diagram using simple machines, where facts and concepts lead to the big idea about force." width="232" height="217" loading="lazy" decoding="async" />
 
 When I started using SOK in my planning, I noticed how students began to spot patterns and connections across subjects. They were no longer learning about things; they were learning through them.
 
@@ -74,7 +75,7 @@ If SOK is about what we understand, SOP is about what we do with that understand
 
 SOP helps students learn the “how” — the thinking strategies, the processes, the performances that turn ideas into action.
 
-<img src="/images/blog/the-heart-of-deep-learning-understanding-structure-of-knowledge-sok-and-structure-of-process-sop/03.webp" alt="Image from the post: The Heart of Deep Learning- Understanding Structure of Knowledge (SOK) and Structure of Process (SOP)" width="1047" height="725" loading="lazy" decoding="async" />
+<img src="/images/blog/the-heart-of-deep-learning-understanding-structure-of-knowledge-sok-and-structure-of-process-sop/03.webp" alt="Structure of Process diagram for a reading unit, linking concepts and skills to the idea that readers make inferences." width="1047" height="725" loading="lazy" decoding="async" />
 
 SOP’s core flow:
 

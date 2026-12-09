@@ -8,6 +8,7 @@ authorRole: ""
 audience: ["educators","parents"]
 curriculum: ["IB PYP"]
 theme: ["Teaching and Learning"]
+inShort: "Family stories, traditional games, recipes and the wisdom of elders are fading as screens replace time spent together. The problem is imbalance, not technology itself. A weekly gadget-free Echo Hour for talking to grandparents, playing traditional games and cooking, and a monthly device-free Detox Day, can help families reconnect with their roots."
 summary: "This blog has been created by a group of Grade 5 students as part of their PYP Exhibition inquiry under the transdisciplinary theme “Where We Are in Place and Time."
 importedFrom: "https://tlriindia.com/2026/03/19/are-we-slowly-losing-the-echoes-of-our-past-the-spark-that-started-it-all-voices-of-young-pyp-5-inquirers/"
 ---

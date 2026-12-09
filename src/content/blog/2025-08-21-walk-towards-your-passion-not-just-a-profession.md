@@ -8,11 +8,12 @@ audience: ["students"]
 curriculum: ["General"]
 theme: ["Self-Development"]
 coverImage: "/images/blog/walk-towards-your-passion-not-just-a-profession/01.webp"
-coverAlt: "Cover image for the post: Walk Towards Your Passion, Not Just a Profession"
+coverAlt: "Crayon-style lettering that reads when I grow up, with a small heart and balloon, about childhood dreams."
+inShort: "Instead of asking children what they want to be when they grow up, a better question is what makes them feel truly alive. A profession gives a title, but passion gives purpose. Noticing the activities where time vanishes and self-doubt fades helps young people find work that fits who they are, with passion as the fire and profession as the forge."
 summary: "🌱 Rethinking the Question From childhood, we’re conditioned to answer the wrong question—”What do you want to be when you grow up?"
 importedFrom: "https://tlriindia.com/2025/08/21/walk-towards-your-passion-not-just-a-profession/"
 ---
-<img src="/images/blog/walk-towards-your-passion-not-just-a-profession/01.webp" alt="InnerChange Life Coaching – &quot;When I grow up, I want to be myself&quot;" width="208" height="242" loading="lazy" decoding="async" />
+<img src="/images/blog/walk-towards-your-passion-not-just-a-profession/01.webp" alt="Crayon-style lettering that reads when I grow up, with a small heart and balloon, about childhood dreams." width="208" height="242" loading="lazy" decoding="async" />
 
 🌱 Rethinking the Question
 
@@ -28,7 +29,7 @@ That simple shift isn’t just about words—it’s about rewiring how we see ou
 
 🔥 Passion: Your Inner Compass:
 
-<img src="/images/blog/walk-towards-your-passion-not-just-a-profession/02.webp" alt="Image from the post: Walk Towards Your Passion, Not Just a Profession" width="316" height="158" loading="lazy" decoding="async" />
+<img src="/images/blog/walk-towards-your-passion-not-just-a-profession/02.webp" alt="Person walking away along a winding path toward a glowing sunset, showing a journey toward a goal." width="316" height="158" loading="lazy" decoding="async" />
 
 A profession gives you a title – passion gives you purpose.
 
@@ -72,7 +73,7 @@ You can be:
 
 Let passion be your fire, and profession be the forge that shapes it because a job feeds your wallet but the passion fuels your soul.
 
-<img src="/images/blog/walk-towards-your-passion-not-just-a-profession/03.webp" alt="Balancing Passion and Profession: A Guide to Successful Integration" width="348" height="145" loading="lazy" decoding="async" />
+<img src="/images/blog/walk-towards-your-passion-not-just-a-profession/03.webp" alt="Wooden blocks being rearranged so the word profession turns into the word passion." width="348" height="145" loading="lazy" decoding="async" />
 
 ✨ Final thought: live fully alive
 
@@ -91,4 +92,4 @@ Career Guidance & Placement Services.
 
 The Indian Public School – Salem.
 
-<img src="/images/blog/walk-towards-your-passion-not-just-a-profession/04.webp" alt="Image from the post: Walk Towards Your Passion, Not Just a Profession" width="982" height="871" loading="lazy" decoding="async" />
+<img src="/images/blog/walk-towards-your-passion-not-just-a-profession/04.webp" alt="Amutha A" width="982" height="871" loading="lazy" decoding="async" />

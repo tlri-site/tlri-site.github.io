@@ -1,0 +1,42 @@
+---
+// Privacy-friendly YouTube player (PRD F5): shows our own copy of the thumbnail and loads
+// nothing from YouTube until the visitor presses play. Then it uses youtube-nocookie.com.
+interface Props {
+  id: string;
+  title: string;
+  thumbnail?: string;
+}
+const { id, title, thumbnail } = Astro.props;
+---
+
+<div class="relative aspect-video w-full overflow-hidden rounded-[1.25rem] bg-navy-950 shadow-xl shadow-navy-900/20" data-yt={id} data-yt-title={title}>
+  {thumbnail && <img src={thumbnail} alt="" width="960" height="540" class="absolute inset-0 h-full w-full object-cover" loading="eager" fetchpriority="high" />}
+  <button
+    type="button"
+    class="group absolute inset-0 flex items-center justify-center bg-navy-950/25 transition-colors hover:bg-navy-950/10"
+    aria-label={`Play video: ${title}`}
+    data-yt-play>
+    <span class="flex h-16 w-16 items-center justify-center rounded-full bg-ember-600 text-white shadow-lg ring-4 ring-white/80 transition-transform group-hover:scale-105 sm:h-20 sm:w-20">
+      <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z" /></svg>
+    </span>
+  </button>
+</div>
+<p class="mt-2 text-sm text-muted">The video loads from YouTube when you press play.</p>
+
+<script>
+  document.addEventListener('astro:page-load', () => {
+    document.querySelectorAll<HTMLElement>('[data-yt]').forEach((box) => {
+      const button = box.querySelector<HTMLButtonElement>('[data-yt-play]');
+      button?.addEventListener('click', () => {
+        const iframe = document.createElement('iframe');
+        iframe.src = `https://www.youtube-nocookie.com/embed/${box.dataset.yt}?autoplay=1&rel=0`;
+        iframe.title = box.dataset.ytTitle ?? 'YouTube video';
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+        iframe.allowFullscreen = true;
+        iframe.className = 'absolute inset-0 h-full w-full';
+        box.replaceChildren(iframe);
+        iframe.focus();
+      });
+    });
+  });
+</script>

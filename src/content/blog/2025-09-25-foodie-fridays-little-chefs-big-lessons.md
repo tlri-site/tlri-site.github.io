@@ -8,13 +8,14 @@ audience: ["educators","parents"]
 curriculum: ["Early Years"]
 theme: ["Teaching and Learning"]
 coverImage: "/images/blog/foodie-fridays-little-chefs-big-lessons/01.webp"
-coverAlt: "Cover image for the post: Foodie Fridays: Little Chefs, Big Lessons"
+coverAlt: "Young children at a green table playing with toy fruit, wooden bowls and play-dough in a kitchen pretend-play activity."
+inShort: "Children copy what adults do more than what they say. Weekly cooking sessions, such as making lemonade, sandwiches or fruit salad with child-safe tools, help young children build fine motor skills, new words, turn-taking and healthy eating habits. Children also learn to clean up, and adults can build good habits by modelling care, presence and joy."
 summary: "Last Friday, a group of 5-year-olds proudly served sandwiches they had made themselves. Their joy reminded us of one truth: Children don’t just listen—they copy."
 importedFrom: "https://tlriindia.com/2025/09/25/foodie-fridays-little-chefs-big-lessons/"
 ---
 Last Friday, a group of 5-year-olds proudly served sandwiches they had made themselves. Their joy reminded us of one truth: Children don’t just listen—they copy.
 
-<img src="/images/blog/foodie-fridays-little-chefs-big-lessons/01.webp" alt="Image from the post: Foodie Fridays: Little Chefs, Big Lessons" width="1400" height="960" loading="lazy" decoding="async" />
+<img src="/images/blog/foodie-fridays-little-chefs-big-lessons/01.webp" alt="Young children at a green table playing with toy fruit, wooden bowls and play-dough in a kitchen pretend-play activity." width="1400" height="960" loading="lazy" decoding="async" />
 
 In our Early Years programme , we’ve embraced one simple truth:
 
@@ -27,7 +28,7 @@ What Is Foodie Friday?
 
 Every Friday, our classrooms come alive with the sounds, smells, and smiles of tiny chefs in action. Under warm guidance and within a safe, hygienic setup, our learners take charge of real-world kitchen tasks:
 
--   <img src="/images/blog/foodie-fridays-little-chefs-big-lessons/02.webp" alt="Image from the post: Foodie Fridays: Little Chefs, Big Lessons" width="720" height="1280" loading="lazy" decoding="async" />
+-   <img src="/images/blog/foodie-fridays-little-chefs-big-lessons/02.webp" alt="Young child in a green apron squeezing a lime with a hand juicer over steel bowls in a classroom." width="720" height="1280" loading="lazy" decoding="async" />
 
     Squeeze lemons to make tangy lemonade
 
@@ -55,7 +56,7 @@ Vocabulary blossoms through real-time, purposeful communication.
 🌟 Social-Emotional Growth
 Children collaborate, share, take turns, and cheer each other on—learning empathy and celebrating together.
 
-<img src="/images/blog/foodie-fridays-little-chefs-big-lessons/03.webp" alt="Image from the post: Foodie Fridays: Little Chefs, Big Lessons" width="662" height="1024" loading="lazy" decoding="async" />
+<img src="/images/blog/foodie-fridays-little-chefs-big-lessons/03.webp" alt="Infographic listing seven benefits of cooking with children, such as family time, math practice, confidence and life skills." width="662" height="1024" loading="lazy" decoding="async" />
 
 🌟 Healthy Eating Habits
 When they make it, they try it! Curiosity becomes courage as they taste fresh, wholesome food with pride.
@@ -106,4 +107,4 @@ Ms. Priya Dharshini N
 
 TIPS IB Erode ,Early Years Facilitator
 
-<img src="/images/blog/foodie-fridays-little-chefs-big-lessons/04.webp" alt="Image from the post: Foodie Fridays: Little Chefs, Big Lessons" width="346" height="297" loading="lazy" decoding="async" />
+<img src="/images/blog/foodie-fridays-little-chefs-big-lessons/04.webp" alt="Priyadharshini N" width="346" height="297" loading="lazy" decoding="async" />

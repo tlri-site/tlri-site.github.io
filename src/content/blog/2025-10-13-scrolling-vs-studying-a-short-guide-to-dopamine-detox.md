@@ -8,11 +8,12 @@ audience: ["students","educators"]
 curriculum: ["General"]
 theme: ["Self-Development"]
 coverImage: "/images/blog/scrolling-vs-studying-a-short-guide-to-dopamine-detox/01.webp"
-coverAlt: "Cover image for the post: Scrolling Vs Studying: A short guide to Dopamine Detox"
+coverAlt: "Cartoon split image: a sad boy scrolling on his phone, then a happy boy studying at a lamp-lit desk."
+inShort: "Scrolling gives the brain constant quick rewards, which makes slow, effortful study feel harder. Students can retrain the brain by noticing their scrolling triggers, keeping the phone in another room and studying in 25-minute focus sprints with short breaks. Non-screen rewards and set times for scrolling also help, and parents can model good phone habits and agree phone-free times."
 summary: "You might be familiar your own Sundays. Sundays, for me, follow a predictable pattern. I want to do a lot of productive family work. Yet, inevitably, I slide into doom-scrolling and binge-watching."
 importedFrom: "https://tlriindia.com/2025/10/13/scrolling-vs-studying-a-short-guide-to-dopamine-detox/"
 ---
-<img src="/images/blog/scrolling-vs-studying-a-short-guide-to-dopamine-detox/01.webp" alt="From Scrolling to Studying: How Students Can Reduce Social Media Use and  Focus Better" width="1400" height="788" loading="lazy" decoding="async" />
+<img src="/images/blog/scrolling-vs-studying-a-short-guide-to-dopamine-detox/01.webp" alt="Cartoon split image: a sad boy scrolling on his phone, then a happy boy studying at a lamp-lit desk." width="1400" height="788" loading="lazy" decoding="async" />
 
  You might be familiar your own Sundays. Sundays, for me, follow a predictable pattern. I want to do a lot of productive family work. Yet, inevitably, I slide into doom-scrolling and binge-watching. This leaves me desperate and dreading Monday’s return.
 
@@ -26,7 +27,7 @@ Imagine our brain having a little reward button. Every time something fun or exc
 
 Brain says,
 
-<img src="/images/blog/scrolling-vs-studying-a-short-guide-to-dopamine-detox/02.webp" alt="Image from the post: Scrolling Vs Studying: A short guide to Dopamine Detox" width="711" height="440" loading="lazy" decoding="async" />
+<img src="/images/blog/scrolling-vs-studying-a-short-guide-to-dopamine-detox/02.webp" alt="Illustration of brains walking a road towards a phone power icon, saying that mastering dopamine means mastering life." width="711" height="440" loading="lazy" decoding="async" />
 
 “Ahh, that feels good! Scrolling through Instagram, YouTube reels, Snapchat, or even endless news feeds? That’s like hitting the dopamine button constantly.
 
@@ -53,7 +54,7 @@ High school life is challenging but not constantly rewarding. There’s so much 
 
 So what happens?
 
-<img src="/images/blog/scrolling-vs-studying-a-short-guide-to-dopamine-detox/03.webp" alt="Digital Detox: Why Taking a Break from Technology Can Improve Your  Well-Being: Bernadette H. Schell: Greenwood - Bloomsbury" width="540" height="815" loading="lazy" decoding="async" />
+<img src="/images/blog/scrolling-vs-studying-a-short-guide-to-dopamine-detox/03.webp" alt="Book cover titled Digital Detox, showing a phone wrapped in chains and a padlock." width="540" height="815" loading="lazy" decoding="async" />
 
 1.  Stress builds up.
 2.  Grabbing the phone for a quick escape (dopamine hit!).
@@ -75,7 +76,7 @@ Ready to break the cycle and boost your focus? Here’s your battle plan, broken
 1.  Become a Scroll Detective (Awareness is Key!):
 For 2-3 days, just notice when and why you pick up your phone to scroll mindlessly. Bored? Stressed avoiding homework? Waiting for something? Write it down or use a phone tracker (Screen Time on iOS, Digital Wellbeing on Android). Shocking data = motivation!
 
-<img src="/images/blog/scrolling-vs-studying-a-short-guide-to-dopamine-detox/04.webp" alt="Pomodoro Technique Method to increase your effectiveness." width="828" height="466" loading="lazy" decoding="async" />
+<img src="/images/blog/scrolling-vs-studying-a-short-guide-to-dopamine-detox/04.webp" alt="Infographic of the Pomodoro Technique: work 25 minutes, rest 5, repeat four times, then take a longer break." width="828" height="466" loading="lazy" decoding="async" />
 
 Try identifying the triggers. Is it sitting down at your desk? A difficult problem? Seeing a notification? Knowing your triggers helps you prepare.
 
@@ -101,7 +102,7 @@ Kids notice. Be mindful of your own phone habits, especially during family time.
 Agree as a family on places (dinner table, bedrooms?) and times (e.g., 1 hour before bed, during homework blocks), where phones are off-limits for everyone.
 Focus on Environment, Not Control: Help them set up a calm study space (good, well-lit comfortable, phone-free). Offer study tools (timer, noise-cancelling headphones).
 
-<img src="/images/blog/scrolling-vs-studying-a-short-guide-to-dopamine-detox/05.webp" alt="Image from the post: Scrolling Vs Studying: A short guide to Dopamine Detox" width="820" height="542" loading="lazy" decoding="async" />
+<img src="/images/blog/scrolling-vs-studying-a-short-guide-to-dopamine-detox/05.webp" alt="Adult points at a notebook while a young girl with glasses rests her chin on her hand, looking away from her homework." width="820" height="542" loading="lazy" decoding="async" />
 
 Recognize Effort, Not Just Results: Praise them for trying the Pomodoro technique, for putting their phone away, for noticing their triggers. Changing habits is hard!.
 
@@ -117,7 +118,7 @@ So start now! Experiment by starting any one strategy from the list above. Your 
 
 Blog By-
 
-<img src="/images/blog/scrolling-vs-studying-a-short-guide-to-dopamine-detox/06.webp" alt="Image from the post: Scrolling Vs Studying: A short guide to Dopamine Detox" width="853" height="1280" loading="lazy" decoding="async" />
+<img src="/images/blog/scrolling-vs-studying-a-short-guide-to-dopamine-detox/06.webp" alt="Madan Kumar PC" width="853" height="1280" loading="lazy" decoding="async" />
 
 Mr. Madan Kumar
 

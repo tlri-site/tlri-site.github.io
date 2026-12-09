@@ -1,0 +1,116 @@
+---
+// One page per recording (PRD F5): video (loads on play), short summary, link to YouTube.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import YouTubePlayer from '../../components/YouTubePlayer.astro';
+import WebinarCard from '../../components/WebinarCard.astro';
+import { allWebinars, webinarUrl, webinarDate, durationLabel, isoDuration, watchUrl, relatedWebinars, type Webinar } from '../../lib/webinars';
+import site from '../../data/site.json';
+
+export async function getStaticPaths() {
+  const all = await allWebinars();
+  return all.map((w) => ({ params: { slug: w.id }, props: { w, all } }));
+}
+
+interface Props {
+  w: Webinar;
+  all: Webinar[];
+}
+const { w, all } = Astro.props;
+const { title, theme, series, curriculum, speakers, summary, approvedSummary, takeaways, duration, thumbnail, youtubeId, date } = w.data;
+const about = approvedSummary || summary;
+const related = relatedWebinars(w, all);
+const hubFor = (c: string) => site.curricula.find((x) => x.tag === c);
+const description = about || `${title}${speakers.length ? `, by ${speakers.join(', ')}` : ''}. A free professional learning recording from TLRI.`;
+const shortTitle = title.length > 58 ? title.replace(/\s+by\s+.+$/i, '') : undefined;
+
+const video = {
+  '@type': 'VideoObject',
+  name: title,
+  description,
+  thumbnailUrl: thumbnail ? new URL(thumbnail, Astro.site).href : `https://i.ytimg.com/vi/${youtubeId}/hqdefault.jpg`,
+  uploadDate: date.toISOString().slice(0, 10),
+  ...(isoDuration(duration) ? { duration: isoDuration(duration) } : {}),
+  embedUrl: `https://www.youtube-nocookie.com/embed/${youtubeId}`,
+  contentUrl: watchUrl(w),
+  publisher: { '@id': new URL('/#organization', Astro.site).href },
+  inLanguage: 'en-IN',
+};
+---
+
+<BaseLayout
+  title={title}
+  seoTitle={shortTitle && shortTitle.length >= 10 ? shortTitle : undefined}
+  description={description}
+  image={thumbnail || undefined}
+  breadcrumbs={[{ name: 'Webinars', href: '/webinars/' }, { name: title, href: webinarUrl(w) }]}
+  schema={[video]}>
+  <article class="container-page max-w-5xl py-10 sm:py-14">
+    <a href="/webinars/" class="eyebrow -my-3 inline-flex min-h-11 items-center hover:underline">← All webinars</a>
+    <h1 class="mt-3 text-[2rem] leading-tight sm:text-[2.6rem]">{title}</h1>
+    <p class="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-[0.95rem] text-muted">
+      {speakers.length > 0 && <span class="font-semibold text-navy-900">{speakers.join(', ')}</span>}
+      <time datetime={date.toISOString().slice(0, 10)}>{webinarDate(w)}</time>
+      {duration && <span>{durationLabel(duration)}</span>}
+    </p>
+    <ul class="mt-4 flex flex-wrap gap-2 text-sm" aria-label="Topics">
+      {theme && <li><a href={`/webinars/?theme=${encodeURIComponent(theme)}`} class="inline-flex min-h-9 items-center rounded-full bg-leaf-50 px-3 font-medium text-leaf-700 ring-1 ring-leaf-100">{theme}</a></li>}
+      {series && <li><a href={`/webinars/?series=${encodeURIComponent(series)}`} class="inline-flex min-h-9 items-center rounded-full bg-ember-50 px-3 font-medium text-ember-700 ring-1 ring-ember-100">{series}</a></li>}
+      {
+        curriculum.map((c) => (
+          <li>
+            <a href={`/${hubFor(c)?.slug ?? 'every-educator'}/`} class="inline-flex min-h-9 items-center rounded-full bg-navy-50 px-3 font-medium text-navy-800 ring-1 ring-navy-100">
+              {hubFor(c)?.name ?? c}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <div class="mt-8">
+      <YouTubePlayer id={youtubeId} title={title} thumbnail={thumbnail} />
+    </div>
+
+    <div class="mt-8 grid gap-8 md:grid-cols-[1fr_auto] md:items-start">
+      <div>
+        {
+          about && (
+            <section aria-labelledby="about-h">
+              <h2 id="about-h" class="text-2xl">About this session</h2>
+              <p class="mt-3 max-w-[65ch] text-lg leading-relaxed text-ink">{about}</p>
+            </section>
+          )
+        }
+        {
+          takeaways.length > 0 && (
+            <section aria-labelledby="takeaways-h" class="mt-8">
+              <h2 id="takeaways-h" class="text-2xl">Three takeaways</h2>
+              <ol class="mt-3 max-w-[65ch] list-decimal space-y-2 pl-6 text-lg text-ink">
+                {takeaways.map((t) => <li>{t}</li>)}
+              </ol>
+            </section>
+          )
+        }
+      </div>
+      <div class="flex flex-wrap gap-3 md:flex-col" data-pagefind-ignore>
+        <a href={watchUrl(w)} target="_blank" rel="noopener" class="btn btn-primary">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.8 15V9l5.8 3-5.8 3Z" /></svg>
+          Watch on YouTube
+        </a>
+        <a href={`https://wa.me/?text=${encodeURIComponent(`${title} ${new URL(webinarUrl(w), Astro.site).href}`)}`} target="_blank" rel="noopener" class="btn btn-ghost">Share on WhatsApp</a>
+      </div>
+    </div>
+  </article>
+
+  {
+    related.length > 0 && (
+      <section class="container-page max-w-5xl" aria-labelledby="related-h" data-pagefind-ignore>
+        <h2 id="related-h" class="text-3xl">More recordings</h2>
+        <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {related.map((r) => (
+            <li><WebinarCard webinar={r} /></li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+</BaseLayout>

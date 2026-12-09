@@ -8,7 +8,8 @@ audience: ["educators"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]
 coverImage: "/images/blog/ninaivugal-where-every-memory-became-a-story/01.webp"
-coverAlt: "Cover image for the post: Ninaivugal – Where Every Memory Became a Story"
+coverAlt: "Cover of a Grade 5 memory book, Ninaivugal, showing students in school uniform posed on steps, looking up."
+inShort: "Ninaivugal, Tamil for \"memories\", is a book written by a Grade 5 class about their school year, from projects and events to honest feelings. Letting children write their own story of the year gives them a voice and a keepsake to look back on. Teachers are encouraged to make time for projects like this and let children take the lead."
 summary: "How It All Started Some school years come and go like clockwork—lessons, exams, and goodbyes. But the year 2024–25 was different. It had its spark, its madness, and a kind of magic that made it impossible to forget."
 importedFrom: "https://tlriindia.com/2025/08/08/ninaivugal-where-every-memory-became-a-story/"
 ---
@@ -20,7 +21,7 @@ It had its spark, its madness, and a kind of magic that made it impossible to fo
 
 “Ninaivugal” means memories in Tamil, and this book is exactly that—a collection of little moments, big events, and honest reflections by my Grade 5 learners, poured straight from their hearts into words.
 
-<img src="/images/blog/ninaivugal-where-every-memory-became-a-story/01.webp" alt="Image from the post: Ninaivugal – Where Every Memory Became a Story" width="1122" height="827" loading="lazy" decoding="async" />
+<img src="/images/blog/ninaivugal-where-every-memory-became-a-story/01.webp" alt="Cover of a Grade 5 memory book, Ninaivugal, showing students in school uniform posed on steps, looking up." width="1122" height="827" loading="lazy" decoding="async" />
 
 From laughter to life lessons, from bike rides to bake sales, here’s just a glimpse of what filled our year:
 
@@ -76,7 +77,7 @@ To my dear learners, thank you for trusting me with your stories. I hope you’l
 
 Link : [https://theindianpublicschool.aflip.in/NINAIVUKAL-TRICHY-GR5](https://theindianpublicschool.aflip.in/NINAIVUKAL-TRICHY-GR5)
 
-<img src="/images/blog/ninaivugal-where-every-memory-became-a-story/02.webp" alt="Image from the post: Ninaivugal – Where Every Memory Became a Story" width="811" height="1062" loading="lazy" decoding="async" />
+<img src="/images/blog/ninaivugal-where-every-memory-became-a-story/02.webp" alt="Abhinaya" width="811" height="1062" loading="lazy" decoding="async" />
 
 With all my heart,
 Abinaya.

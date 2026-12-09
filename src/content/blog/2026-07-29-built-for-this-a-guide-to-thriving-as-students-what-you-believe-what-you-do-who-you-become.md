@@ -9,11 +9,12 @@ audience: ["students"]
 curriculum: ["General"]
 theme: ["Self-Development"]
 coverImage: "/images/blog/built-for-this-a-guide-to-thriving-as-students-what-you-believe-what-you-do-who-you-become/01.webp"
-coverAlt: "Cover image for the post: Built For This: A Guide to Thriving as students What you believe. What you do. Who you become"
+coverAlt: "Student with a backpack climbing steps labelled Start, Think, Analysis, Planning, Try, Do, Keep on doing and Success."
+inShort: "What separates thriving students from struggling ones is belief, not talent: ability grows with effort, and struggle is a sign of learning. Five things then drive success: real understanding, aiming at where the world is going, showing up every day, practising under timed conditions and finding inner drive. Steady systems and managing energy add an extra edge."
 summary: "There is a version of you that is fully into your work, curious, and building towards something that matters. And there is another version that is worried, always reacting, and doing just enough to get by."
 importedFrom: "https://tlriindia.com/2026/07/29/built-for-this-a-guide-to-thriving-as-students-what-you-believe-what-you-do-who-you-become/"
 ---
-<img src="/images/blog/built-for-this-a-guide-to-thriving-as-students-what-you-believe-what-you-do-who-you-become/01.webp" alt="Image from the post: Built For This: A Guide to Thriving as students What you believe. What you do. Who you become" width="600" height="400" loading="lazy" decoding="async" />
+<img src="/images/blog/built-for-this-a-guide-to-thriving-as-students-what-you-believe-what-you-do-who-you-become/01.webp" alt="Student with a backpack climbing steps labelled Start, Think, Analysis, Planning, Try, Do, Keep on doing and Success." width="600" height="400" loading="lazy" decoding="async" />
 
 There is a version of you that is fully into your work, curious, and building towards something that matters. And there is another version that is worried, always reacting, and doing just enough to get by. It is not talent or the time you have , that separates the two versions. It is the self-awareness and the belief that you have about yourself..Everyone wishes to go further than where they are right now. Growth mindset is what exactly is needed. There are three parts to it: the beliefs that shape your results, the five things that drive personal excellence, and the extra edge that some have to stand out.
 
@@ -31,7 +32,7 @@ Once you have your thinking sorted out, success comes down to five things.
 
 1.  Create Real Knowledge
 
-<img src="/images/blog/built-for-this-a-guide-to-thriving-as-students-what-you-believe-what-you-do-who-you-become/02.webp" alt="Image from the post: Built For This: A Guide to Thriving as students What you believe. What you do. Who you become" width="450" height="337" loading="lazy" decoding="async" />
+<img src="/images/blog/built-for-this-a-guide-to-thriving-as-students-what-you-believe-what-you-do-who-you-become/02.webp" alt="Woman leading a team discussion at a whiteboard titled Future-proof skills: collaboration, thinking, emotional intelligence." width="450" height="337" loading="lazy" decoding="async" />
 
 Build knowledge and skill that is truly your own and the will in turn help in building your identity. It is not what is- borrowed from last-minute notes, memorised without understanding. A subject you really understand will help you beyond exams. It will help you face life challenges.
 
@@ -81,7 +82,7 @@ Fear can get you started, but it cannot keep you going. Find the fuel that comes
 
 The Extra Edge
 
-<img src="/images/blog/built-for-this-a-guide-to-thriving-as-students-what-you-believe-what-you-do-who-you-become/03.webp" alt="Image from the post: Built For This: A Guide to Thriving as students What you believe. What you do. Who you become" width="478" height="267" loading="lazy" decoding="async" />
+<img src="/images/blog/built-for-this-a-guide-to-thriving-as-students-what-you-believe-what-you-do-who-you-become/03.webp" alt="Illustration of a person meditating, circled by a clock, compass, moon, running shoe and folders, showing healthy habits." width="478" height="267" loading="lazy" decoding="async" />
 
 The five things above are needed, but on their own they are not enough. The students who go from good to really good usually work on a second set of skills as well. Here are five more that set apart the ones who just meet the mark from the ones who truly stand out.
 
@@ -97,7 +98,7 @@ Manage Your Energy, Not Just Your Time.  Nothing will work when you are tired or
 
 The Recipe for a Good Life
 
-<img src="/images/blog/built-for-this-a-guide-to-thriving-as-students-what-you-believe-what-you-do-who-you-become/04.webp" alt="Image from the post: Built For This: A Guide to Thriving as students What you believe. What you do. Who you become" width="587" height="390" loading="lazy" decoding="async" />
+<img src="/images/blog/built-for-this-a-guide-to-thriving-as-students-what-you-believe-what-you-do-who-you-become/04.webp" alt="Smiling student with a backpack and book walking up outdoor steps in front of a school building." width="587" height="390" loading="lazy" decoding="async" />
 
 Not all successful students are talented, or hard-working. They are the ones who have put all five things together at once. They build real knowledge. They stay aimed at where the world is going. They show up every day. They deliver when it counts. And they keep themselves going on something.
 
@@ -109,7 +110,7 @@ Start with one thing. Start today.
 
 Blog By,
 
-<img src="/images/blog/built-for-this-a-guide-to-thriving-as-students-what-you-believe-what-you-do-who-you-become/05.webp" alt="Image from the post: Built For This: A Guide to Thriving as students What you believe. What you do. Who you become" width="853" height="1280" loading="lazy" decoding="async" />
+<img src="/images/blog/built-for-this-a-guide-to-thriving-as-students-what-you-believe-what-you-do-who-you-become/05.webp" alt="Madan Kumar PC" width="853" height="1280" loading="lazy" decoding="async" />
 
 Mr.MadanKumar.P.C
 

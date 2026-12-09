@@ -41,12 +41,18 @@ const webinars = defineCollection({
     title: z.string(),
     date: z.coerce.date(),
     youtubeId: z.string().regex(/^[\w-]{11}$/),
-    theme,
+    // One of the six themes. Empty for "Our Impact" videos.
+    theme: theme.optional(),
     series: z.string().optional(),
     curriculum: z.array(curriculum).min(1),
     speakers: z.array(z.string()).default([]),
-    summary: z.string(),
-    takeaways: z.array(z.string()).length(3),
+    // The video's own YouTube description, trimmed. Empty when YouTube has none.
+    summary: z.string().default(''),
+    // A fuller summary and three takeaways, added only after approval.
+    approvedSummary: z.string().optional(),
+    takeaways: z.array(z.string()).max(3).default([]),
+    duration: z.number().optional(), // seconds
+    thumbnail: z.string().default(''),
     relatedResources: z.array(z.string()).default([]),
   }),
 });

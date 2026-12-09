@@ -8,13 +8,14 @@ audience: ["educators","students"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]
 coverImage: "/images/blog/growth-mindset-in-math-life/01.webp"
-coverAlt: "Cover image for the post: Growth Mindset in Math & Life"
+coverAlt: "Two wooden head silhouettes facing each other, one with a brain labelled Fixed Mindset and the other Growth Mindset."
+inShort: "A growth mindset, the belief that ability grows with effort, helps students who think they are not \"math people\" keep trying. Teachers can use small-group peer explanation, real-world links, praise for effort over correctness, stories of mathematicians who struggled and regular reflections on progress. When a student says \"I can't do this\", adding the word \"yet\" is where growth begins."
 summary: "“What if making mistakes in math could be the very thing that makes you smarter?” Growth vs."
 importedFrom: "https://tlriindia.com/2025/09/08/growth-mindset-in-math-life/"
 ---
 “What if making mistakes in math could be the very thing that makes you smarter?”
 
-<img src="/images/blog/growth-mindset-in-math-life/01.webp" alt="Image from the post: Growth Mindset in Math &amp; Life" width="736" height="491" loading="lazy" decoding="async" />
+<img src="/images/blog/growth-mindset-in-math-life/01.webp" alt="Two wooden head silhouettes facing each other, one with a brain labelled Fixed Mindset and the other Growth Mindset." width="736" height="491" loading="lazy" decoding="async" />
 
 ## Growth vs. Fixed Mindset
 
@@ -44,7 +45,7 @@ long-term success in careers and relationships. Psychological research shows peo
 
 use better coping strategies, recover faster from setbacks, and even earn higher life satisfaction.
 
-<img src="/images/blog/growth-mindset-in-math-life/02.webp" alt="Image from the post: Growth Mindset in Math &amp; Life" width="593" height="319" loading="lazy" decoding="async" />
+<img src="/images/blog/growth-mindset-in-math-life/02.webp" alt="Collage of six illustrations: maths shapes and formulas, shoppers, a cost graphic, a student thinking and a business chart." width="593" height="319" loading="lazy" decoding="async" />
 
 Growth Mindset in Life: Beyond Equations
 
@@ -126,4 +127,4 @@ Secondary Math Facilitator,
 
 TIPS, Erode, CBSE
 
-<img src="/images/blog/growth-mindset-in-math-life/03.webp" alt="Image from the post: Growth Mindset in Math &amp; Life" width="268" height="223" loading="lazy" decoding="async" />
+<img src="/images/blog/growth-mindset-in-math-life/03.webp" alt="Sriram C" width="268" height="223" loading="lazy" decoding="async" />

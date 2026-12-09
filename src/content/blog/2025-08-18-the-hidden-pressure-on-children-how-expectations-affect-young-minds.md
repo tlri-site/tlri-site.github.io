@@ -9,7 +9,8 @@ audience: ["parents","educators"]
 curriculum: ["General"]
 theme: ["Inclusivity and Wellbeing"]
 coverImage: "/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/01.webp"
-coverAlt: "Cover image for the post: The Hidden Pressure on Children: How Expectations Affect Young Minds"
+coverAlt: "Line drawing of five children sitting alone with heads down or covered, showing worry and stress."
+inShort: "Many children today carry stress from packed schedules and adult expectations, and some feel they must perform to earn love. Children need play, time to be heard and adults who believe in them. Adults can keep expectations realistic, celebrate effort and small wins, listen without anger when children fail, and make it clear that love does not depend on results."
 summary: "Rethinking Expectations and the Emotional Weight We Place on Young Minds It was a regular school morning when Aditi walked up to me and said something that shook me a little. “Ma’am, I’m really stressed."
 importedFrom: "https://tlriindia.com/2025/08/18/the-hidden-pressure-on-children-how-expectations-affect-young-minds/"
 ---
@@ -33,11 +34,11 @@ We think we’re giving them the best, premium education, nutritious food, extra
 
 -   Do they feel seen, heard, and trusted?
 
-<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/01.webp" alt="Image from the post: The Hidden Pressure on Children: How Expectations Affect Young Minds" width="644" height="214" loading="lazy" decoding="async" />
+<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/01.webp" alt="Line drawing of five children sitting alone with heads down or covered, showing worry and stress." width="644" height="214" loading="lazy" decoding="async" />
 
 The Invisible Timetable They Carry
 
-<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/02.webp" alt="Image from the post: The Hidden Pressure on Children: How Expectations Affect Young Minds" width="400" height="400" loading="lazy" decoding="async" />
+<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/02.webp" alt="Illustration of a boy with his hands on his head and tears, surrounded by pointing hands, showing pressure on children." width="400" height="400" loading="lazy" decoding="async" />
 
 Let’s take a look at the daily rhythm of many children today:
 
@@ -101,7 +102,7 @@ How innocent they are.
 
 We’re pushing these young minds in two opposite ways:
 
-<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/03.webp" alt="Image from the post: The Hidden Pressure on Children: How Expectations Affect Young Minds" width="711" height="491" loading="lazy" decoding="async" />
+<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/03.webp" alt="Collage of children enjoying free play: laughing on grass, splashing in puddles and playing in mud." width="711" height="491" loading="lazy" decoding="async" />
 
 -   With either too much expectation or no expectation at all.
 
@@ -133,7 +134,7 @@ So let’s pause. Let’s reflect.
 
 What Your Child Needs Most: Your Belief, Not Just Your Expectations
 
-<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/04.webp" alt="Image from the post: The Hidden Pressure on Children: How Expectations Affect Young Minds" width="797" height="438" loading="lazy" decoding="async" />
+<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/04.webp" alt="Two adults pressing a girl over her homework while she covers her ears, showing pressure at home." width="797" height="438" loading="lazy" decoding="async" />
 
 Let’s loosen the invisible threads of stress and tighten the invisible thread of BELIEF.
 
@@ -149,7 +150,7 @@ Here’s a simple guide to help us reflect:
 
 <table><tbody><tr><td><p>WHAT CAN YOU DO?</p></td><td><p>WHAT YOU SHOULD AVOID</p></td></tr><tr><td><p>Believe in your child and their unique strengths.</p></td><td><p>X Don’t compare your child with others — it kills confidence.</p></td></tr><tr><td><p>Help them identify their passion and support them in pursuing it.</p></td><td><p>X Don’t force your unfulfilled dreams or ambitions on them.</p></td></tr><tr><td><p>Keep realistic</p><p>expectations – not too high, not too low.</p></td><td><p>X Don’t burden them with constant pressure to perform.</p></td></tr><tr><td><p>Listen when they fail – be their safe space.</p></td><td><p>X Don’t react with anger, disappointment, or</p><p>sarcasm when they share setbacks.</p></td></tr><tr><td><p>Celebrate small wins and efforts, not just results.</p></td><td><p>X Don’t only praise outcomes or top scores.</p></td></tr><tr><td><p>Encourage open conversations about school, friends, and emotions.</p></td><td><p>X Don’t dismiss their feelings as “silly” or</p><p>“dramatic'”</p></td></tr><tr><td><p>Let them know your love is unconditional</p></td><td><p>X Don’t make your love or approval feel performance-based</p></td></tr><tr><td><p>Stand by them – privately and publicly. Be their protector</p></td><td><p>X Don’t shame or scold them in front of others</p></td></tr></tbody></table>
 
-<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/05.webp" alt="Image from the post: The Hidden Pressure on Children: How Expectations Affect Young Minds" width="741" height="489" loading="lazy" decoding="async" />
+<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/05.webp" alt="An adult gently holding a child's hands in both of theirs, showing comfort and support." width="741" height="489" loading="lazy" decoding="async" />
 
 Children celebrate growth. We need to celebrate it with them.
 
@@ -169,4 +170,4 @@ IB PYP Facilitator, Erode
 
 The Indian Public School
 
-<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/06.webp" alt="Image from the post: The Hidden Pressure on Children: How Expectations Affect Young Minds" width="351" height="351" loading="lazy" decoding="async" />
+<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/06.webp" alt="Mehala Rajendran" width="351" height="351" loading="lazy" decoding="async" />

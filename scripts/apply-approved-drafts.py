@@ -27,11 +27,23 @@ def text(draft, mine):
     return (str(mine).strip() if mine and str(mine).strip() else str(draft or "").strip())
 
 
+# Author portraits: Madan clears the description, and the author's name is used instead.
+posts = json.loads((ROOT / "scripts" / "blog-posts.json").read_text(encoding="utf-8"))
+author_of = {p["address"].strip("/").split("/")[-1]: p["author"] for p in posts}
+AUTHOR_PORTRAITS = {"/images/blog/you-are-your-only-competition/05.webp"}  # same portrait as another cleared row
+
 images, summaries, faq = {}, {}, []
+portraits = 0
 for row in wb["Image descriptions"].iter_rows(min_row=2, values_only=True):
     _pic, _blog, path, draft, ok, mine = (list(row) + [None] * 6)[:6]
-    if path and approved(ok):
-        images[path] = text(draft, mine)
+    if not path or not approved(ok):
+        continue
+    value = text(draft, mine)
+    if not value or path in AUTHOR_PORTRAITS:
+        value = author_of.get(path.split("/")[3], "")
+        portraits += 1
+    if value:
+        images[path] = value
 for row in wb["In short"].iter_rows(min_row=2, values_only=True):
     _blog, draft, ok, mine, slug = (list(row) + [None] * 5)[:5]
     if slug and approved(ok):
@@ -49,5 +61,5 @@ def write(path, data):
 write(ROOT / "scripts" / "blog-image-descriptions.json", images)
 write(ROOT / "scripts" / "blog-in-short.json", summaries)
 write(ROOT / "src" / "data" / "faq-work-with-us.json", faq)
-print(f"Approved: {len(images)} image descriptions, {len(summaries)} summaries, {len(faq)} FAQ items.")
+print(f"Approved: {len(images)} image descriptions ({portraits} author portraits named), {len(summaries)} summaries, {len(faq)} FAQ items.")
 print("Next: node scripts/import-blog.mjs, then build.")

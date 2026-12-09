@@ -8,7 +8,8 @@ audience: ["educators"]
 curriculum: ["General"]
 theme: ["Technology"]
 coverImage: "/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/cover.webp"
-coverAlt: "Cover image for the post: Your Digital Stuff is a Mess? Let’s Fix It!"
+coverAlt: "Overhead view of a messy desk with a laptop, sticky notes, pens, crumpled paper and a coffee cup."
+inShort: "Digital clutter wastes time, causes stress and puts work at risk. Following Tiago Forte's PARA idea, files should be organised around current projects, with a separate folder for things kept for later. Students can start small by clearing the Downloads folder, unsubscribing from unwanted emails, adding deadlines and reminders to a calendar, and using strong passwords and backups."
 summary: "We live in world where information is oil. With the Fear Of Missing Out (FOMO), we have become digital hoarders. What do you hoard in this digital world? A nice article about something you like – you save it!."
 importedFrom: "https://tlriindia.com/2025/07/02/your-digital-stuff-is-a-mess-lets-fix-it/"
 ---
@@ -22,7 +23,7 @@ A website that is lovely- you bookmark it!
 
 Hoarding is not a problem but not organizing it – is a problem.
 
-<img src="/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/01.webp" alt="Image from the post: Your Digital Stuff is a Mess? Let’s Fix It!" width="1400" height="990" loading="lazy" decoding="async" />
+<img src="/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/01.webp" alt="Computer desktop crowded with scattered folders, documents and images, showing digital clutter." width="1400" height="990" loading="lazy" decoding="async" />
 
 Because of not organizing them properly – what you end up with is –  Folders everywhere. You can’t find that important file you saved somewhere? Emails accumulating?
 
@@ -40,7 +41,7 @@ So, when it’s disorganized:
 
 ● **You Get Stressed:** Digital stress is real. Can’t locate that important project? Missed a deadline since it was hidden in your email? That will stress you out.
 
-<img src="/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/02.webp" alt="Image from the post: Your Digital Stuff is a Mess? Let’s Fix It!" width="1400" height="990" loading="lazy" decoding="async" />
+<img src="/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/02.webp" alt="Overhead view of a messy desk with a laptop, sticky notes, pens, crumpled paper and a coffee cup." width="1400" height="990" loading="lazy" decoding="async" />
 
 ● **Things Get Lost:** Vital assignments, sweet ideas you bookmarked, login information. zapped! Vanished in the mess.
 
@@ -108,7 +109,7 @@ Unsubscribe from Annoying Emails: Look at emails from stores or websites you don
 
 Organizing your digital life may sound dull, but I promise, it’s life-changing. You’ll spend less time, misplace less, meet deadlines, and feel HUGELY less stressed about school.
 
-<img src="/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/03.webp" alt="Image from the post: Your Digital Stuff is a Mess? Let’s Fix It!" width="1400" height="990" loading="lazy" decoding="async" />
+<img src="/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/03.webp" alt="Illustration of a person facing giant tree trunks covered in email and notification icons, showing digital overload." width="1400" height="990" loading="lazy" decoding="async" />
 
 ### **Your Easy Challenge (Choose ONE!):**
 
@@ -123,7 +124,7 @@ Forte, Tiago. *Building a Second Brain: A Proven Method to Organize Your Digital
 
 **
 
-<img src="/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/04.webp" alt="Image from the post: Your Digital Stuff is a Mess? Let’s Fix It!" width="340" height="333" loading="lazy" decoding="async" />
+<img src="/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/04.webp" alt="Madan Kumar PC" width="340" height="333" loading="lazy" decoding="async" />
 
 **
 

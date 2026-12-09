@@ -9,7 +9,8 @@ audience: ["educators"]
 curriculum: ["Early Years"]
 theme: ["Teaching and Learning"]
 coverImage: "/images/blog/through-the-eyes-of-a-storyteller-how-stories-build-connection-with-children/01.webp"
-coverAlt: "Cover image for the post: Through the Eyes of a Storyteller: How Stories Build Connection with Children"
+coverAlt: "Teacher showing a picture book to a circle of laughing young children seated on the floor."
+inShort: "Children need connection more than correction, and stories offer a gentle way to give it. Stories such as The Lizard's Tail and The Lion's Feast let children laugh, reflect and learn about patience or keeping promises without lectures or shame. When a child misbehaves or forgets, adults can reach for a story instead of rushing to correct."
 summary: "“When a child feels truly seen, they begin to see themselves differently.” As a storyteller, I have often watched little eyes widen with wonder, giggle with glee, or glisten with the quiet ache of knowing."
 importedFrom: "https://tlriindia.com/2025/08/21/through-the-eyes-of-a-storyteller-how-stories-build-connection-with-children/"
 ---
@@ -17,7 +18,7 @@ importedFrom: "https://tlriindia.com/2025/08/21/through-the-eyes-of-a-storytelle
 
 As a storyteller, I have often watched little eyes widen with wonder, giggle with glee, or glisten with the quiet ache of knowing. Stories do what no instruction manual can — they bypass resistance and speak directly to the soul.
 
-<img src="/images/blog/through-the-eyes-of-a-storyteller-how-stories-build-connection-with-children/01.webp" alt="Image from the post: Through the Eyes of a Storyteller: How Stories Build Connection with Children" width="275" height="183" loading="lazy" decoding="async" />
+<img src="/images/blog/through-the-eyes-of-a-storyteller-how-stories-build-connection-with-children/01.webp" alt="Teacher showing a picture book to a circle of laughing young children seated on the floor." width="275" height="183" loading="lazy" decoding="async" />
 
 In my years of being with children — listening, guiding, facilitating — I’ve come to realize that what they need most is not correction, but connection. Not the pointing finger, but the open hand.
 
@@ -31,7 +32,7 @@ The Lizard’s Tail
 
 By Shobha Viswanath
 
-<img src="/images/blog/through-the-eyes-of-a-storyteller-how-stories-build-connection-with-children/02.webp" alt="Image from the post: Through the Eyes of a Storyteller: How Stories Build Connection with Children" width="171" height="170" loading="lazy" decoding="async" />
+<img src="/images/blog/through-the-eyes-of-a-storyteller-how-stories-build-connection-with-children/02.webp" alt="Cover of the children's picture book The Lizard's Tail, with a green lizard on a blue elephant." width="171" height="170" loading="lazy" decoding="async" />
 
 A little lizard loses his tail in fright when a girl opens a drawer. Unsettled and scared, he runs to his
 
@@ -72,7 +73,7 @@ The Lion’s Feast
 
 By Lavanya Karthik
 
-<img src="/images/blog/through-the-eyes-of-a-storyteller-how-stories-build-connection-with-children/03.webp" alt="Image from the post: Through the Eyes of a Storyteller: How Stories Build Connection with Children" width="191" height="188" loading="lazy" decoding="async" />
+<img src="/images/blog/through-the-eyes-of-a-storyteller-how-stories-build-connection-with-children/03.webp" alt="Cover of the children's picture book The Lion's Feast, showing a lion licking its lips." width="191" height="188" loading="lazy" decoding="async" />
 
 In this story, we meet a lovable old couple—Muthu Mama and Muthu Mami—living in a quiet forest hut.
 
@@ -120,7 +121,7 @@ That’s what children need. That’s what we all need.
 
 When we tell stories, we don’t just fill time — we fill hearts.
 
-<img src="/images/blog/through-the-eyes-of-a-storyteller-how-stories-build-connection-with-children/04.webp" alt="Easy Ways to Engage Children During Story Time | Kaplan Early Learning  Company" width="650" height="340" loading="lazy" decoding="async" />
+<img src="/images/blog/through-the-eyes-of-a-storyteller-how-stories-build-connection-with-children/04.webp" alt="Teacher reading a picture book to four attentive young children sitting on a rug." width="650" height="340" loading="lazy" decoding="async" />
 
 We shift from managing behaviour to meeting the child. From punishing the mistake to pausing beside it.
 
@@ -141,4 +142,4 @@ Language Enhancement Expert
 
 The Indian Public School-Erode International
 
-<img src="/images/blog/through-the-eyes-of-a-storyteller-how-stories-build-connection-with-children/05.webp" alt="Image from the post: Through the Eyes of a Storyteller: How Stories Build Connection with Children" width="1150" height="1280" loading="lazy" decoding="async" />
+<img src="/images/blog/through-the-eyes-of-a-storyteller-how-stories-build-connection-with-children/05.webp" alt="Subhasini N" width="1150" height="1280" loading="lazy" decoding="async" />

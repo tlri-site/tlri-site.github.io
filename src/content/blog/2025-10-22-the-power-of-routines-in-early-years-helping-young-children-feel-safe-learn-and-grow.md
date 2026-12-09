@@ -9,7 +9,8 @@ audience: ["parents","educators"]
 curriculum: ["Early Years"]
 theme: ["Inclusivity and Wellbeing"]
 coverImage: "/images/blog/the-power-of-routines-in-early-years-helping-young-children-feel-safe-learn-and-grow/01.webp"
-coverAlt: "Cover image for the post: The Power of Routines in Early Years: Helping Young Children Feel Safe, Learn, and Grow"
+coverAlt: "Illustration of a boy around a clock doing daily routines: waking, washing, eating, studying and playing."
+inShort: "Predictable daily routines help young children feel safe, manage big emotions, learn language and grow in independence. Start with simple, consistent habits such as meals, toilet time with hand washing, naps and bedtime. Use picture schedules, timers and songs for transitions, let children help choose parts of the day, and keep the rhythm steady while bending gently when needed."
 summary: "Hey parents and early-years educators! Have you ever noticed how children flourish when their days have a gentle rhythm?"
 importedFrom: "https://tlriindia.com/2025/10/22/the-power-of-routines-in-early-years-helping-young-children-feel-safe-learn-and-grow/"
 ---
@@ -25,7 +26,7 @@ WHY ROUTINES MATTER
 
 1\. Creating a Sense of Security and Calm
 
-<img src="/images/blog/the-power-of-routines-in-early-years-helping-young-children-feel-safe-learn-and-grow/01.webp" alt="Image from the post: The Power of Routines in Early Years: Helping Young Children Feel Safe, Learn, and Grow" width="653" height="558" loading="lazy" decoding="async" />
+<img src="/images/blog/the-power-of-routines-in-early-years-helping-young-children-feel-safe-learn-and-grow/01.webp" alt="Illustration of a boy around a clock doing daily routines: waking, washing, eating, studying and playing." width="653" height="558" loading="lazy" decoding="async" />
 
 Routines help create an authentic structure in which children can thrive. When kids know what is coming next, like mealtimes, naps, or play, they feel less anxious and more adaptable to their world. Predictability nurtures peace.
 
@@ -57,13 +58,13 @@ Routines don’t restrict children—they empower them to explore confidently.
 
              Focus first on fundamental habits such as wake-up, toilet habits, meals, naps, study, play, and bedtime. These foundation points assist children in getting oriented.
 
-<img src="/images/blog/the-power-of-routines-in-early-years-helping-young-children-feel-safe-learn-and-grow/02.webp" alt="Description: Realistic Morning Routine for Kids ..." width="275" height="183" loading="lazy" decoding="async" />
+<img src="/images/blog/the-power-of-routines-in-early-years-helping-young-children-feel-safe-learn-and-grow/02.webp" alt="Child stretching in bed beside an alarm clock, showing a morning wake-up routine." width="275" height="183" loading="lazy" decoding="async" />
 
 2.  Build hygiene and self-reliance habits
 
 Toilet habits are most effective when they are made a habit as part of the daily routine. Encourage children to use the restroom at a specific time and always accompany it with hand washing.
 
-<img src="/images/blog/the-power-of-routines-in-early-years-helping-young-children-feel-safe-learn-and-grow/03.webp" alt="Image from the post: The Power of Routines in Early Years: Helping Young Children Feel Safe, Learn, and Grow" width="441" height="303" loading="lazy" decoding="async" />
+<img src="/images/blog/the-power-of-routines-in-early-years-helping-young-children-feel-safe-learn-and-grow/03.webp" alt="Young child handing a basket of laundry to a smiling adult who sits folding clothes, sharing a household routine." width="441" height="303" loading="lazy" decoding="async" />
 
 3.  Use visual schedules and cues
 

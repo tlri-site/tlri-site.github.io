@@ -8,7 +8,8 @@ audience: ["educators"]
 curriculum: ["General"]
 theme: ["Self-Development"]
 coverImage: "/images/blog/attention-economy-own-your-attention-own-your-life/01.webp"
-coverAlt: "Cover image for the post: Attention Economy – Own your attention, Own your life"
+coverAlt: "Illustration of a stressed person holding their head, surrounded by notification icons and screens, showing digital overload."
+inShort: "Apps and algorithms compete for attention because attention is what they sell, and constant notifications train the mind to crave quick bursts instead of sustained focus. Schools can build attentive classrooms with mindfulness breaks, reflection journals and digital detox periods. Anyone can pause before clicking, set phone-free focus zones, follow only pages that add value and protect quiet moments."
 summary: "It all began on a quiet Sunday morning. I was flipping through The Times of India when a phrase caught my eye: “attention economy.” I almost turned the page, but those two words stopped me."
 importedFrom: "https://tlriindia.com/2025/10/28/attention-economy-own-your-attention-own-your-life/"
 ---
@@ -27,7 +28,7 @@ The attention economy thrives on our brain’s natural wiring. Every notificatio
 
 ## How Do They Capture Our Focus?
 
-<img src="/images/blog/attention-economy-own-your-attention-own-your-life/01.webp" alt="Image from the post: Attention Economy – Own your attention, Own your life" width="617" height="411" loading="lazy" decoding="async" />
+<img src="/images/blog/attention-economy-own-your-attention-own-your-life/01.webp" alt="Illustration of a stressed person holding their head, surrounded by notification icons and screens, showing digital overload." width="617" height="411" loading="lazy" decoding="async" />
 
 The key is algorithms. They notice what we like, skip, or pause on and then show us more of the same. Watched a prank video? Expect ten more to follow. Paused on a discussion? Suddenly your feed is filled with similar content.
 
@@ -45,7 +46,7 @@ The attention economy isn’t just a business topic—it impacts daily life: Peo
 
 Even posts meant to inspire can sometimes leave us feeling restless or distracted. Our attention shapes who we are. What we focus on influences the kind of learner, worker, friend, or individual we become. Scatter it too widely, and we feel scattered ourselves. Focus it intentionally, and it builds a stronger, more meaningful path forward.
 
-<img src="/images/blog/attention-economy-own-your-attention-own-your-life/02.webp" alt="The Urgent Importance of Attention Economics - Hustle Escape" width="568" height="402" loading="lazy" decoding="async" />
+<img src="/images/blog/attention-economy-own-your-attention-own-your-life/02.webp" alt="Illustration of a tree whose leaves are app and media icons, such as a globe, mail, camera and heart." width="568" height="402" loading="lazy" decoding="async" />
 
 The Attention Economy in Education
 For students, attention is the foundation of learning. Yet, in a world of endless scrolling, concentration has become a scarce skill. Many teachers observe that learners struggle to stay focused for even short periods. The same challenge faces educators—balancing lesson planning with digital distractions.
@@ -73,14 +74,14 @@ So the next time you scroll, pause and ask:
 
 -   And is it helping me grow in meaningful ways?
 
-<img src="/images/blog/attention-economy-own-your-attention-own-your-life/03.webp" alt="Image from the post: Attention Economy – Own your attention, Own your life" width="621" height="414" loading="lazy" decoding="async" />
+<img src="/images/blog/attention-economy-own-your-attention-own-your-life/03.webp" alt="Illustration of a head with a brain, lightbulb and alert icons around it, showing many things competing for attention." width="621" height="414" loading="lazy" decoding="async" />
 
 The Way Forward
 The future will only get noisier. But we can choose how to respond. Each of us can build an “attention practice”—a conscious effort to notice when we are pulled away and gently return to what truly matters. Whether it’s spending uninterrupted time with family, reading a book, or walking without headphones, these small acts of focus remind us that our attention is our most valuable currency.
 
 The true winners in the attention economy aren’t apps or advertisers—they are the people who choose where to direct their focus. Whoever controls their attention… controls their life.
 
-<img src="/images/blog/attention-economy-own-your-attention-own-your-life/04.webp" alt="Image from the post: Attention Economy – Own your attention, Own your life" width="832" height="1248" loading="lazy" decoding="async" />
+<img src="/images/blog/attention-economy-own-your-attention-own-your-life/04.webp" alt="VidhyaDevi" width="832" height="1248" loading="lazy" decoding="async" />
 
 Blog by,
 

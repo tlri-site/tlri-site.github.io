@@ -9,13 +9,14 @@ audience: ["parents"]
 curriculum: ["Early Years"]
 theme: ["Inclusivity and Wellbeing"]
 coverImage: "/images/blog/guiding-with-love-the-power-of-no-a-parent-guardian-guide-to-building-resilience-from-toddlerhood-to-kindergarten/01.webp"
-coverAlt: "Cover image for the post: Guiding with Love: The Power of “No” A Parent & Guardian Guide to Building Resilience from Toddlerhood to Kindergarten"
+coverAlt: "Adult holds a young child's hand as she balances on a log in a forest, with a quote that loving boundaries build strength."
+inShort: "Clear, consistent boundaries help young children feel safe and learn to handle disappointment. With toddlers, adults can use two or three words, move the child away from danger and offer two acceptable choices. With preschoolers, they can name the feeling first, say what to do instead and repeat the rule calmly, with every adult at home agreeing on it."
 summary: "Why “No” is an Act of Love As adults, our natural instinct is to make our children happy. However, saying “yes” to every whim actually deprives children of the tools they need to navigate the real world."
 importedFrom: "https://tlriindia.com/2026/07/28/guiding-with-love-the-power-of-no-a-parent-guardian-guide-to-building-resilience-from-toddlerhood-to-kindergarten/"
 ---
 **
 
-<img src="/images/blog/guiding-with-love-the-power-of-no-a-parent-guardian-guide-to-building-resilience-from-toddlerhood-to-kindergarten/01.webp" alt="Image from the post: Guiding with Love: The Power of “No” A Parent &amp; Guardian Guide to Building Resilience from Toddlerhood to Kindergarten" width="1376" height="768" loading="lazy" decoding="async" />
+<img src="/images/blog/guiding-with-love-the-power-of-no-a-parent-guardian-guide-to-building-resilience-from-toddlerhood-to-kindergarten/01.webp" alt="Adult holds a young child's hand as she balances on a log in a forest, with a quote that loving boundaries build strength." width="1376" height="768" loading="lazy" decoding="async" />
 
 **
 
@@ -51,7 +52,7 @@ Toddlers are driven entirely by impulse, curiosity, and exploration. They do not
 
 lectures will not work.
 
-<img src="/images/blog/guiding-with-love-the-power-of-no-a-parent-guardian-guide-to-building-resilience-from-toddlerhood-to-kindergarten/02.webp" alt="Image from the post: Guiding with Love: The Power of “No” A Parent &amp; Guardian Guide to Building Resilience from Toddlerhood to Kindergarten" width="1376" height="768" loading="lazy" decoding="async" />
+<img src="/images/blog/guiding-with-love-the-power-of-no-a-parent-guardian-guide-to-building-resilience-from-toddlerhood-to-kindergarten/02.webp" alt="Two scenes: an adult sets a clear boundary with a young child, then the child balances confidently on a log." width="1376" height="768" loading="lazy" decoding="async" />
 
 ## Action Plan for the Home
 
@@ -89,7 +90,7 @@ Consistency is the absolute key to behavioral success. If a child learns that a 
 
 ü **Catch Them Being Good:** Praise your child specifically when they accept a “no” without an argument (e.g., “Thank you for putting that away the first time I asked.”)
 
-<img src="/images/blog/guiding-with-love-the-power-of-no-a-parent-guardian-guide-to-building-resilience-from-toddlerhood-to-kindergarten/03.webp" alt="Image from the post: Guiding with Love: The Power of “No” A Parent &amp; Guardian Guide to Building Resilience from Toddlerhood to Kindergarten" width="1400" height="933" loading="lazy" decoding="async" />
+<img src="/images/blog/guiding-with-love-the-power-of-no-a-parent-guardian-guide-to-building-resilience-from-toddlerhood-to-kindergarten/03.webp" alt="Three-panel worksheet for young children: non-negotiable rules, positive alternatives to no, and calm logical consequences." width="1400" height="933" loading="lazy" decoding="async" />
 
 *Image Credit: ChatGpt*
 
@@ -105,7 +106,7 @@ Saying “no” is not about control; it is about guidance. Children thrive when
 
 **
 
-<img src="/images/blog/guiding-with-love-the-power-of-no-a-parent-guardian-guide-to-building-resilience-from-toddlerhood-to-kindergarten/04.webp" alt="Image from the post: Guiding with Love: The Power of “No” A Parent &amp; Guardian Guide to Building Resilience from Toddlerhood to Kindergarten" width="641" height="680" loading="lazy" decoding="async" />
+<img src="/images/blog/guiding-with-love-the-power-of-no-a-parent-guardian-guide-to-building-resilience-from-toddlerhood-to-kindergarten/04.webp" alt="Sumita Mazumdar" width="641" height="680" loading="lazy" decoding="async" />
 
 **
 

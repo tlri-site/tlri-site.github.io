@@ -1,31 +1,199 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
+import WebinarCard from '../../components/WebinarCard.astro';
+import { allWebinars } from '../../lib/webinars';
 import site from '../../data/site.json';
 
+const webinars = await allWebinars();
 const playlists = site.themePlaylists as Record<string, string>;
+const count = (fn: (w: (typeof webinars)[number]) => boolean) => webinars.filter(fn).length;
+const themes = site.themes.map((t) => ({ value: t, label: t, n: count((w) => w.data.theme === t) })).filter((t) => t.n);
+const series = [...new Set(webinars.map((w) => w.data.series).filter(Boolean) as string[])].sort().map((s) => ({ value: s, label: s }));
+const curricula = site.curricula
+  .filter((c) => webinars.some((w) => (w.data.curriculum as string[]).includes(c.tag)))
+  .map((c) => ({ value: c.tag, label: c.tag === 'General' ? 'Any curriculum' : c.name }));
+const years = [...new Set(webinars.map((w) => String(w.data.date.getUTCFullYear())))].sort().reverse().map((y) => ({ value: y, label: y }));
+const filters = [
+  { key: 'theme', label: 'Theme', all: 'All themes', options: themes },
+  { key: 'series', label: 'Series', all: 'All series', options: series },
+  { key: 'curriculum', label: 'Curriculum', all: 'All curricula', options: curricula },
+  { key: 'year', label: 'Year', all: 'All years', options: years },
+];
 ---
 
-<BaseLayout title="Webinars" breadcrumbs={[{ name: "Webinars", href: "/webinars/" }]} description="Free professional learning recordings for teachers, in six themes: curriculum, teaching and learning, assessment, technology, wellbeing and self-development.">
+<BaseLayout
+  title="Webinars"
+  description={`${webinars.length} free professional learning recordings for teachers, in six themes. Each has its own page with a short summary and the video.`}
+  breadcrumbs={[{ name: 'Webinars', href: '/webinars/' }]}>
   <PageHeader
     eyebrow="Webinars"
     title="Free recordings for teachers"
-    intro="Professional learning sessions for Early Years to Secondary teachers, in six themes. Each recording is getting its own page here, with a summary and key takeaways. Until then, watch them on YouTube."
-  />
-  <section class="container-page py-16" aria-labelledby="themes-h">
-    <h2 id="themes-h" class="text-3xl" data-reveal>Browse by theme</h2>
-    <ul class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3" data-reveal-group>
+    intro={`${webinars.length} professional learning sessions for Early Years to Secondary teachers. Pick a theme, open a recording, and watch when you are ready.`}>
+    <ul class="mt-8 flex flex-wrap gap-2" aria-label="Themes" data-theme-chips>
       {
-        site.themes.map((t, i) => (
-          <li data-reveal>
-            <a href={`https://www.youtube.com/playlist?list=${playlists[t]}`} target="_blank" rel="noopener" class="card card-lift relative flex h-full flex-col overflow-hidden p-7">
-              <span aria-hidden="true" class:list={['absolute inset-x-0 top-0 h-1.5', ['bg-navy-700', 'bg-ember-500', 'bg-leaf-500'][i % 3]]} />
-              <span class="font-serif text-2xl font-semibold text-navy-900">{t}</span>
-              <span class="mt-auto pt-6 text-sm font-semibold text-navy-700">Watch the playlist on YouTube →</span>
+        themes.map((t) => (
+          <li>
+            <a href={`?theme=${encodeURIComponent(t.value)}`} data-chip={t.value} class="inline-flex min-h-11 items-center gap-2 rounded-full bg-white px-4 text-sm font-semibold text-navy-800 ring-1 ring-line transition-colors hover:ring-navy-200 aria-[current=true]:bg-navy-800 aria-[current=true]:text-white aria-[current=true]:ring-navy-800">
+              {t.label} <span class="rounded-full bg-navy-50 px-2 text-xs text-navy-700">{t.n}</span>
             </a>
           </li>
         ))
       }
     </ul>
+  </PageHeader>
+
+  <section class="container-page py-12" aria-label="Recordings">
+    <form class="hidden flex-wrap items-end gap-3 [.filters-ready_&]:flex" data-filters aria-label="Filter recordings" data-pagefind-ignore>
+      {
+        filters.map((f) => (
+          <label class="flex min-w-[10rem] flex-1 flex-col gap-1.5 text-sm font-semibold text-navy-900 sm:flex-none">
+            {f.label}
+            <select name={f.key} class="min-h-11 rounded-full border border-line bg-white px-4 font-normal text-ink outline-none focus:border-navy-600">
+              <option value="">{f.all}</option>
+              {f.options.map((o) => (
+                <option value={o.value}>{o.label}</option>
+              ))}
+            </select>
+          </label>
+        ))
+      }
+      <label class="flex min-w-[8rem] flex-col gap-1.5 text-sm font-semibold text-navy-900">
+        Videos per page
+        <select name="per" class="min-h-11 rounded-full border border-line bg-white px-4 font-normal text-ink outline-none focus:border-navy-600">
+          <option value="12" selected>12</option>
+          <option value="24">24</option>
+        </select>
+      </label>
+      <button type="reset" class="btn btn-ghost !min-h-11 text-sm">Clear</button>
+      <p class="w-full text-sm text-muted sm:ml-auto sm:w-auto" aria-live="polite" data-result-count>{webinars.length} recordings</p>
+    </form>
+
+    <ul class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-item-list>
+      {
+        webinars.map((w, i) => (
+          <li data-theme={w.data.theme ?? ''} data-series={w.data.series ?? ''} data-curriculum={w.data.curriculum.join('|')} data-year={String(w.data.date.getUTCFullYear())}>
+            <WebinarCard webinar={w} headingLevel="h2" eager={i === 0} />
+          </li>
+        ))
+      }
+    </ul>
+    <p class="mt-10 hidden text-center text-lg text-muted" data-empty>No recordings match these filters. Try clearing one.</p>
+    <nav class="mt-12 hidden flex-wrap items-center justify-center gap-2" aria-label="Pages" data-pager data-pagefind-ignore></nav>
+
+    <p class="mt-14 text-center text-sm text-muted" data-pagefind-ignore>
+      Also on YouTube:
+      {
+        site.themes.map((t, i) => (
+          <>
+            <a href={`https://www.youtube.com/playlist?list=${playlists[t]}`} target="_blank" rel="noopener" class="inline-flex min-h-10 items-center font-medium text-navy-800 underline underline-offset-4 hover:text-ember-700">
+              {t}
+            </a>
+            {i < site.themes.length - 1 && ' · '}
+          </>
+        ))
+      }
+    </p>
   </section>
 </BaseLayout>
+
+<script>
+  import { animate, stagger } from 'motion';
+
+  const KEYS = ['theme', 'series', 'curriculum', 'year'] as const;
+
+  document.addEventListener('astro:page-load', () => {
+    const form = document.querySelector<HTMLFormElement>('[data-filters]');
+    const list = document.querySelector<HTMLElement>('[data-item-list]');
+    const pager = document.querySelector<HTMLElement>('[data-pager]');
+    if (!form || !list || !pager) return;
+    form.closest('section')?.classList.add('filters-ready');
+    const items = Array.from(list.children) as HTMLElement[];
+    const count = form.querySelector<HTMLElement>('[data-result-count]')!;
+    const empty = document.querySelector<HTMLElement>('[data-empty]')!;
+    const perSelect = form.elements.namedItem('per') as HTMLSelectElement;
+    const chips = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-chip]'));
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let page = 1;
+
+    const params = new URLSearchParams(location.search);
+    for (const key of [...KEYS, 'per']) {
+      const v = params.get(key);
+      const select = form.elements.namedItem(key) as HTMLSelectElement | null;
+      if (v && select && [...select.options].some((o) => o.value === v)) select.value = v;
+    }
+    page = Math.max(1, Number(params.get('page')) || 1);
+
+    const apply = (animated: boolean, scroll = false) => {
+      const chosen = Object.fromEntries(KEYS.map((k) => [k, (form.elements.namedItem(k) as HTMLSelectElement).value]));
+      const matching = items.filter((li) => Object.entries(chosen).every(([k, v]) => !v || (li.dataset[k] ?? '').split('|').includes(v)));
+      const per = Number(perSelect.value) || 12;
+      const pages = Math.max(1, Math.ceil(matching.length / per));
+      page = Math.min(page, pages);
+      const visible = matching.slice((page - 1) * per, page * per);
+      for (const li of items) li.hidden = !visible.includes(li);
+      chips.forEach((c) => c.setAttribute('aria-current', String(c.dataset.chip === chosen.theme)));
+
+      const from = matching.length ? (page - 1) * per + 1 : 0;
+      const to = (page - 1) * per + visible.length;
+      count.textContent = matching.length > per ? `Showing ${from}–${to} of ${matching.length} recordings` : `${matching.length} ${matching.length === 1 ? 'recording' : 'recordings'}`;
+      empty.classList.toggle('hidden', matching.length > 0);
+
+      pager.replaceChildren();
+      pager.classList.toggle('hidden', pages < 2);
+      pager.classList.toggle('flex', pages > 1);
+      const button = (label: string, target: number, opts: { current?: boolean; disabled?: boolean; aria?: string } = {}) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = label;
+        if (opts.aria) b.setAttribute('aria-label', opts.aria);
+        if (opts.current) b.setAttribute('aria-current', 'page');
+        b.disabled = Boolean(opts.disabled);
+        b.className =
+          'min-h-11 min-w-11 rounded-full px-4 text-sm font-semibold ring-1 transition-colors disabled:opacity-40 ' +
+          (opts.current ? 'bg-navy-800 text-white ring-navy-800' : 'bg-white text-navy-800 ring-line hover:ring-navy-200');
+        b.addEventListener('click', () => {
+          page = target;
+          apply(true, true);
+        });
+        pager.append(b);
+      };
+      if (pages > 1) {
+        button('← Previous', page - 1, { disabled: page === 1, aria: 'Previous page' });
+        for (let n = 1; n <= pages; n++) button(String(n), n, { current: n === page, aria: `Page ${n}` });
+        button('Next →', page + 1, { disabled: page === pages, aria: 'Next page' });
+      }
+
+      const qs = new URLSearchParams(Object.entries(chosen).filter(([, v]) => v));
+      if (perSelect.value !== '12') qs.set('per', perSelect.value);
+      if (page > 1) qs.set('page', String(page));
+      history.replaceState(null, '', qs.toString() ? `?${qs}` : location.pathname);
+
+      if (scroll) list.scrollIntoView({ block: 'start', behavior: reduced ? 'auto' : 'smooth' });
+      if (animated && !reduced && visible.length) animate(visible, { opacity: [0, 1], y: [10, 0] }, { duration: 0.35, delay: stagger(0.03) });
+    };
+
+    // Theme chips work as a shortcut for the theme filter (and as plain links without JavaScript).
+    chips.forEach((chip) =>
+      chip.addEventListener('click', (e) => {
+        e.preventDefault();
+        const select = form.elements.namedItem('theme') as HTMLSelectElement;
+        select.value = select.value === chip.dataset.chip ? '' : chip.dataset.chip!;
+        page = 1;
+        apply(true, true);
+      }),
+    );
+    form.addEventListener('change', () => {
+      page = 1;
+      apply(true);
+    });
+    form.addEventListener('reset', () =>
+      setTimeout(() => {
+        page = 1;
+        apply(true);
+      }),
+    );
+    form.addEventListener('submit', (e) => e.preventDefault());
+    apply(false);
+  });
+</script>

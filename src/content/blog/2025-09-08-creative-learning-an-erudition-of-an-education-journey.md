@@ -8,7 +8,8 @@ audience: ["educators"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]
 coverImage: "/images/blog/creative-learning-an-erudition-of-an-education-journey/01.webp"
-coverAlt: "Cover image for the post: Creative Learning-An Erudition of an Education Journey"
+coverAlt: "Students crowd around a blue table, rearranging small word cards to build sentences in a language activity."
+inShort: "Creative learning moves students from asking for the correct answer to asking what is possible. It builds critical thinking, confidence and collaboration. Useful practices include a \"question pencil\" that celebrates asking questions, self-assessment with SOLO Taxonomy, a Star of the Week, an Appreciation Board for good deeds, hands-on lessons and peer work."
 summary: "In a world, constantly reshaped by innovation and rapid technological advancement, education is no longer confined to textbooks and examination halls."
 importedFrom: "https://tlriindia.com/2025/09/08/creative-learning-an-erudition-of-an-education-journey/"
 ---
@@ -22,7 +23,7 @@ Creative learning goes beyond memorization and routine. It’s about exploration
 
 Rather than simply asking, “What is the correct answer?”, creative learning encourages students to ask, “What are the possibilities?”
 
-<img src="/images/blog/creative-learning-an-erudition-of-an-education-journey/01.webp" alt="Image from the post: Creative Learning-An Erudition of an Education Journey" width="1400" height="1050" loading="lazy" decoding="async" />
+<img src="/images/blog/creative-learning-an-erudition-of-an-education-journey/01.webp" alt="Students crowd around a blue table, rearranging small word cards to build sentences in a language activity." width="1400" height="1050" loading="lazy" decoding="async" />
 
 Why is Creative Learning Essential Today?
 
@@ -83,7 +84,7 @@ One of the most transformative tools in our classrooms is what we call the “Qu
 
 questions is not a sign of weakness, but of growth. It has greatly enhanced their inquiry skills and led to deeper classroom discussions.
 
-<img src="/images/blog/creative-learning-an-erudition-of-an-education-journey/02.webp" alt="Image from the post: Creative Learning-An Erudition of an Education Journey" width="1400" height="1050" loading="lazy" decoding="async" />
+<img src="/images/blog/creative-learning-an-erudition-of-an-education-journey/02.webp" alt="Two students place sticky-note questions on a classroom wall board headed Finding Out, with How, Why, What, Can, Should." width="1400" height="1050" loading="lazy" decoding="async" />
 
 -   Self- Assessment through “SOLO Taxonomy”
 
@@ -105,7 +106,7 @@ healthy competition and motivates everyone to strive for holistic growth. It’s
 
 test, but also about being a good team player and a curious learner.
 
-<img src="/images/blog/creative-learning-an-erudition-of-an-education-journey/03.webp" alt="Image from the post: Creative Learning-An Erudition of an Education Journey" width="1076" height="1600" loading="lazy" decoding="async" />
+<img src="/images/blog/creative-learning-an-erudition-of-an-education-journey/03.webp" alt="Classroom poster, Star on the Spotlight, praising a student for dedication, taking feedback and a great spelling score." width="1076" height="1600" loading="lazy" decoding="async" />
 
 -   Appreciation Board
 
@@ -131,7 +132,7 @@ Collaborative learning is central to creative education. We always encourage stu
 
 respond differently.
 
-<img src="/images/blog/creative-learning-an-erudition-of-an-education-journey/04.webp" alt="Image from the post: Creative Learning-An Erudition of an Education Journey" width="1400" height="1050" loading="lazy" decoding="async" />
+<img src="/images/blog/creative-learning-an-erudition-of-an-education-journey/04.webp" alt="Four students in school polos talking and role-playing in a classroom with learning displays on the walls." width="1400" height="1050" loading="lazy" decoding="async" />
 
 Conclusion: “A Journey, not a Destination”
 
@@ -157,4 +158,4 @@ Grade 5 IB PYP Facilitator
 
 The Indian Public School, Erode International.
 
-<img src="/images/blog/creative-learning-an-erudition-of-an-education-journey/05.webp" alt="Image from the post: Creative Learning-An Erudition of an Education Journey" width="1066" height="1599" loading="lazy" decoding="async" />
+<img src="/images/blog/creative-learning-an-erudition-of-an-education-journey/05.webp" alt="Abilashini Anand" width="1066" height="1599" loading="lazy" decoding="async" />

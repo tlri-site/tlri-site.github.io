@@ -9,7 +9,8 @@ audience: ["educators"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]
 coverImage: "/images/blog/the-joy-of-discovery-a-dictionary-game-with-grades-4-and-5/01.webp"
-coverAlt: "Cover image for the post: The Joy of Discovery: A Dictionary Game with Grades 4 and 5"
+coverAlt: "Three young students looking closely at a large dictionary while one points to a word on the page."
+inShort: "A simple dictionary race can build vocabulary, collaboration and confidence without any screens. Teams race to find a word, read its meaning and use it in a sentence, and soon share roles and copy each other's strategies. Linking a new word to children's own lives turns it from something memorised into something understood."
 summary: "There’s something quietly magical about watching children find meaning — not just in words, but in the very act of learning itself."
 importedFrom: "https://tlriindia.com/2026/01/24/the-joy-of-discovery-a-dictionary-game-with-grades-4-and-5/"
 ---
@@ -19,13 +20,13 @@ As part of our ongoing efforts to strengthen vocabulary, inquiry skills, and lea
 
     The rules were straightforward. I would call out a word — sometimes familiar, sometimes new, occasionally mischievously tricky. The children, divided into teams, had to race to find the meaning using their dictionaries. The team that found the word first, read out the correct definition, and used it in a sentence, earned points. There were no devices or screens involved-just paper, page-flipping, and the electric energy of discovery.
 
-<img src="/images/blog/the-joy-of-discovery-a-dictionary-game-with-grades-4-and-5/01.webp" alt="Why Dictionaries Still Matter for Kids Today | Brightly" width="1200" height="630" loading="lazy" decoding="async" />
+<img src="/images/blog/the-joy-of-discovery-a-dictionary-game-with-grades-4-and-5/01.webp" alt="Three young students looking closely at a large dictionary while one points to a word on the page." width="1200" height="630" loading="lazy" decoding="async" />
 
 Initially, the room buzzed with what could only be described as joyful chaos. Pages flapped, fingers fumbled, and whispers of “Where’s ‘p’ after ‘o’?!” echoed across the room. But within minutes, something clicked. Children began organizing themselves. One would read, another would search, and a third would check the spelling or meaning.
 
  It was not just a game of vocabulary anymore. It was collaboration in action. Without explicit instruction, learners demonstrated collaboration, communication, and shared responsibility.
 
-<img src="/images/blog/the-joy-of-discovery-a-dictionary-game-with-grades-4-and-5/02.webp" alt="Image from the post: The Joy of Discovery: A Dictionary Game with Grades 4 and 5" width="417" height="417" loading="lazy" decoding="async" />
+<img src="/images/blog/the-joy-of-discovery-a-dictionary-game-with-grades-4-and-5/02.webp" alt="Four students sitting on the floor, laughing and clapping together around an open dictionary." width="417" height="417" loading="lazy" decoding="async" />
 
 What struck me most was the way children naturally began to imitate each other’s strategies. If one group used their finger to track words faster, others adapted it. If one child figured out how to scan for guide words at the top of the page, others began to adopt the method. The room was filled with a quiet hum — the sound of thinking, trying, sharing. The classroom became a living example of social constructivism, where knowledge was built collectively.
 
@@ -39,7 +40,7 @@ Later, as we reflected together, I asked them what they enjoyed most. Many said 
 
 That, to me, was the heart of it. In an age where digital tools often dominate the learning landscape, there’s a unique kind of joy in introducing children to the tangible — the feel of pages, the alphabetical journey, the satisfaction of finding something with your own effort.
 
-<img src="/images/blog/the-joy-of-discovery-a-dictionary-game-with-grades-4-and-5/03.webp" alt="Image from the post: The Joy of Discovery: A Dictionary Game with Grades 4 and 5" width="417" height="417" loading="lazy" decoding="async" />
+<img src="/images/blog/the-joy-of-discovery-a-dictionary-game-with-grades-4-and-5/03.webp" alt="Three students smiling as they search for a word together in a dictionary at a table." width="417" height="417" loading="lazy" decoding="async" />
 
 As a facilitator, it was a gentle reminder that engagement doesn’t always require elaborate resources. Sometimes, all it takes is a fresh lens on an old tool. The humble dictionary often overlooked in modern classrooms, became, for an afternoon, the hero of our classroom.
 

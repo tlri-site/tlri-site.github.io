@@ -9,7 +9,8 @@ audience: ["educators"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]
 coverImage: "/images/blog/the-power-of-we-transforming-classrooms-through-collective-growth/01.webp"
-coverAlt: "Cover image for the post: The Power of “We”: Transforming Classrooms Through Collective Growth"
+coverAlt: "Girls in striped uniforms sitting on the floor and building patterns with colourful blocks together."
+inShort: "Saying \"we\" instead of \"I\" invites students and colleagues into a partnership of learning. It builds belonging, shared responsibility and a willingness to take risks, and it helps teams solve problems together, such as co-creating rubrics. When planning a lesson, teachers can ask where \"we\" can replace \"I\" and how students can become co-creators."
 summary: "“When a teacher says ‘We’ instead of ‘I’, they are not just including students in the conversation; they are inviting them into a partnership of learning."
 importedFrom: "https://tlriindia.com/2025/07/09/the-power-of-we-transforming-classrooms-through-collective-growth/"
 ---
@@ -17,7 +18,7 @@ importedFrom: "https://tlriindia.com/2025/07/09/the-power-of-we-transforming-cla
 
 This quote resonates deeply with me—both as an educator and a lifelong learner. In my journey of over 15 years, I’ve witnessed a subtle but powerful shift when I replaced “I” with “We” in the classroom. What began as a change in language soon became a transformation in mindset—and eventually, a culture.
 
-<img src="/images/blog/the-power-of-we-transforming-classrooms-through-collective-growth/01.webp" alt="Image from the post: The Power of “We”: Transforming Classrooms Through Collective Growth" width="1400" height="990" loading="lazy" decoding="async" />
+<img src="/images/blog/the-power-of-we-transforming-classrooms-through-collective-growth/01.webp" alt="Girls in striped uniforms sitting on the floor and building patterns with colourful blocks together." width="1400" height="990" loading="lazy" decoding="async" />
 
 ### 🤝 From “I Teach” to “We Learn”
 
@@ -27,7 +28,7 @@ Once during a math session, a student was stuck on a concept. I said, “We need
 
 But this philosophy didn’t stop at the student level—it became a powerful leadership tool in my role as a coordinator too.
 
-<img src="/images/blog/the-power-of-we-transforming-classrooms-through-collective-growth/02.webp" alt="Image from the post: The Power of “We”: Transforming Classrooms Through Collective Growth" width="1400" height="990" loading="lazy" decoding="async" />
+<img src="/images/blog/the-power-of-we-transforming-classrooms-through-collective-growth/02.webp" alt="A teacher and several girls gathered around a small wheeled robot, building it together at a red table." width="1400" height="990" loading="lazy" decoding="async" />
 
 ### 🌟 Building a Collaborative Environment
 
@@ -59,7 +60,7 @@ Ultimately, embracing “We” helps dissolve the hierarchy between teacher and 
 
 In a world that often emphasizes individual accolades, the classroom can become a sanctuary for collective triumph. When “We” becomes the norm, success feels shared, and growth becomes contagious. Saying “We’re in this together” conveys solidarity, especially when challenges arise.
 
-<img src="/images/blog/the-power-of-we-transforming-classrooms-through-collective-growth/03.webp" alt="Image from the post: The Power of “We”: Transforming Classrooms Through Collective Growth" width="1400" height="990" loading="lazy" decoding="async" />
+<img src="/images/blog/the-power-of-we-transforming-classrooms-through-collective-growth/03.webp" alt="Teachers around a table with books and papers, smiling as one colleague stands and shares a document." width="1400" height="990" loading="lazy" decoding="async" />
 
 ### 🧭 Personal Reflection
 
@@ -79,7 +80,7 @@ Invite collaboration. Empower ownership. Celebrate progress—together.
 
 Because in classrooms where “We” is the norm, success is never solitary—it’s shared, meaningful, and lasting
 
-<img src="/images/blog/the-power-of-we-transforming-classrooms-through-collective-growth/04.webp" alt="Image from the post: The Power of “We”: Transforming Classrooms Through Collective Growth" width="520" height="480" loading="lazy" decoding="async" />
+<img src="/images/blog/the-power-of-we-transforming-classrooms-through-collective-growth/04.webp" alt="Bharathi J. R." width="520" height="480" loading="lazy" decoding="async" />
 
 Ms. Bharathi J,R.
 
