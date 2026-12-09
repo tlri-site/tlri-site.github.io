@@ -136,7 +136,7 @@
     scroll-padding-top: 6rem;
   }
   @media (min-width: 1024px) {
-    html { scroll-padding-top: 9rem; }
+    html { scroll-padding-top: 6.5rem; }
   }
   body {
     font-family: var(--font-sans);

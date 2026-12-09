@@ -78,26 +78,6 @@ const isActive = (href: string) => path === href || (href !== '/' && path.starts
     </button>
   </div>
 
-  <!-- Curriculum strip: curriculum first, always one click away on larger screens -->
-  <div class="hidden lg:block border-t border-line bg-paper/70">
-    <nav aria-label="Curricula" class="container-page flex h-11 items-center gap-1 text-sm">
-      <span class="mr-2 font-semibold text-muted">Choose your curriculum</span>
-      {
-        curricula.map((c) => (
-          <a
-            href={c.href}
-            class:list={[
-              'rounded-full px-3 py-1 font-medium transition-colors',
-              isActive(c.href) ? 'bg-navy-800 text-white dark:bg-navy-100 dark:text-navy-900' : 'text-navy-800 hover:bg-navy-100',
-            ]}
-            aria-current={isActive(c.href) ? 'page' : undefined}>
-            {c.label}
-          </a>
-        ))
-      }
-    </nav>
-  </div>
-
   <!-- Phone menu -->
   <div id="mobile-menu" class="lg:hidden hidden border-t border-line bg-surface max-h-[calc(100dvh-4.5rem)] overflow-y-auto" data-menu-panel>
     <div class="container-page py-5">
