@@ -256,7 +256,7 @@ Checks:
 ### F13. Enquire
 
 - /enquire/ has a form: name, email, phone or WhatsApp, school or organisation, "I am", "I am interested in", message. Each enquiry is emailed to tlri@tipse.info through Web3Forms (free, up to 250 a month).
-- Until the Web3Forms access key is in `site.json`, the page shows email and WhatsApp buttons instead.
+- The form is on (key added 9 Dec 2026). Without a key the page would show email and WhatsApp buttons instead.
 
 Checks:
 - An empty form is not sent; success and error messages are announced to screen readers; the visitor's text is kept if sending fails.
@@ -360,7 +360,7 @@ Before the switch over: keep the WordPress.com site reachable at its wordpress.c
 
 ## 12. Open questions
 
-1. **Web3Forms key.** Madan to create the free key for tlri@tipse.info so the enquiry form switches on.
+1. ~~**Web3Forms key.**~~ Done 9 Dec 2026: the enquiry form is on; a test enquiry was sent successfully.
 2. **Three YouTube videos** (8fZwUuNYfac, AVWi7XQ5Cn8, _i7V8B0FKQM) ask viewers to sign in. Check their settings in YouTube Studio.
 3. **Row 47 images.** The 23 images of the Grade 5 PYP post were saved on the author's computer, not online. Send them if available.
 4. **Headline number.** Does "400+ teachers trained thrice a year" fully replace "2,500+ educators across 30+ schools"?

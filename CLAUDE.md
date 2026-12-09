@@ -87,8 +87,8 @@ Ask for: title, series (Mastery Miles, The Learning Edge, Training Nexus, Other)
 ### Change a fact
 Edit `src/data/site.json` only. Team members: `src/content/team/*.md` (photo in `src/assets/team/`, links: Website, LinkedIn, Instagram).
 
-### Switch on the enquiry form
-Madan gets a free access key at web3forms.com for tlri@tipse.info. Put it in `web3formsAccessKey` in `site.json`. Until then `/enquire/` shows email and WhatsApp buttons.
+### Enquiry form
+On since 9 Dec 2026: the Web3Forms key for tlri@tipse.info is in `web3formsAccessKey` in `site.json` (public by design). Enquiries arrive by email at tlri@tipse.info. If the key is ever removed, `/enquire/` falls back to email and WhatsApp buttons. Do not send test enquiries without asking Madan.
 
 ## When unsure
 
