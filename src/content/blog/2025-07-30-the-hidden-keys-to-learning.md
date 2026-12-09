@@ -3,7 +3,7 @@ title: "The Hidden Keys to Learning"
 slug: "the-hidden-keys-to-learning"
 date: 2025-07-30
 author: "Kavitha Ramesh"
-authorRole: ""
+authorRole: "Early Years Coordinator and Trainer"
 audience: ["educators","parents"]
 curriculum: ["Early Years"]
 theme: ["Teaching and Learning"]
@@ -14,7 +14,7 @@ importedFrom: "https://tlriindia.com/2025/07/30/the-hidden-keys-to-learning/"
 ---
 The Real Foundations of Learning: Why Attention, Balance, and Coordination Should Come Before the Alphabet
 
-![Image from the post: The Hidden Keys to Learning](/images/blog/the-hidden-keys-to-learning/01.webp)
+<img src="/images/blog/the-hidden-keys-to-learning/01.webp" alt="Image from the post: The Hidden Keys to Learning" width="1280" height="801" loading="lazy" decoding="async" />
 
 Have you ever seen a young child squirm at their desk or struggle to focus, even before the school day has really started?
 
@@ -85,7 +85,7 @@ Set up a safe “tightrope” line to walk, balance on one foot to music, or roc
 
 3\. Coordination
 
-![Image from the post: The Hidden Keys to Learning](/images/blog/the-hidden-keys-to-learning/02.webp)
+<img src="/images/blog/the-hidden-keys-to-learning/02.webp" alt="Image from the post: The Hidden Keys to Learning" width="684" height="386" loading="lazy" decoding="async" />
 
 Coordination includes both gross motor skills (running, jumping) and fine motor abilities (writing, buttoning clothes). It relies on the integration of primitive reflexes—automatic responses from infancy that should fade as children mature.
 
@@ -101,7 +101,7 @@ Aarav’s signs:
 
 -   Trouble with two-handed tasks
 
-![Image from the post: The Hidden Keys to Learning](/images/blog/the-hidden-keys-to-learning/03.webp)
+<img src="/images/blog/the-hidden-keys-to-learning/03.webp" alt="Image from the post: The Hidden Keys to Learning" width="731" height="431" loading="lazy" decoding="async" />
 
 Building blocks
 

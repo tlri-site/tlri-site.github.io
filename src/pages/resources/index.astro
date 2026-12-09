@@ -4,7 +4,7 @@ import PageHeader from '../../components/PageHeader.astro';
 import site from '../../data/site.json';
 ---
 
-<BaseLayout title="Resource library" description="Free lesson plans, activities, ideas, task sheets, templates and rubrics for teachers. Free to use in your classroom.">
+<BaseLayout title="Resource library" breadcrumbs={[{ name: "Resources", href: "/resources/" }]} description="Free lesson plans, activities, ideas, task sheets, templates and rubrics for teachers. Free to use in your classroom.">
   <PageHeader
     eyebrow="Resource library"
     title="Free resources for your classroom"

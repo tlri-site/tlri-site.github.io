@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeader from '../components/PageHeader.astro';
 ---
 
-<BaseLayout title="Search" description="Search TLRI resources, recordings, blogs and pages.">
+<BaseLayout title="Search" breadcrumbs={[{ name: "Search", href: "/search/" }]} description="Search TLRI resources, recordings, blogs and pages.">
   <PageHeader eyebrow="Search" title="Find what you need" intro="Search resources, recordings, blogs and pages." />
   <section class="container-page py-12" data-pagefind-ignore>
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />

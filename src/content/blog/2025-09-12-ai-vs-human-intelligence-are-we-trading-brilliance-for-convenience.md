@@ -1,9 +1,10 @@
 ---
 title: "AI vs. Human Intelligence: Are We Trading Brilliance for Convenience?"
+seoTitle: "AI vs Human Intelligence: Brilliance or Convenience?"
 slug: "ai-vs-human-intelligence-are-we-trading-brilliance-for-convenience"
 date: 2025-09-12
 author: "Christy Priscilla Tamar"
-authorRole: ""
+authorRole: "IB PYP ICT Facilitator, The Indian Public School, Erode International"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Technology"]
@@ -12,7 +13,7 @@ coverAlt: "Cover image for the post: AI vs. Human Intelligence: Are We Trading B
 summary: "In the rapidly evolving digital era, Artificial Intelligence (AI) has become an integral part of modern life."
 importedFrom: "https://tlriindia.com/2025/09/12/ai-vs-human-intelligence-are-we-trading-brilliance-for-convenience/"
 ---
-![Glowing Digital Brain Surrounded Futuristic Data Symbolizing Artificial  Intelligence Stock Photos - Free & Royalty-Free Stock Photos from Dreamstime](/images/blog/ai-vs-human-intelligence-are-we-trading-brilliance-for-convenience/01.webp)
+<img src="/images/blog/ai-vs-human-intelligence-are-we-trading-brilliance-for-convenience/01.webp" alt="Glowing Digital Brain Surrounded Futuristic Data Symbolizing Artificial  Intelligence Stock Photos - Free &amp; Royalty-Free Stock Photos from Dreamstime" width="800" height="800" loading="lazy" decoding="async" />
 
  In the rapidly evolving digital era, Artificial Intelligence (AI) has become an integral part of modern life. From automating mundane tasks to making complex decisions, AI is redefining how we work, communicate, and live.
 
@@ -24,13 +25,13 @@ Many individuals today overlook the inherent strength and potential of the human
 
 Technological advancement has undoubtedly enhanced our lifestyles, making services faster, more accessible, and often more efficient. However, this convenience comes with a hidden cost. The ease that AI offers can lead to mental passivity, physical inactivity, and an overdependence on external systems.
 
-![Image from the post: AI vs. Human Intelligence: Are We Trading Brilliance for Convenience?](/images/blog/ai-vs-human-intelligence-are-we-trading-brilliance-for-convenience/02.webp)
+<img src="/images/blog/ai-vs-human-intelligence-are-we-trading-brilliance-for-convenience/02.webp" alt="Image from the post: AI vs. Human Intelligence: Are We Trading Brilliance for Convenience?" width="276" height="183" loading="lazy" decoding="async" />
 
 A subtle but growing concern is the potential link between excessive reliance on technology and the decline in overall well-being. Modern comforts, while beneficial, may contribute to sedentary behaviour and reduced life expectancy. The balance between using technology and maintaining active, healthy, and engaged lives is becoming increasingly delicate.
 
 Furthermore, as nations race to develop the most advanced AI tools and platforms, we must pause and reflect: Are we empowering individuals, or replacing their abilities with machines? The danger lies not in AI itself, but in allowing it to dominate domains where human intuition, empathy, and judgment are irreplaceable.
 
-![A man shakes hands with a robot.](/images/blog/ai-vs-human-intelligence-are-we-trading-brilliance-for-convenience/03.webp)
+<img src="/images/blog/ai-vs-human-intelligence-are-we-trading-brilliance-for-convenience/03.webp" alt="A man shakes hands with a robot." width="490" height="576" loading="lazy" decoding="async" />
 
 AI should be viewed as a tool—a powerful assistant that supports human growth and creativity, not a substitute for them. It can guide, inform, and enhance our capabilities, but it should not lead, replace, or define them.
 
@@ -46,4 +47,4 @@ IB-PYP  ICT Facilitator,
 
 The Indian Public School, Erode International.
 
-![Image from the post: AI vs. Human Intelligence: Are We Trading Brilliance for Convenience?](/images/blog/ai-vs-human-intelligence-are-we-trading-brilliance-for-convenience/04.webp)
+<img src="/images/blog/ai-vs-human-intelligence-are-we-trading-brilliance-for-convenience/04.webp" alt="Image from the post: AI vs. Human Intelligence: Are We Trading Brilliance for Convenience?" width="513" height="863" loading="lazy" decoding="async" />

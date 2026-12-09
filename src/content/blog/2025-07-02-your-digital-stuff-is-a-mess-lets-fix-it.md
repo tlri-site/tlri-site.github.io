@@ -3,7 +3,7 @@ title: "Your Digital Stuff is a Mess? Let’s Fix It!"
 slug: "your-digital-stuff-is-a-mess-lets-fix-it"
 date: 2025-07-02
 author: "Madan Kumar PC"
-authorRole: ""
+authorRole: "Future Pathways Head and Trainer"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Technology"]
@@ -22,13 +22,13 @@ A website that is lovely- you bookmark it!
 
 Hoarding is not a problem but not organizing it – is a problem.
 
-![Image from the post: Your Digital Stuff is a Mess? Let’s Fix It!](/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/01.webp)
+<img src="/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/01.webp" alt="Image from the post: Your Digital Stuff is a Mess? Let’s Fix It!" width="1400" height="990" loading="lazy" decoding="async" />
 
 Because of not organizing them properly – what you end up with is –  Folders everywhere. You can’t find that important file you saved somewhere? Emails accumulating?
 
 Well! Everyone is sailing on the same boat here. But here’s the thing: Organizing your digital stuff is not just about being tidy. It can actually make your work WAY less stressful and much easier.
 
-**De-cluttering your system and online presence**
+## De-cluttering your system and online presence
 
 So, you ask me – “Do I have to spend my valuable time to de-clutter my digital pile?” Yes, boss. You have to.
 
@@ -40,7 +40,7 @@ So, when it’s disorganized:
 
 ● **You Get Stressed:** Digital stress is real. Can’t locate that important project? Missed a deadline since it was hidden in your email? That will stress you out.
 
-![Image from the post: Your Digital Stuff is a Mess? Let’s Fix It!](/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/02.webp)
+<img src="/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/02.webp" alt="Image from the post: Your Digital Stuff is a Mess? Let’s Fix It!" width="1400" height="990" loading="lazy" decoding="async" />
 
 ● **Things Get Lost:** Vital assignments, sweet ideas you bookmarked, login information. zapped! Vanished in the mess.
 
@@ -50,7 +50,7 @@ So, when it’s disorganized:
 
 Organizing enables you to quickly find things, meet deadlines, feel more relaxed, and even have more leisure time. It’s like taking your brain on a little holiday!
 
-**Tiago Forte’s Simple Idea: Organize for Action!**
+## Tiago Forte’s Simple Idea: Organize for Action!
 
 Tiago Forte, a professional organizer, has a great idea known as the PARA method. It isn’t about having things look aesthetically pleasing. It’s about making things easy so you can get things done.
 
@@ -98,7 +98,7 @@ Unsubscribe from Annoying Emails: Look at emails from stores or websites you don
 
 ● Check it EVERY DAY: Make it a habit to look at your calendar morning or nighttime.
 
-**Keep it Safe (This is Important!):**
+## Keep it Safe (This is Important!)
 
 ● Strong Passwords: Avoid using “password123” or your pet’s name! Make them confusing (intermingle letters, numbers, symbols). Better still, consult a parent on using a  assword manager (such as Bit warden – it’s free!). It stores all your passwords securely so you don’t need to remember anything except one!
 
@@ -108,7 +108,7 @@ Unsubscribe from Annoying Emails: Look at emails from stores or websites you don
 
 Organizing your digital life may sound dull, but I promise, it’s life-changing. You’ll spend less time, misplace less, meet deadlines, and feel HUGELY less stressed about school.
 
-![Image from the post: Your Digital Stuff is a Mess? Let’s Fix It!](/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/03.webp)
+<img src="/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/03.webp" alt="Image from the post: Your Digital Stuff is a Mess? Let’s Fix It!" width="1400" height="990" loading="lazy" decoding="async" />
 
 ### **Your Easy Challenge (Choose ONE!):**
 
@@ -123,7 +123,7 @@ Forte, Tiago. *Building a Second Brain: A Proven Method to Organize Your Digital
 
 **
 
-![Image from the post: Your Digital Stuff is a Mess? Let’s Fix It!](/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/04.webp)
+<img src="/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/04.webp" alt="Image from the post: Your Digital Stuff is a Mess? Let’s Fix It!" width="340" height="333" loading="lazy" decoding="async" />
 
 **
 

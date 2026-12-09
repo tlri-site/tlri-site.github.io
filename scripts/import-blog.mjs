@@ -29,6 +29,10 @@ mkdirSync(CACHE, { recursive: true });
 mkdirSync(OUT_MD, { recursive: true });
 
 const posts = JSON.parse(readFileSync(join(here, 'blog-posts.json'), 'utf8'));
+// Approved by Madan or Tannu (drafts wait in drafts/ until then). Both files are optional.
+const readJson = (name) => (existsSync(join(here, name)) ? JSON.parse(readFileSync(join(here, name), 'utf8')) : {});
+const imageDescriptions = readJson('blog-image-descriptions.json'); // { "/images/blog/<slug>/01.webp": "..." }
+const inShort = readJson('blog-in-short.json'); // { "<slug>": "..." }
 const only = process.argv.find((a) => a.startsWith('--row='))?.slice(6);
 
 // ---------- helpers ----------
@@ -90,7 +94,10 @@ async function toWebp(bytes) {
   return img.resize({ width, withoutEnlargement: true }).webp({ quality: 80 }).toBuffer();
 }
 async function saveWebp(bytes, file) {
-  writeFileSync(file, await toWebp(bytes));
+  const out = await toWebp(bytes);
+  writeFileSync(file, out);
+  const meta = await sharp(out).metadata();
+  return { width: meta.width, height: meta.height };
 }
 
 const usefulAlt = (s) => {
@@ -120,8 +127,11 @@ td.addRule('image', {
   replacement: (_c, node) => {
     const src = node.getAttribute('src');
     if (!src) return '';
-    const alt = (node.getAttribute('alt') || '').replace(/[\[\]]/g, '');
-    return `\n\n![${alt}](${src})\n\n`;
+    // HTML rather than ![](), so the width and height are kept (no layout shift while loading).
+    const esc = (v) => String(v).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+    const alt = esc(node.getAttribute('alt') || '');
+    const size = node.getAttribute('width') ? ` width="${node.getAttribute('width')}" height="${node.getAttribute('height')}"` : '';
+    return `\n\n<img src="${src}" alt="${alt}"${size} loading="lazy" decoding="async" />\n\n`;
   },
 });
 
@@ -158,6 +168,26 @@ for (const post of posts) {
       }
     }
   });
+
+  // Bold-only paragraphs that act as section titles become real headings, so search engines and
+  // AI tools can see the structure. Names, sign-offs and lead-in sentences are left alone.
+  {
+    const level = root.querySelector('h2') ? 'h3' : 'h2';
+    let signedOff = false;
+    for (const p of [...root.querySelectorAll('p')]) {
+      const text = p.textContent.replace(/\s+/g, ' ').trim();
+      if (/^(written|blog)\s*by\b/i.test(text)) signedOff = true;
+      if (signedOff) continue;
+      const onlyBold = p.children.length > 0 && [...p.childNodes].every((n) => (n.nodeType === 3 ? !n.textContent.trim() : ['B', 'STRONG'].includes(n.tagName) || n.tagName === 'BR'));
+      if (!onlyBold) continue;
+      if (text.length < 8 || text.length > 90 || /[.,;]$/.test(text)) continue;
+      if (/^(ms|mr|mrs|dr|prof)\.?\s/i.test(text) || /^(reference|references|source|sources)\b/i.test(text)) continue;
+      if (/:$/.test(text) && text.split(' ').length > 6) continue;
+      const h = document.createElement(level);
+      h.textContent = text.replace(/:$/, '');
+      p.replaceWith(h);
+    }
+  }
 
   // Headings: the page title is the only h1.
   root.querySelectorAll('h1').forEach((h) => {
@@ -196,8 +226,9 @@ for (const post of posts) {
     }
     n++;
     const name = `${String(n).padStart(2, '0')}.webp`;
+    let size;
     try {
-      await saveWebp(got.bytes, join(imgDir, name));
+      size = await saveWebp(got.bytes, join(imgDir, name));
     } catch {
       r.failed++;
       img.remove();
@@ -205,7 +236,7 @@ for (const post of posts) {
       continue;
     }
     if (got.from === 'embedded') r.embedded++;
-    let alt = usefulAlt(img.getAttribute('alt')) || usefulAlt(img.getAttribute('title'));
+    let alt = imageDescriptions[`/images/blog/${slug}/${name}`] || usefulAlt(img.getAttribute('alt')) || usefulAlt(img.getAttribute('title'));
     if (!alt) {
       alt = `Image from the post: ${title}`;
       r.altFallback++;
@@ -213,6 +244,10 @@ for (const post of posts) {
     for (const a of [...img.attributes]) img.removeAttribute(a.name);
     img.setAttribute('src', `/images/blog/${slug}/${name}`);
     img.setAttribute('alt', alt);
+    if (size?.width) {
+      img.setAttribute('width', String(size.width));
+      img.setAttribute('height', String(size.height));
+    }
     r.images++;
   }
 
@@ -255,6 +290,7 @@ for (const post of posts) {
   const front = [
     '---',
     `title: ${yaml(title)}`,
+    post.seoTitle ? `seoTitle: ${yaml(post.seoTitle)}` : null,
     `slug: ${yaml(slug)}`,
     `date: ${y}-${m}-${d}`,
     `author: ${yaml(post.author)}`,
@@ -263,7 +299,8 @@ for (const post of posts) {
     `curriculum: ${yaml(post.curriculum)}`,
     `theme: ${yaml(post.theme)}`,
     coverImage ? `coverImage: ${yaml(coverImage)}` : null,
-    coverImage ? `coverAlt: ${yaml(`Cover image for the post: ${title}`)}` : null,
+    coverImage ? `coverAlt: ${yaml(imageDescriptions[coverImage] || `Cover image for the post: ${title}`)}` : null,
+    inShort[slug] ? `inShort: ${yaml(inShort[slug])}` : null,
     `summary: ${yaml(summary)}`,
     `importedFrom: ${yaml('https://tlriindia.com' + post.address)}`,
     '---',

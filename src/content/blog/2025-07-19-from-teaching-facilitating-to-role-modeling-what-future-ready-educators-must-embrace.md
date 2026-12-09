@@ -1,5 +1,6 @@
 ---
 title: "From Teaching, Facilitating to Role Modeling: What Future-Ready Educators Must Embrace"
+seoTitle: "What Future-Ready Educators Must Embrace"
 slug: "from-teaching-facilitating-to-role-modeling-what-future-ready-educators-must-embrace"
 date: 2025-07-19
 author: "Sreela Sujikumar"
@@ -26,7 +27,7 @@ To prepare students for such a world, educators, team leaders, pastoral care pro
 
 Example: A teacher who encourages open dialogue about failure but also shares their own professional setbacks fosters a culture of trust and resilience in the classroom.
 
-![Image from the post: From Teaching, Facilitating to Role Modeling: What Future-Ready Educators Must Embrace](/images/blog/from-teaching-facilitating-to-role-modeling-what-future-ready-educators-must-embrace/01.webp)
+<img src="/images/blog/from-teaching-facilitating-to-role-modeling-what-future-ready-educators-must-embrace/01.webp" alt="Image from the post: From Teaching, Facilitating to Role Modeling: What Future-Ready Educators Must Embrace" width="1400" height="1046" loading="lazy" decoding="async" />
 
 ### Role Modeling in Action
 
@@ -62,7 +63,7 @@ Educators as the Curriculum
 
 In the years to come, our actions as educators will become more influential than our syllabi. If we aim to build youth who are strong, wise, and grounded, we must become living examples of the values we preach. Let us teach less, model more—and shape not just learners, but future-ready, value-rooted individuals.
 
-![Image from the post: From Teaching, Facilitating to Role Modeling: What Future-Ready Educators Must Embrace](/images/blog/from-teaching-facilitating-to-role-modeling-what-future-ready-educators-must-embrace/02.webp)
+<img src="/images/blog/from-teaching-facilitating-to-role-modeling-what-future-ready-educators-must-embrace/02.webp" alt="Image from the post: From Teaching, Facilitating to Role Modeling: What Future-Ready Educators Must Embrace" width="1400" height="1050" loading="lazy" decoding="async" />
 
 Sreela Sujikumar
 

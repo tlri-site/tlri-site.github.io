@@ -3,7 +3,7 @@ title: "Words That Shape Us: The Silent Power of Language"
 slug: "words-that-shape-us-the-silent-power-of-language"
 date: 2026-01-09
 author: "Atul Runthala"
-authorRole: ""
+authorRole: "Principal, The Indian Public School CBSE, Erode"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]
@@ -14,7 +14,7 @@ importedFrom: "https://tlriindia.com/2026/01/09/words-that-shape-us-the-silent-p
 ---
 > “Every day, we shape our world—not through grand actions, but through the quiet power of our words.”
 
-![How to Bring More Positive Language Into Your Classroom](/images/blog/words-that-shape-us-the-silent-power-of-language/01.webp)
+<img src="/images/blog/words-that-shape-us-the-silent-power-of-language/01.webp" alt="How to Bring More Positive Language Into Your Classroom" width="800" height="450" loading="lazy" decoding="async" />
 
                                         In the rush of academic schedules, examinations, competitions, and daily routines, we often underestimate one of the most powerful tools we carry with us at all times: our words. The words we use—spoken aloud or whispered silently in our minds—are not merely expressions of thought. They are instructions that our brain listens to, processes, and acts upon. Every phrase we repeat creates emotional signals, mental patterns, and behavioural outcomes. This is why mindful language plays a critical role in personal growth, emotional well-being, and character development.
 
@@ -28,13 +28,13 @@ Consider the impact of negative language. Words associated with hate, failure, r
 
 How Self-Descriptions Shape Identity
 
-![Image from the post: Words That Shape Us: The Silent Power of Language](/images/blog/words-that-shape-us-the-silent-power-of-language/02.webp)
+<img src="/images/blog/words-that-shape-us-the-silent-power-of-language/02.webp" alt="Image from the post: Words That Shape Us: The Silent Power of Language" width="581" height="364" loading="lazy" decoding="async" />
 
 One of the most powerful—and often unnoticed—forms of language is self-description. Statements such as “I am short-tempered,” “I am bad at maths,” or “I am lazy” may feel honest or harmless, but they function as long-term commands to the brain. The mind begins to accept these labels as fixed truths. As a result, behaviour unconsciously shifts to match the identity these words create. A student who repeatedly calls themselves “weak” in a subject is less likely to engage fully, persist through difficulty, or seek improvement—because the brain has already been told what role to play.
 
 This principle applies equally to adults. Teachers, parents, and school leaders often define themselves through stress-driven phrases like “I am always exhausted” or “I can never catch a break.” While these statements may reflect momentary feelings, repetition turns them into deeply embedded beliefs. Over time, such beliefs influence decision-making, emotional regulation, and even physical health.
 
-![30+ Thousand Positive Affirmation Royalty-Free Images, Stock Photos &  Pictures | Shutterstock](/images/blog/words-that-shape-us-the-silent-power-of-language/03.webp)
+<img src="/images/blog/words-that-shape-us-the-silent-power-of-language/03.webp" alt="30+ Thousand Positive Affirmation Royalty-Free Images, Stock Photos &amp;  Pictures | Shutterstock" width="353" height="214" loading="lazy" decoding="async" />
 
 Positive Language as a Tool for Transformation
 
@@ -62,7 +62,7 @@ Because in the end, the language we use today quietly shapes the person we becom
 
                     “Because every word we speak is a brick in the foundation of who we become.”
 
-![Image from the post: Words That Shape Us: The Silent Power of Language](/images/blog/words-that-shape-us-the-silent-power-of-language/04.webp)
+<img src="/images/blog/words-that-shape-us-the-silent-power-of-language/04.webp" alt="Image from the post: Words That Shape Us: The Silent Power of Language" width="337" height="313" loading="lazy" decoding="async" />
 
 Blog By,
 

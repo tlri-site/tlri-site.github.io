@@ -3,7 +3,7 @@ title: "Judging Students – It’s Just Not Worth It!"
 slug: "judging-students-its-just-not-worth-it"
 date: 2025-07-09
 author: "Atul Runthala"
-authorRole: ""
+authorRole: "Principal, The Indian Public School CBSE, Erode"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Inclusivity and Wellbeing"]
@@ -16,7 +16,7 @@ importedFrom: "https://tlriindia.com/2025/07/09/judging-students-its-just-not-wo
 
 As educators, we carry a unique responsibility. Each morning, we stand before rows of young minds—some eager, some distracted, some still trying to find their place. It’s tempting to form quick impressions: He’s lazy. She’s inattentive. They’ll never get it right. But here’s a truth, I’ve learned through nearly two decades of working with students and educational administration: judging students is neither wise, fair, nor fruitful.
 
-![Image from the post: Judging Students – It’s Just Not Worth It!](/images/blog/judging-students-its-just-not-worth-it/01.webp)
+<img src="/images/blog/judging-students-its-just-not-worth-it/01.webp" alt="Image from the post: Judging Students – It’s Just Not Worth It!" width="1400" height="990" loading="lazy" decoding="async" />
 
 ### Why We Must Let Go of Judgment
 
@@ -36,7 +36,7 @@ Instead of labelling a student as inattentive, ask, “What’s going on?” You
 
 2.  Track Growth, Not Just Grades
 
-    ![Image from the post: Judging Students – It’s Just Not Worth It!](/images/blog/judging-students-its-just-not-worth-it/02.webp)
+    <img src="/images/blog/judging-students-its-just-not-worth-it/02.webp" alt="Image from the post: Judging Students – It’s Just Not Worth It!" width="1400" height="990" loading="lazy" decoding="async" />
 
 Celebrate the small victories—a student who spoke up for the first time, who completed homework on time, who helped a classmate. These are milestones too.
 
@@ -56,7 +56,7 @@ My Personal Insight: The Quiet Turnaround
 
 There was a boy in my previous organization—let’s call him Rahul—always late, uninterested, and known for backtalk. Teachers often warned me: “He’s a lost cause.” But instead of more punishments, we gave him a simple task: water the plants near the school office. Weeks passed. Then came the change—he began coming early. Smiled more. Grades? Still average. But attitude? Transformed. All it took was a little dignity and trust. Later, he volunteered in community service projects. Judging him would have written him off. Understanding him brought him back.
 
-![Image from the post: Judging Students – It’s Just Not Worth It!](/images/blog/judging-students-its-just-not-worth-it/03.webp)
+<img src="/images/blog/judging-students-its-just-not-worth-it/03.webp" alt="Image from the post: Judging Students – It’s Just Not Worth It!" width="1400" height="990" loading="lazy" decoding="async" />
 
 In Conclusion: Choose Hope Over Judgment
 
@@ -70,7 +70,7 @@ Call to Action:
 
 Let’s build schools where every child is believed in, not boxed in. Because judging students? It’s just not worth it.
 
-![Image from the post: Judging Students – It’s Just Not Worth It!](/images/blog/judging-students-its-just-not-worth-it/04.webp)
+<img src="/images/blog/judging-students-its-just-not-worth-it/04.webp" alt="Image from the post: Judging Students – It’s Just Not Worth It!" width="337" height="313" loading="lazy" decoding="async" />
 
 Mr. Atul Runthala
 

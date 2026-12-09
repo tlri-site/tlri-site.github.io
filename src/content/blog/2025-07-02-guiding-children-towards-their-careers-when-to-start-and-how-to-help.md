@@ -1,9 +1,10 @@
 ---
 title: "Guiding Children Towards their Careers: When to Start and How to Help!"
+seoTitle: "Guiding Children Towards Careers: When to Start and How"
 slug: "guiding-children-towards-their-careers-when-to-start-and-how-to-help"
 date: 2025-07-02
 author: "Dr. Shivkumar Chinnusamy"
-authorRole: ""
+authorRole: "Managing Director, TIPS"
 audience: ["parents","educators"]
 curriculum: ["General"]
 theme: ["Self-Development"]
@@ -26,7 +27,7 @@ We try to pass on our aspirations to our children and start preparing the mind o
 
 4\. Develop a dislike or lack of interest in the career that was imposed on them, eventually leading to not pursuing it.
 
-![Image from the post: Guiding Children Towards their Careers: When to Start and How to Help!](/images/blog/guiding-children-towards-their-careers-when-to-start-and-how-to-help/01.webp)
+<img src="/images/blog/guiding-children-towards-their-careers-when-to-start-and-how-to-help/01.webp" alt="Image from the post: Guiding Children Towards their Careers: When to Start and How to Help!" width="1400" height="990" loading="lazy" decoding="async" />
 
 Moreover, careers and skills required for those careers are rapidly changing and many careers that we talk about now or the skills that they need to hone will not be same few years down the line with rapid advancement in Technology and Artificial Intelligence.
 
@@ -44,7 +45,7 @@ This is actually a good sign and this shows that the child is constantly explori
 
 The right time to initiate professional career talks is when the child is around 14 years of age. As parents we need to have open conversation and ask questions that will lead them to discover their subject interests or sometimes career interests and start providing more exposure to them on those careers by making them meet successful people in those careers, listening to their videos or podcasts, internships, university fairs etc.  Yet research shows that the children might require more time to explore and make choices.
 
-![Image from the post: Guiding Children Towards their Careers: When to Start and How to Help!](/images/blog/guiding-children-towards-their-careers-when-to-start-and-how-to-help/02.webp)
+<img src="/images/blog/guiding-children-towards-their-careers-when-to-start-and-how-to-help/02.webp" alt="Image from the post: Guiding Children Towards their Careers: When to Start and How to Help!" width="1400" height="990" loading="lazy" decoding="async" />
 
 #### Practical Ways to Support Career Discovery
 
@@ -56,13 +57,13 @@ A clear career roadmap defining their preferred courses and universities and the
 
 One thing that we need to remember in the entire process is to create an environment for them to explore, analyse and decide on their own and we as adults being just the facilitators. Even if you find children coming up with career choices that you actually feel is not lucrative in terms of social recognition or wealth, the discussion should be around how more options can be explored with the child based on his/her interests rather than us providing alternate career choices.
 
-![Image from the post: Guiding Children Towards their Careers: When to Start and How to Help!](/images/blog/guiding-children-towards-their-careers-when-to-start-and-how-to-help/03.webp)
+<img src="/images/blog/guiding-children-towards-their-careers-when-to-start-and-how-to-help/03.webp" alt="Image from the post: Guiding Children Towards their Careers: When to Start and How to Help!" width="1400" height="990" loading="lazy" decoding="async" />
 
 Discussing careers with children nurtures curiosity, creativity, and confidence. Most importantly, it helps build the assurance that it’s okay to change career paths if their initial choice doesn’t feel enticing or interesting.
 
 As parents, our role is not to dictate but to guide. Begin the conversation, keep it open, and be their biggest cheerleader—no matter the path they choose.
 
-![Image from the post: Guiding Children Towards their Careers: When to Start and How to Help!](/images/blog/guiding-children-towards-their-careers-when-to-start-and-how-to-help/04.webp)
+<img src="/images/blog/guiding-children-towards-their-careers-when-to-start-and-how-to-help/04.webp" alt="Image from the post: Guiding Children Towards their Careers: When to Start and How to Help!" width="512" height="438" loading="lazy" decoding="async" />
 
 **Dr. Shiv Kumar**
 

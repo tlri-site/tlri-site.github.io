@@ -1,9 +1,10 @@
 ---
 title: "When a Child Repeats a “Shocking” Word: What Are They Really Trying to Tell Us?"
+seoTitle: "When a Child Repeats a “Shocking” Word, What Does It Mean?"
 slug: "when-a-child-repeats-a-shocking-word-what-are-they-really-trying-to-tell-us"
 date: 2026-10-30
 author: "Subhasini N"
-authorRole: "English Enhancement Facilitator"
+authorRole: "English Enhancement Facilitator, The Indian Public School, Erode International"
 audience: ["parents"]
 curriculum: ["General"]
 theme: ["Inclusivity and Wellbeing"]
@@ -12,7 +13,7 @@ coverAlt: "Cover image for the post: When a Child Repeats a “Shocking” Word:
 summary: "Before We React, Let’s Pause Hearing a child suddenly say a shocking or inappropriate word can catch us completely off guard. As parents, caregivers or teachers, we might immediately think: Where did they hear that?"
 importedFrom: "https://tlriindia.com/2026/10/30/when-a-child-repeats-a-shocking-word-what-are-they-really-trying-to-tell-us/"
 ---
-![Image from the post: When a Child Repeats a “Shocking” Word: What Are They Really Trying to Tell Us?](/images/blog/when-a-child-repeats-a-shocking-word-what-are-they-really-trying-to-tell-us/01.webp)
+<img src="/images/blog/when-a-child-repeats-a-shocking-word-what-are-they-really-trying-to-tell-us/01.webp" alt="Image from the post: When a Child Repeats a “Shocking” Word: What Are They Really Trying to Tell Us?" width="336" height="192" loading="lazy" decoding="async" />
 
 Before We React, Let’s Pause
 
@@ -44,7 +45,7 @@ Children are constantly learning about cause and effect. They learn that when th
 
 Shock, anger, laughter, embarrassment, or repeated warnings—even saying, “Don’t say that!” again and
 
-![Image from the post: When a Child Repeats a “Shocking” Word: What Are They Really Trying to Tell Us?](/images/blog/when-a-child-repeats-a-shocking-word-what-are-they-really-trying-to-tell-us/02.webp)
+<img src="/images/blog/when-a-child-repeats-a-shocking-word-what-are-they-really-trying-to-tell-us/02.webp" alt="Image from the post: When a Child Repeats a “Shocking” Word: What Are They Really Trying to Tell Us?" width="336" height="192" loading="lazy" decoding="async" />
 
 again can unintentionally give the child exactly what they were looking for.
 
@@ -76,7 +77,7 @@ That is a big discovery for a little child. Whether we are parents or teachers, 
 
 What Happened Before the Word?
 
-![Image from the post: When a Child Repeats a “Shocking” Word: What Are They Really Trying to Tell Us?](/images/blog/when-a-child-repeats-a-shocking-word-what-are-they-really-trying-to-tell-us/03.webp)
+<img src="/images/blog/when-a-child-repeats-a-shocking-word-what-are-they-really-trying-to-tell-us/03.webp" alt="Image from the post: When a Child Repeats a “Shocking” Word: What Are They Really Trying to Tell Us?" width="336" height="192" loading="lazy" decoding="async" />
 
 For teachers, this can also be an opportunity to think about what happened just before the child used the word. Was the child frustrated? Were they trying to get another child’s attention? Did something happen during play? Did someone else use the word? Was the child trying to make their friends laugh?
 

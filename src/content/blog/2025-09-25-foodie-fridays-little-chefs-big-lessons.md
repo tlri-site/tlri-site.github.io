@@ -3,7 +3,7 @@ title: "Foodie Fridays: Little Chefs, Big Lessons"
 slug: "foodie-fridays-little-chefs-big-lessons"
 date: 2025-09-25
 author: "Priyadharshini N"
-authorRole: ""
+authorRole: "Early Years Facilitator, TIPS IB, Erode"
 audience: ["educators","parents"]
 curriculum: ["Early Years"]
 theme: ["Teaching and Learning"]
@@ -14,7 +14,7 @@ importedFrom: "https://tlriindia.com/2025/09/25/foodie-fridays-little-chefs-big-
 ---
 Last Friday, a group of 5-year-olds proudly served sandwiches they had made themselves. Their joy reminded us of one truth: Children don’t just listen—they copy.
 
-![Image from the post: Foodie Fridays: Little Chefs, Big Lessons](/images/blog/foodie-fridays-little-chefs-big-lessons/01.webp)
+<img src="/images/blog/foodie-fridays-little-chefs-big-lessons/01.webp" alt="Image from the post: Foodie Fridays: Little Chefs, Big Lessons" width="1400" height="960" loading="lazy" decoding="async" />
 
 In our Early Years programme , we’ve embraced one simple truth:
 
@@ -27,7 +27,7 @@ What Is Foodie Friday?
 
 Every Friday, our classrooms come alive with the sounds, smells, and smiles of tiny chefs in action. Under warm guidance and within a safe, hygienic setup, our learners take charge of real-world kitchen tasks:
 
--   ![Image from the post: Foodie Fridays: Little Chefs, Big Lessons](/images/blog/foodie-fridays-little-chefs-big-lessons/02.webp)
+-   <img src="/images/blog/foodie-fridays-little-chefs-big-lessons/02.webp" alt="Image from the post: Foodie Fridays: Little Chefs, Big Lessons" width="720" height="1280" loading="lazy" decoding="async" />
 
     Squeeze lemons to make tangy lemonade
 
@@ -55,7 +55,7 @@ Vocabulary blossoms through real-time, purposeful communication.
 🌟 Social-Emotional Growth
 Children collaborate, share, take turns, and cheer each other on—learning empathy and celebrating together.
 
-![Image from the post: Foodie Fridays: Little Chefs, Big Lessons](/images/blog/foodie-fridays-little-chefs-big-lessons/03.webp)
+<img src="/images/blog/foodie-fridays-little-chefs-big-lessons/03.webp" alt="Image from the post: Foodie Fridays: Little Chefs, Big Lessons" width="662" height="1024" loading="lazy" decoding="async" />
 
 🌟 Healthy Eating Habits
 When they make it, they try it! Curiosity becomes courage as they taste fresh, wholesome food with pride.
@@ -106,4 +106,4 @@ Ms. Priya Dharshini N
 
 TIPS IB Erode ,Early Years Facilitator
 
-![Image from the post: Foodie Fridays: Little Chefs, Big Lessons](/images/blog/foodie-fridays-little-chefs-big-lessons/04.webp)
+<img src="/images/blog/foodie-fridays-little-chefs-big-lessons/04.webp" alt="Image from the post: Foodie Fridays: Little Chefs, Big Lessons" width="346" height="297" loading="lazy" decoding="async" />

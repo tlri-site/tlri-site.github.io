@@ -4,6 +4,7 @@ import PageHeader from '../../components/PageHeader.astro';
 import BlogCard from '../../components/BlogCard.astro';
 import { allPosts } from '../../lib/blog';
 import site from '../../data/site.json';
+import { blog } from '../../lib/schema';
 
 const posts = await allPosts();
 const used = (key: 'curriculum' | 'theme' | 'audience') => new Set(posts.flatMap((p) => p.data[key] as string[]));
@@ -17,7 +18,7 @@ const filters = [
 ];
 ---
 
-<BaseLayout title="Blog: The Learning Loop" description="The Learning Loop: blogs by educators, for educators, with posts for parents and students too.">
+<BaseLayout title="Blog: The Learning Loop" schema={[blog(Astro.site!)]} breadcrumbs={[{ name: "Blog", href: "/blog/" }]} description="The Learning Loop: blogs by educators, for educators, with posts for parents and students too.">
   <PageHeader
     eyebrow="Blog"
     title="The Learning Loop"
@@ -39,63 +40,119 @@ const filters = [
           </label>
         ))
       }
+      <label class="flex min-w-[9rem] flex-col gap-1.5 text-sm font-semibold text-navy-900">
+        Posts per page
+        <select name="per" class="min-h-11 rounded-full border border-line bg-white px-4 font-normal text-ink outline-none focus:border-navy-600">
+          <option value="6">6</option>
+          <option value="12" selected>12</option>
+        </select>
+      </label>
       <button type="reset" class="btn btn-ghost !min-h-11 text-sm">Clear</button>
-      <p class="w-full text-sm text-muted sm:ml-auto sm:w-auto" aria-live="polite" data-count>{posts.length} posts</p>
+      <p class="w-full text-sm text-muted sm:ml-auto sm:w-auto" aria-live="polite" data-result-count>{posts.length} posts</p>
     </form>
 
     <ul class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-post-list>
       {
-        posts.map((post) => (
+        posts.map((post, i) => (
           <li data-curriculum={post.data.curriculum.join('|')} data-theme={post.data.theme.join('|')} data-audience={post.data.audience.join('|')}>
-            <BlogCard post={post} headingLevel="h2" />
+            <BlogCard post={post} headingLevel="h2" eager={i === 0} />
           </li>
         ))
       }
     </ul>
     <p class="mt-10 hidden text-center text-lg text-muted" data-empty>No posts match these filters yet. Try clearing one.</p>
+    <nav class="mt-12 hidden flex-wrap items-center justify-center gap-2" aria-label="Pages" data-pager data-pagefind-ignore></nav>
   </section>
 </BaseLayout>
 
 <script>
   import { animate, stagger } from 'motion';
 
+  const KEYS = ['curriculum', 'theme', 'audience'] as const;
+
   document.addEventListener('astro:page-load', () => {
     const form = document.querySelector<HTMLFormElement>('[data-filters]');
     const list = document.querySelector<HTMLElement>('[data-post-list]');
-    if (!form || !list) return;
+    const pager = document.querySelector<HTMLElement>('[data-pager]');
+    if (!form || !list || !pager) return;
     form.closest('section')?.classList.add('filters-ready');
     const items = Array.from(list.children) as HTMLElement[];
-    const count = form.querySelector<HTMLElement>('[data-count]')!;
+    const count = form.querySelector<HTMLElement>('[data-result-count]')!;
     const empty = document.querySelector<HTMLElement>('[data-empty]')!;
+    const perSelect = form.elements.namedItem('per') as HTMLSelectElement;
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let page = 1;
 
-    // Filters can be shared as a link, for example /blog/?audience=parents
+    // Filters, page size and page can be shared as a link, for example /blog/?audience=parents&per=6&page=2
     const params = new URLSearchParams(location.search);
-    for (const key of ['curriculum', 'theme', 'audience']) {
+    for (const key of [...KEYS, 'per']) {
       const v = params.get(key);
       const select = form.elements.namedItem(key) as HTMLSelectElement | null;
       if (v && select && [...select.options].some((o) => o.value === v)) select.value = v;
     }
+    page = Math.max(1, Number(params.get('page')) || 1);
 
-    const apply = (animated: boolean) => {
-      const chosen = Object.fromEntries(['curriculum', 'theme', 'audience'].map((k) => [k, (form.elements.namedItem(k) as HTMLSelectElement).value]));
-      const shown: HTMLElement[] = [];
-      for (const li of items) {
-        const ok = Object.entries(chosen).every(([k, v]) => !v || (li.dataset[k] ?? '').split('|').includes(v));
-        li.hidden = !ok;
-        if (ok) shown.push(li);
+    const apply = (animated: boolean, scroll = false) => {
+      const chosen = Object.fromEntries(KEYS.map((k) => [k, (form.elements.namedItem(k) as HTMLSelectElement).value]));
+      const matching = items.filter((li) => Object.entries(chosen).every(([k, v]) => !v || (li.dataset[k] ?? '').split('|').includes(v)));
+      const per = Number(perSelect.value) || 12;
+      const pages = Math.max(1, Math.ceil(matching.length / per));
+      page = Math.min(page, pages);
+      const visible = matching.slice((page - 1) * per, page * per);
+      for (const li of items) li.hidden = !visible.includes(li);
+
+      const from = matching.length ? (page - 1) * per + 1 : 0;
+      const to = (page - 1) * per + visible.length;
+      count.textContent = matching.length > per ? `Showing ${from}–${to} of ${matching.length} posts` : `${matching.length} ${matching.length === 1 ? 'post' : 'posts'}`;
+      empty.classList.toggle('hidden', matching.length > 0);
+
+      // Page buttons
+      pager.replaceChildren();
+      pager.classList.toggle('hidden', pages < 2);
+      pager.classList.toggle('flex', pages > 1);
+      const button = (label: string, target: number, opts: { current?: boolean; disabled?: boolean; aria?: string } = {}) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = label;
+        if (opts.aria) b.setAttribute('aria-label', opts.aria);
+        if (opts.current) b.setAttribute('aria-current', 'page');
+        b.disabled = Boolean(opts.disabled);
+        b.className =
+          'min-h-11 min-w-11 rounded-full px-4 text-sm font-semibold ring-1 transition-colors disabled:opacity-40 ' +
+          (opts.current ? 'bg-navy-800 text-white ring-navy-800' : 'bg-white text-navy-800 ring-line hover:ring-navy-200');
+        b.addEventListener('click', () => {
+          page = target;
+          apply(true, true);
+        });
+        pager.append(b);
+      };
+      if (pages > 1) {
+        button('← Previous', page - 1, { disabled: page === 1, aria: 'Previous page' });
+        for (let n = 1; n <= pages; n++) button(String(n), n, { current: n === page, aria: `Page ${n}` });
+        button('Next →', page + 1, { disabled: page === pages, aria: 'Next page' });
       }
-      count.textContent = `${shown.length} ${shown.length === 1 ? 'post' : 'posts'}`;
-      empty.classList.toggle('hidden', shown.length > 0);
-      const qs = new URLSearchParams(Object.entries(chosen).filter(([, v]) => v)).toString();
-      history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
-      if (animated && !reduced && shown.length) {
-        animate(shown.slice(0, 12), { opacity: [0, 1], y: [10, 0] }, { duration: 0.35, delay: stagger(0.03) });
+
+      const qs = new URLSearchParams(Object.entries(chosen).filter(([, v]) => v));
+      if (perSelect.value !== '12') qs.set('per', perSelect.value);
+      if (page > 1) qs.set('page', String(page));
+      history.replaceState(null, '', qs.toString() ? `?${qs}` : location.pathname);
+
+      if (scroll) list.scrollIntoView({ block: 'start', behavior: reduced ? 'auto' : 'smooth' });
+      if (animated && !reduced && visible.length) {
+        animate(visible, { opacity: [0, 1], y: [10, 0] }, { duration: 0.35, delay: stagger(0.03) });
       }
     };
 
-    form.addEventListener('change', () => apply(true));
-    form.addEventListener('reset', () => setTimeout(() => apply(true)));
+    form.addEventListener('change', () => {
+      page = 1;
+      apply(true);
+    });
+    form.addEventListener('reset', () =>
+      setTimeout(() => {
+        page = 1;
+        apply(true);
+      }),
+    );
     form.addEventListener('submit', (e) => e.preventDefault());
     apply(false);
   });

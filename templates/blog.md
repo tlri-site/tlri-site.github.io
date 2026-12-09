@@ -19,6 +19,10 @@ coverImage: ""
 coverAlt: ""
 # One or two plain sentences for cards and search results.
 summary: ""
+# Optional: a shorter title for Google (60 characters at most) when the title is long.
+# seoTitle: ""
+# Optional, approved before publishing: 2 or 3 sentences shown in an "In short" box at the top.
+# inShort: ""
 ---
 
 Write the post here.

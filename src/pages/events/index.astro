@@ -4,7 +4,7 @@ import PageHeader from '../../components/PageHeader.astro';
 import SocialButtons from '../../components/SocialButtons.astro';
 ---
 
-<BaseLayout title="Events" description="Upcoming and past TLRI events: The Learning Edge, Educator Masterclasses and Training Nexus.">
+<BaseLayout title="Events" breadcrumbs={[{ name: "Events", href: "/events/" }]} description="Upcoming and past TLRI events: The Learning Edge, Educator Masterclasses and Training Nexus.">
   <PageHeader
     eyebrow="Events"
     title="Learn with other educators"

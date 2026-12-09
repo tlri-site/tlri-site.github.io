@@ -12,7 +12,7 @@ coverAlt: "Cover image for the post: Walk Towards Your Passion, Not Just a Profe
 summary: "🌱 Rethinking the Question From childhood, we’re conditioned to answer the wrong question—”What do you want to be when you grow up?"
 importedFrom: "https://tlriindia.com/2025/08/21/walk-towards-your-passion-not-just-a-profession/"
 ---
-![InnerChange Life Coaching – "When I grow up, I want to be myself"](/images/blog/walk-towards-your-passion-not-just-a-profession/01.webp)
+<img src="/images/blog/walk-towards-your-passion-not-just-a-profession/01.webp" alt="InnerChange Life Coaching – &quot;When I grow up, I want to be myself&quot;" width="208" height="242" loading="lazy" decoding="async" />
 
 🌱 Rethinking the Question
 
@@ -28,7 +28,7 @@ That simple shift isn’t just about words—it’s about rewiring how we see ou
 
 🔥 Passion: Your Inner Compass:
 
-![Image from the post: Walk Towards Your Passion, Not Just a Profession](/images/blog/walk-towards-your-passion-not-just-a-profession/02.webp)
+<img src="/images/blog/walk-towards-your-passion-not-just-a-profession/02.webp" alt="Image from the post: Walk Towards Your Passion, Not Just a Profession" width="316" height="158" loading="lazy" decoding="async" />
 
 A profession gives you a title – passion gives you purpose.
 
@@ -72,7 +72,7 @@ You can be:
 
 Let passion be your fire, and profession be the forge that shapes it because a job feeds your wallet but the passion fuels your soul.
 
-![Balancing Passion and Profession: A Guide to Successful Integration](/images/blog/walk-towards-your-passion-not-just-a-profession/03.webp)
+<img src="/images/blog/walk-towards-your-passion-not-just-a-profession/03.webp" alt="Balancing Passion and Profession: A Guide to Successful Integration" width="348" height="145" loading="lazy" decoding="async" />
 
 ✨ Final thought: live fully alive
 
@@ -91,4 +91,4 @@ Career Guidance & Placement Services.
 
 The Indian Public School – Salem.
 
-![Image from the post: Walk Towards Your Passion, Not Just a Profession](/images/blog/walk-towards-your-passion-not-just-a-profession/04.webp)
+<img src="/images/blog/walk-towards-your-passion-not-just-a-profession/04.webp" alt="Image from the post: Walk Towards Your Passion, Not Just a Profession" width="982" height="871" loading="lazy" decoding="async" />

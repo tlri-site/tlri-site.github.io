@@ -16,12 +16,21 @@
     "Goundachipalayam Post",
     "Erode 638112, Tamil Nadu"
   ],
-  "addressShort": "The Indian Public School, Erode, Tamil Nadu",
+  "postalAddress": {
+    "streetAddress": "The Indian Public School, Senapathypalayam, Chennimalai Road, Goundachipalayam Post",
+    "addressLocality": "Erode",
+    "postalCode": "638112",
+    "addressRegion": "Tamil Nadu",
+    "addressCountry": "IN"
+  },
+  "parentOrganization": "The Indian Public School",
+  "founder": "Dr. Shivkumar Chinnusamy",
+  "addressShort":"The Indian Public School, Erode, Tamil Nadu",
   "motto": "Dive, Strive, Thrive",
   "social": {
     "youtube": "https://www.youtube.com/@TipsLearningResearchInstitute",
     "whatsappCommunity": "https://chat.whatsapp.com/IHNJFEXaA9SHntegZDmnss",
-    "linkedin": ""
+    "linkedin": "https://www.linkedin.com/showcase/tips-learning-and-research-institute-tlri/"
   },
   "curricula": [
     {

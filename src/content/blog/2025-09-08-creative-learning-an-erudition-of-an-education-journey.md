@@ -3,7 +3,7 @@ title: "Creative Learning-An Erudition of an Education Journey"
 slug: "creative-learning-an-erudition-of-an-education-journey"
 date: 2025-09-08
 author: "Abilashini Anand"
-authorRole: ""
+authorRole: "Grade 5 IB PYP Facilitator, The Indian Public School, Erode International"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]
@@ -22,7 +22,7 @@ Creative learning goes beyond memorization and routine. It’s about exploration
 
 Rather than simply asking, “What is the correct answer?”, creative learning encourages students to ask, “What are the possibilities?”
 
-![Image from the post: Creative Learning-An Erudition of an Education Journey](/images/blog/creative-learning-an-erudition-of-an-education-journey/01.webp)
+<img src="/images/blog/creative-learning-an-erudition-of-an-education-journey/01.webp" alt="Image from the post: Creative Learning-An Erudition of an Education Journey" width="1400" height="1050" loading="lazy" decoding="async" />
 
 Why is Creative Learning Essential Today?
 
@@ -83,7 +83,7 @@ One of the most transformative tools in our classrooms is what we call the “Qu
 
 questions is not a sign of weakness, but of growth. It has greatly enhanced their inquiry skills and led to deeper classroom discussions.
 
-![Image from the post: Creative Learning-An Erudition of an Education Journey](/images/blog/creative-learning-an-erudition-of-an-education-journey/02.webp)
+<img src="/images/blog/creative-learning-an-erudition-of-an-education-journey/02.webp" alt="Image from the post: Creative Learning-An Erudition of an Education Journey" width="1400" height="1050" loading="lazy" decoding="async" />
 
 -   Self- Assessment through “SOLO Taxonomy”
 
@@ -105,7 +105,7 @@ healthy competition and motivates everyone to strive for holistic growth. It’s
 
 test, but also about being a good team player and a curious learner.
 
-![Image from the post: Creative Learning-An Erudition of an Education Journey](/images/blog/creative-learning-an-erudition-of-an-education-journey/03.webp)
+<img src="/images/blog/creative-learning-an-erudition-of-an-education-journey/03.webp" alt="Image from the post: Creative Learning-An Erudition of an Education Journey" width="1076" height="1600" loading="lazy" decoding="async" />
 
 -   Appreciation Board
 
@@ -131,7 +131,7 @@ Collaborative learning is central to creative education. We always encourage stu
 
 respond differently.
 
-![Image from the post: Creative Learning-An Erudition of an Education Journey](/images/blog/creative-learning-an-erudition-of-an-education-journey/04.webp)
+<img src="/images/blog/creative-learning-an-erudition-of-an-education-journey/04.webp" alt="Image from the post: Creative Learning-An Erudition of an Education Journey" width="1400" height="1050" loading="lazy" decoding="async" />
 
 Conclusion: “A Journey, not a Destination”
 
@@ -157,4 +157,4 @@ Grade 5 IB PYP Facilitator
 
 The Indian Public School, Erode International.
 
-![Image from the post: Creative Learning-An Erudition of an Education Journey](/images/blog/creative-learning-an-erudition-of-an-education-journey/05.webp)
+<img src="/images/blog/creative-learning-an-erudition-of-an-education-journey/05.webp" alt="Image from the post: Creative Learning-An Erudition of an Education Journey" width="1066" height="1599" loading="lazy" decoding="async" />

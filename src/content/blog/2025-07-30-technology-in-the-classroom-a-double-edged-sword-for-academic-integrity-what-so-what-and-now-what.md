@@ -1,5 +1,6 @@
 ---
 title: "Technology in the Classroom: A Double-Edged Sword for Academic Integrity What, So What and Now What"
+seoTitle: "Technology in the Classroom and Academic Integrity"
 slug: "technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what"
 date: 2025-07-30
 author: "Vidhya S"
@@ -14,7 +15,7 @@ importedFrom: "https://tlriindia.com/2025/07/30/technology-in-the-classroom-a-do
 ---
 In an age where AI tools and instant access to content are just a click away, the challenge isn’t access—it’s authenticity and the line between innovation and imitation is increasingly blurred.
 
-![Image from the post: Technology in the Classroom: A Double-Edged Sword for Academic Integrity What, So What and Now What](/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/01.webp)
+<img src="/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/01.webp" alt="Image from the post: Technology in the Classroom: A Double-Edged Sword for Academic Integrity What, So What and Now What" width="417" height="233" loading="lazy" decoding="async" />
 
 What is the challenge?
 
@@ -30,7 +31,7 @@ To address this challenge, I’ve developed an approach that focuses on teaching
 
 -   Emphasize the importance of proper citation and referencing, so students understand the value of acknowledging the work of others. Initially, tell them it is okay to have machine-generated work, but citation is crucial. Have this habit of citation in every task.
 
-![Image from the post: Technology in the Classroom: A Double-Edged Sword for Academic Integrity What, So What and Now What](/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/02.webp)
+<img src="/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/02.webp" alt="Image from the post: Technology in the Classroom: A Double-Edged Sword for Academic Integrity What, So What and Now What" width="394" height="263" loading="lazy" decoding="async" />
 
 Using Real-Life Examples to Kindle Empathy
 
@@ -56,7 +57,7 @@ T – Teaching Students about Intellectual Property: Educators can teach student
 
 Why academic Integrity matters?
 
-![Image from the post: Technology in the Classroom: A Double-Edged Sword for Academic Integrity What, So What and Now What](/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/03.webp)
+<img src="/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/03.webp" alt="Image from the post: Technology in the Classroom: A Double-Edged Sword for Academic Integrity What, So What and Now What" width="300" height="168" loading="lazy" decoding="async" />
 
 By promoting academic integrity and teaching students will know how to use information ethically, educators can help students develop essential skills that will benefit them throughout their academic and professional careers. Some of the benefits include:
 
@@ -82,4 +83,4 @@ Cambridge Global Perspectives Facilitator
 
 The Indian Public School, Erode.
 
-![Image from the post: Technology in the Classroom: A Double-Edged Sword for Academic Integrity What, So What and Now What](/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/04.webp)
+<img src="/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/04.webp" alt="Image from the post: Technology in the Classroom: A Double-Edged Sword for Academic Integrity What, So What and Now What" width="332" height="499" loading="lazy" decoding="async" />

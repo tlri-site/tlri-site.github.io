@@ -3,7 +3,7 @@ title: "Consistency: The Habit Behind Every Success"
 slug: "consistency-the-habit-behind-every-success"
 date: 2025-09-12
 author: "Atul Runthala"
-authorRole: ""
+authorRole: "Principal, The Indian Public School CBSE, Erode"
 audience: ["students","educators"]
 curriculum: ["General"]
 theme: ["Self-Development"]
@@ -14,7 +14,7 @@ importedFrom: "https://tlriindia.com/2025/09/12/consistency-the-habit-behind-eve
 ---
 “Success doesn’t come from what you do occasionally, but from what you do consistently.”
 
-![Image from the post: Consistency: The Habit Behind Every Success](/images/blog/consistency-the-habit-behind-every-success/01.webp)
+<img src="/images/blog/consistency-the-habit-behind-every-success/01.webp" alt="Image from the post: Consistency: The Habit Behind Every Success" width="612" height="408" loading="lazy" decoding="async" />
 
 Think of the student who quietly revises for 20 minutes daily versus the one who crams all night before an exam. Who do you think performs better?
 
@@ -26,11 +26,11 @@ Let’s begin with a familiar setting—school life. A student who revises 30 mi
 
 Just like academics, sports too reward persistence over talent
 
-![Image from the post: Consistency: The Habit Behind Every Success](/images/blog/consistency-the-habit-behind-every-success/02.webp)
+<img src="/images/blog/consistency-the-habit-behind-every-success/02.webp" alt="Image from the post: Consistency: The Habit Behind Every Success" width="345" height="146" loading="lazy" decoding="async" />
 
 Take the example of cricket legend Sachin Tendulkar. He didn’t become the “Master Blaster” overnight. His success came from years of early morning practice, attention to detail, and a refusal to take shortcuts. Even during failures, he returned to the nets—again and again. It was his consistent discipline that made him a global icon.
 
-![Image from the post: Consistency: The Habit Behind Every Success](/images/blog/consistency-the-habit-behind-every-success/03.webp)
+<img src="/images/blog/consistency-the-habit-behind-every-success/03.webp" alt="Image from the post: Consistency: The Habit Behind Every Success" width="800" height="800" loading="lazy" decoding="async" />
 
 💼 In Professional Life
 
@@ -42,7 +42,7 @@ Let’s not forget health and wellness. People often start diets or workouts wit
 
 What small habit could you commit to daily that would bring big changes over time?
 
-![Image from the post: Consistency: The Habit Behind Every Success](/images/blog/consistency-the-habit-behind-every-success/04.webp)
+<img src="/images/blog/consistency-the-habit-behind-every-success/04.webp" alt="Image from the post: Consistency: The Habit Behind Every Success" width="275" height="183" loading="lazy" decoding="async" />
 
 💖 In Relationships
 

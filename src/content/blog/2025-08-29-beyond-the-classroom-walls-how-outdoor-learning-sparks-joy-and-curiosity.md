@@ -1,9 +1,10 @@
 ---
 title: "Beyond the Classroom Walls – How Outdoor Learning Sparks Joy and Curiosity"
+seoTitle: "How Outdoor Learning Sparks Joy and Curiosity"
 slug: "beyond-the-classroom-walls-how-outdoor-learning-sparks-joy-and-curiosity"
 date: 2025-08-29
 author: "Aruna Maheshwari"
-authorRole: ""
+authorRole: "Academic Director, IB PYP, Erode, Salem and Trichy"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]
@@ -12,7 +13,7 @@ coverAlt: "Cover image for the post: Beyond the Classroom Walls – How Outdoor 
 summary: "As an educator, I often find myself walking and observing children how they learn, beyond their classrooms. What I see is children engaged, curious, laughing, thinking, questioning, and learning with a sense of freedom."
 importedFrom: "https://tlriindia.com/2025/08/29/beyond-the-classroom-walls-how-outdoor-learning-sparks-joy-and-curiosity/"
 ---
-![Image from the post: Beyond the Classroom Walls – How Outdoor Learning Sparks Joy and Curiosity](/images/blog/beyond-the-classroom-walls-how-outdoor-learning-sparks-joy-and-curiosity/01.webp)
+<img src="/images/blog/beyond-the-classroom-walls-how-outdoor-learning-sparks-joy-and-curiosity/01.webp" alt="Image from the post: Beyond the Classroom Walls – How Outdoor Learning Sparks Joy and Curiosity" width="560" height="420" loading="lazy" decoding="async" />
 
  As an educator, I often find myself walking and observing children how they learn, beyond their classrooms. What I see is children engaged, curious, laughing, thinking, questioning, and learning with a sense of freedom.
 
@@ -22,7 +23,7 @@ Inquiry Under the Open Sky
 
 “Children are born naturalists. They explore the world with all of their senses… and communicate their discoveries to those around them.” — The Audubon Nature Preschool
 
-![Image from the post: Beyond the Classroom Walls – How Outdoor Learning Sparks Joy and Curiosity](/images/blog/beyond-the-classroom-walls-how-outdoor-learning-sparks-joy-and-curiosity/02.webp)
+<img src="/images/blog/beyond-the-classroom-walls-how-outdoor-learning-sparks-joy-and-curiosity/02.webp" alt="Image from the post: Beyond the Classroom Walls – How Outdoor Learning Sparks Joy and Curiosity" width="569" height="650" loading="lazy" decoding="async" />
 
 Young children are naturally energetic and curious. Their minds are wired to explore, and they thrive when learning connects to real world experiences. When we intentionally take learning outside into different spaces outside of the classrooms, we are not just changing the physical setting. We are shifting the mindset of our students and how they learn. The outdoors becomes a living classroom, and every space holds the potential for inquiry and exploration.
 
@@ -37,7 +38,7 @@ Nature & Reading
 “Earth and sky, woods and fields … teach some of us more than we can ever learn from books.”
 — John Lubbock
 
-![Image from the post: Beyond the Classroom Walls – How Outdoor Learning Sparks Joy and Curiosity](/images/blog/beyond-the-classroom-walls-how-outdoor-learning-sparks-joy-and-curiosity/03.webp)
+<img src="/images/blog/beyond-the-classroom-walls-how-outdoor-learning-sparks-joy-and-curiosity/03.webp" alt="Image from the post: Beyond the Classroom Walls – How Outdoor Learning Sparks Joy and Curiosity" width="730" height="486" loading="lazy" decoding="async" />
 
 Reading too, does not need a desk or a chair. I have seen children on the grassy patch completely immersed in their books. It’s not just about reading a story; it’s about experiencing it. There is a certain calmness in these moments which is hard to replicate in the conventional setup.
 
@@ -45,13 +46,13 @@ One experience, I cherish deeply is storytelling in the outdoors. Gathering chil
 
 Outdoor Math: Estimation, Exploration & Enthusiasm in Nature
 
-![Image from the post: Beyond the Classroom Walls – How Outdoor Learning Sparks Joy and Curiosity](/images/blog/beyond-the-classroom-walls-how-outdoor-learning-sparks-joy-and-curiosity/04.webp)
+<img src="/images/blog/beyond-the-classroom-walls-how-outdoor-learning-sparks-joy-and-curiosity/04.webp" alt="Image from the post: Beyond the Classroom Walls – How Outdoor Learning Sparks Joy and Curiosity" width="477" height="446" loading="lazy" decoding="async" />
 
 Math, too, comes alive outside when students are estimating distances on walking trails, counting leaves and petals, or arranging pebbles to understand place value. When children realise that numbers are everywhere – not just in textbooks – their engagement with the subject transforms.
 
 One student told me, “I didn’t know Math could be this interesting” while measuring the ground for the unit on “Area & Perimeter”. Moments like this affirm the need for shifting our approach.
 
-![Image from the post: Beyond the Classroom Walls – How Outdoor Learning Sparks Joy and Curiosity](/images/blog/beyond-the-classroom-walls-how-outdoor-learning-sparks-joy-and-curiosity/05.webp)
+<img src="/images/blog/beyond-the-classroom-walls-how-outdoor-learning-sparks-joy-and-curiosity/05.webp" alt="Image from the post: Beyond the Classroom Walls – How Outdoor Learning Sparks Joy and Curiosity" width="400" height="184" loading="lazy" decoding="async" />
 
 Where Confidence Grows: Dramatics Beyond Four Walls
 
@@ -59,7 +60,7 @@ Dramatics and role play in outdoor spaces have also opened up new possibilities.
 
 Field Trips That Transform Understanding
 
-![Image from the post: Beyond the Classroom Walls – How Outdoor Learning Sparks Joy and Curiosity](/images/blog/beyond-the-classroom-walls-how-outdoor-learning-sparks-joy-and-curiosity/06.webp)
+<img src="/images/blog/beyond-the-classroom-walls-how-outdoor-learning-sparks-joy-and-curiosity/06.webp" alt="Image from the post: Beyond the Classroom Walls – How Outdoor Learning Sparks Joy and Curiosity" width="591" height="1280" loading="lazy" decoding="async" />
 
 This philosophy of outdoor learning extends through field trips and outbound learning experiences. Whether it is a visit to a science park, a landform, a local market, or a museum, these explorations connect classroom learning with the real world. Children come back from these trips with questions, reflections, and stories. When learning becomes a lived experience the reflections they share through drawings, journaling, or discussion hold the deepest insights.
 
@@ -85,4 +86,4 @@ Academic Director, IB PYP
 
 Erode/Salem/Trichy
 
-![Image from the post: Beyond the Classroom Walls – How Outdoor Learning Sparks Joy and Curiosity](/images/blog/beyond-the-classroom-walls-how-outdoor-learning-sparks-joy-and-curiosity/07.webp)
+<img src="/images/blog/beyond-the-classroom-walls-how-outdoor-learning-sparks-joy-and-curiosity/07.webp" alt="Image from the post: Beyond the Classroom Walls – How Outdoor Learning Sparks Joy and Curiosity" width="517" height="540" loading="lazy" decoding="async" />

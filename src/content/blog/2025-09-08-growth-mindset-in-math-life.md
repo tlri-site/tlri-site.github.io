@@ -3,7 +3,7 @@ title: "Growth Mindset in Math & Life"
 slug: "growth-mindset-in-math-life"
 date: 2025-09-08
 author: "Sriram C"
-authorRole: ""
+authorRole: "Secondary Math Facilitator, TIPS Erode (CBSE)"
 audience: ["educators","students"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]
@@ -14,7 +14,7 @@ importedFrom: "https://tlriindia.com/2025/09/08/growth-mindset-in-math-life/"
 ---
 “What if making mistakes in math could be the very thing that makes you smarter?”
 
-![Image from the post: Growth Mindset in Math & Life](/images/blog/growth-mindset-in-math-life/01.webp)
+<img src="/images/blog/growth-mindset-in-math-life/01.webp" alt="Image from the post: Growth Mindset in Math &amp; Life" width="736" height="491" loading="lazy" decoding="async" />
 
 ## Growth vs. Fixed Mindset
 
@@ -44,7 +44,7 @@ long-term success in careers and relationships. Psychological research shows peo
 
 use better coping strategies, recover faster from setbacks, and even earn higher life satisfaction.
 
-![Image from the post: Growth Mindset in Math & Life](/images/blog/growth-mindset-in-math-life/02.webp)
+<img src="/images/blog/growth-mindset-in-math-life/02.webp" alt="Image from the post: Growth Mindset in Math &amp; Life" width="593" height="319" loading="lazy" decoding="async" />
 
 Growth Mindset in Life: Beyond Equations
 
@@ -126,4 +126,4 @@ Secondary Math Facilitator,
 
 TIPS, Erode, CBSE
 
-![Image from the post: Growth Mindset in Math & Life](/images/blog/growth-mindset-in-math-life/03.webp)
+<img src="/images/blog/growth-mindset-in-math-life/03.webp" alt="Image from the post: Growth Mindset in Math &amp; Life" width="268" height="223" loading="lazy" decoding="async" />

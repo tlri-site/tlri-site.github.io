@@ -5,7 +5,7 @@ import SocialButtons from '../components/SocialButtons.astro';
 import site from '../data/site.json';
 ---
 
-<BaseLayout title="Contact" description="Contact TIPS Learning and Research Institute: address, email and community links.">
+<BaseLayout title="Contact" breadcrumbs={[{ name: "Contact", href: "/contact/" }]} description="Contact TIPS Learning and Research Institute: address, email and community links.">
   <PageHeader eyebrow="Contact" title="We would love to hear from you" intro="Write to us about training, partnerships or sharing a resource with other teachers." />
 
   <section class="container-page grid gap-6 py-20 md:grid-cols-2" data-reveal-group>

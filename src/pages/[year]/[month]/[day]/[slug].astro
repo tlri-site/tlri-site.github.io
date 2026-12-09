@@ -1,10 +1,11 @@
 ---
 // Single blog post at its original address: /YYYY/MM/DD/slug/ (PRD F6).
-import { render } from 'astro:content';
+import { render, getCollection } from 'astro:content';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import BlogCard from '../../../../components/BlogCard.astro';
 import { allPosts, postParts, postUrl, postDate, readingMinutes, relatedPosts, type Post } from '../../../../lib/blog';
 import site from '../../../../data/site.json';
+import { blogPosting } from '../../../../lib/schema';
 
 export async function getStaticPaths() {
   const posts = await allPosts();
@@ -27,9 +28,36 @@ const tags = [
   ...theme.map((t) => ({ label: t, href: undefined })),
 ];
 const audienceLabel = audience.map((a) => a[0].toUpperCase() + a.slice(1)).join(', ');
+const words = (post.body ?? '').split(/\s+/).filter(Boolean).length;
+
+// "Learn with TLRI": link each post to the course or pathway that fits it best.
+const offerings = await getCollection('offerings');
+const offer = (anchor: string) => offerings.find((o) => o.data.anchor === anchor);
+const text = `${title} ${post.body ?? ''}`;
+const pick =
+  (/concept|sok|sop|generali[sz]ation/i.test(text) && offer('concept-based-approach')) ||
+  (curriculum.includes('IB PYP') && offer('ib-pyp-pathway')) ||
+  (curriculum.includes('Early Years') && offer('early-childhood-development')) ||
+  ((theme.includes('Inclusivity and Wellbeing') || theme.includes('Self-Development')) && offer('nlp-in-action')) ||
+  null;
+const training = pick
+  ? { title: pick.data.kind === 'pathway' ? `The ${pick.data.title} training pathway` : pick.data.title, summary: pick.data.summary, href: `/work-with-us/#${pick.data.anchor}` }
+  : { title: 'Courses for every educator', summary: 'Short, practical courses with a TLRI Professional Learning Certificate, online or onsite.', href: '/work-with-us/#courses' };
 ---
 
-<BaseLayout title={title} description={summary} image={coverImage}>
+<BaseLayout
+  title={title}
+  seoTitle={post.data.seoTitle}
+  description={summary}
+  image={coverImage}
+  article={{ published: post.data.date, author }}
+  breadcrumbs={[{ name: 'Blog', href: '/blog/' }, { name: title, href: postUrl(post) }]}
+  schema={[
+    blogPosting(
+      { url: postUrl(post), title, summary, date: post.data.date, author, authorRole, image: coverImage, keywords: [...curriculum, ...theme], words },
+      Astro.site!,
+    ),
+  ]}>
   <article>
     <header class="relative overflow-hidden border-b border-line bg-white">
       <div aria-hidden="true" class="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-leaf-100/70 blur-3xl"></div>
@@ -64,9 +92,29 @@ const audienceLabel = audience.map((a) => a[0].toUpperCase() + a.slice(1)).join(
     </header>
 
     <div class="container-page max-w-4xl py-12">
+      {
+        post.data.inShort && (
+          <aside class="mx-auto mb-10 max-w-[70ch] rounded-2xl border border-leaf-100 bg-leaf-50 p-6" aria-label="In short">
+            <p class="eyebrow !text-leaf-700">In short</p>
+            <p class="mt-2 text-[1.05rem] leading-relaxed text-ink">{post.data.inShort}</p>
+          </aside>
+        )
+      }
       <div class="prose-tlri prose-post text-[1.075rem]">
         <Content />
       </div>
+
+      <a
+        href={training.href}
+        class="group mx-auto mt-12 flex max-w-[70ch] flex-col gap-2 rounded-2xl bg-navy-800 p-6 text-white transition-colors hover:bg-navy-900 sm:p-7"
+        data-pagefind-ignore>
+        <span class="eyebrow !text-leaf-500">Learn with TLRI</span>
+        <span class="font-serif text-xl font-semibold sm:text-2xl">{training.title}</span>
+        <span class="text-navy-100">{training.summary}</span>
+        <span class="mt-1 inline-flex items-center gap-2 font-semibold">
+          See the details <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">→</span>
+        </span>
+      </a>
 
       <div class="mt-12 flex flex-wrap items-center gap-3 border-t border-line pt-8" data-pagefind-ignore>
         <span class="mr-2 font-semibold text-navy-900">Share this post</span>

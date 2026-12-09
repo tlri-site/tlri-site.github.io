@@ -20,7 +20,7 @@ It had its spark, its madness, and a kind of magic that made it impossible to fo
 
 “Ninaivugal” means memories in Tamil, and this book is exactly that—a collection of little moments, big events, and honest reflections by my Grade 5 learners, poured straight from their hearts into words.
 
-![Image from the post: Ninaivugal – Where Every Memory Became a Story](/images/blog/ninaivugal-where-every-memory-became-a-story/01.webp)
+<img src="/images/blog/ninaivugal-where-every-memory-became-a-story/01.webp" alt="Image from the post: Ninaivugal – Where Every Memory Became a Story" width="1122" height="827" loading="lazy" decoding="async" />
 
 From laughter to life lessons, from bike rides to bake sales, here’s just a glimpse of what filled our year:
 
@@ -76,7 +76,7 @@ To my dear learners, thank you for trusting me with your stories. I hope you’l
 
 Link : [https://theindianpublicschool.aflip.in/NINAIVUKAL-TRICHY-GR5](https://theindianpublicschool.aflip.in/NINAIVUKAL-TRICHY-GR5)
 
-![Image from the post: Ninaivugal – Where Every Memory Became a Story](/images/blog/ninaivugal-where-every-memory-became-a-story/02.webp)
+<img src="/images/blog/ninaivugal-where-every-memory-became-a-story/02.webp" alt="Image from the post: Ninaivugal – Where Every Memory Became a Story" width="811" height="1062" loading="lazy" decoding="async" />
 
 With all my heart,
 Abinaya.

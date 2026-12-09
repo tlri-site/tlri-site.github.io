@@ -1,5 +1,6 @@
 ---
 title: "Are We Slowly Losing the Echoes of Our Past? The spark that started it all Voices of young PYP 5 Inquirers"
+seoTitle: "Are We Losing the Echoes of Our Past? Voices of PYP 5"
 slug: "are-we-slowly-losing-the-echoes-of-our-past-the-spark-that-started-it-all-voices-of-young-pyp-5-inquirers"
 date: 2026-03-19
 author: "Grade 5 PYP students"
@@ -56,7 +57,7 @@ We are not just losing monuments or historical buildings.
 
 • We are losing wisdom.
 
-**What Are the Consequences?**
+## What Are the Consequences?
 
 If ancestral knowledge is not passed down:
 
@@ -80,9 +81,9 @@ And one day, even our own voices may fade without leaving meaning behind.
 
 **So we propose two simple but powerful actions:**
 
-<table><tbody><tr><td><p><b>��️</b><b>&nbsp;Echo Hour (Weekly)</b><b></b></p></td><td><p><b>��</b><b>&nbsp;Detox Day (Monthly)</b><b></b></p></td></tr><tr><td><p><b>&nbsp;</b></p><p><b>One hour without gadgets.</b><b></b></p><p><b>During this time, we:</b><b></b></p><p>•&nbsp;<b>Talk to grandparents</b><b></b></p><p>•&nbsp;<b>Listen to family stories</b><b></b></p><p>•&nbsp;<b>Play traditional games</b><b></b></p><p>•&nbsp;<b>Cook traditional food</b><b></b></p><p>•&nbsp;<b>Spend time outdoors</b><b></b></p><p>•&nbsp;<b>Read books</b><b></b></p><p>•&nbsp;<b>Connect with nature</b><b></b></p><p><b>&nbsp;</b></p></td><td><p>&nbsp;</p><p>One full day without digital devices.</p><p>A day to:</p><p>•&nbsp;Strengthen family bonds</p><p>•&nbsp;Practice eco-aware living</p><p>•&nbsp;Reduce stress</p><p>•&nbsp;Reconnect with culture</p><p>•&nbsp;Reflect and recharge</p><p>&nbsp;</p></td></tr></tbody></table>
+<table><tbody><tr><td><h2>��️ Echo Hour (Weekly)</h2></td><td><h2>�� Detox Day (Monthly)</h2></td></tr><tr><td><p><b>&nbsp;</b></p><p><b>One hour without gadgets.</b><b></b></p><h2>During this time, we</h2><p>•&nbsp;<b>Talk to grandparents</b><b></b></p><p>•&nbsp;<b>Listen to family stories</b><b></b></p><p>•&nbsp;<b>Play traditional games</b><b></b></p><p>•&nbsp;<b>Cook traditional food</b><b></b></p><p>•&nbsp;<b>Spend time outdoors</b><b></b></p><p>•&nbsp;<b>Read books</b><b></b></p><p>•&nbsp;<b>Connect with nature</b><b></b></p><p><b>&nbsp;</b></p></td><td><p>&nbsp;</p><p>One full day without digital devices.</p><p>A day to:</p><p>•&nbsp;Strengthen family bonds</p><p>•&nbsp;Practice eco-aware living</p><p>•&nbsp;Reduce stress</p><p>•&nbsp;Reconnect with culture</p><p>•&nbsp;Reflect and recharge</p><p>&nbsp;</p></td></tr></tbody></table>
 
- **The Hidden Benefits**
+## The Hidden Benefits
 
 When we step away from screens:
 
@@ -104,7 +105,7 @@ Revisiting the wisdom of the past can make us healthier both physically and ment
 
  In simple daily habits.
 
- **A Request to Everyone**
+## A Request to Everyone
 
 ***Culture survives only when it is practiced.***
 

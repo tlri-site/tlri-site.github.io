@@ -1,9 +1,10 @@
 ---
 title: "It’s never too late to start Reading: A Teacher’s Journey from Grammar to Growth"
+seoTitle: "It’s Never Too Late to Start Reading: A Teacher’s Journey"
 slug: "its-never-too-late-to-start-reading-a-teachers-journey-from-grammar-to-growth"
 date: 2025-11-06
 author: "Raghavi N"
-authorRole: ""
+authorRole: "Secondary English Facilitator, The Indian Public School, Cambridge International, Erode"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Self-Development"]
@@ -14,19 +15,19 @@ importedFrom: "https://tlriindia.com/2025/11/06/its-never-too-late-to-start-read
 ---
 As a Literature Facilitator, one of the questions I often get asked is, “Were you always a reader?” The honest answer is no. My reading journey didn’t begin in childhood the way many might expect. It actually started only in my undergraduate years. (Wonder why I chose Literature then, without any idea about books or reading? It’s because I was obsessed with Grammar — a Grammar Nazi, basically!)
 
-![4+ Thousand Stacked Books Title Royalty-Free Images, Stock Photos &  Pictures | Shutterstock](/images/blog/its-never-too-late-to-start-reading-a-teachers-journey-from-grammar-to-growth/01.webp)
+<img src="/images/blog/its-never-too-late-to-start-reading-a-teachers-journey-from-grammar-to-growth/01.webp" alt="4+ Thousand Stacked Books Title Royalty-Free Images, Stock Photos &amp;  Pictures | Shutterstock" width="463" height="280" loading="lazy" decoding="async" />
 
 I began with the Indian pulp fiction that was popular among students then. They weren’t exactly ‘classics’, but they got me hooked. From there, I moved on to mythological retellings, dipped into philosophies, enjoyed the lightness of rom-coms, and eventually discovered my all-time favourite — murder mysteries.
 
 Murder mysteries still hype me up like nothing else. The thrill, the suspense, the puzzle of who did it — they keep me absolutely alive as a reader. And that’s when I realized something important: it doesn’t matter when or where you start reading. What matters is that you start. And it’s never too late.
 
-![Image from the post: It’s never too late to start Reading: A Teacher’s Journey from Grammar to Growth](/images/blog/its-never-too-late-to-start-reading-a-teachers-journey-from-grammar-to-growth/02.webp)
+<img src="/images/blog/its-never-too-late-to-start-reading-a-teachers-journey-from-grammar-to-growth/02.webp" alt="Image from the post: It’s never too late to start Reading: A Teacher’s Journey from Grammar to Growth" width="561" height="374" loading="lazy" decoding="async" />
 
 Today, I can’t imagine my life without books. In fact, one of the things I genuinely look forward to every day is my morning travel in the school van — because that’s my uninterrupted reading time. Those quiet moments with a book set the tone for my entire day.
 
 Lately, I’ve been swept away by the magical charm of The Story Collector by Evie Woods, deeply moved by A Place for Us by Fatima Farheen Mirza, and completely immersed in Me Before You by Jojo Moyes — a story that reminded me how powerful simple emotions can be. I’ve also enjoyed the wit and warmth of Emily Henry’s Book Lovers and the depth of நூலக மனிதர்கள் by எஸ். ராமகிருஷ்ணன். My most recent read, The Owl, The River and the Valley — an Assamese translation exploring the struggles and resilience of Assamese women — opened a whole new window into regional narratives and women’s voices that often go unheard.
 
-![Image from the post: It’s never too late to start Reading: A Teacher’s Journey from Grammar to Growth](/images/blog/its-never-too-late-to-start-reading-a-teachers-journey-from-grammar-to-growth/03.webp)
+<img src="/images/blog/its-never-too-late-to-start-reading-a-teachers-journey-from-grammar-to-growth/03.webp" alt="Image from the post: It’s never too late to start Reading: A Teacher’s Journey from Grammar to Growth" width="960" height="1280" loading="lazy" decoding="async" />
 
 That personal journey eventually shaped the way I approached reading with my students.
 
@@ -36,7 +37,7 @@ One student once told me, ‘Ma’am, I never liked reading until I found one bo
 
 In fact, some of the middle-grade books that my students recommended found their way into my reading list too and, strangely, filled the little void left by the years I’d missed out on reading as a child. It felt like rediscovering innocence.
 
-![Inside Vocabulary Notebooks - Out of this World Literacy](/images/blog/its-never-too-late-to-start-reading-a-teachers-journey-from-grammar-to-growth/04.webp)
+<img src="/images/blog/its-never-too-late-to-start-reading-a-teachers-journey-from-grammar-to-growth/04.webp" alt="Inside Vocabulary Notebooks - Out of this World Literacy" width="980" height="606" loading="lazy" decoding="async" />
 
 To make the habit richer, we added a vocabulary notebook. Whenever students came across unfamiliar words, they would ask, clarify, and jot them down. Over time, these notebooks turned into their personal treasure chests of words — and many of those words started finding their way into their writing and speech.
 
@@ -60,7 +61,7 @@ After all, the best time to start reading was years ago — the next best time i
 
 Blog By-
 
-![Image from the post: It’s never too late to start Reading: A Teacher’s Journey from Grammar to Growth](/images/blog/its-never-too-late-to-start-reading-a-teachers-journey-from-grammar-to-growth/05.webp)
+<img src="/images/blog/its-never-too-late-to-start-reading-a-teachers-journey-from-grammar-to-growth/05.webp" alt="Image from the post: It’s never too late to start Reading: A Teacher’s Journey from Grammar to Growth" width="1067" height="1600" loading="lazy" decoding="async" />
 
 Ms. Raghavi. N,
 

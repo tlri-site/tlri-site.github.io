@@ -6,7 +6,7 @@ import site from '../../data/site.json';
 const playlists = site.themePlaylists as Record<string, string>;
 ---
 
-<BaseLayout title="Webinars" description="Free professional learning recordings for teachers, in six themes: curriculum, teaching and learning, assessment, technology, wellbeing and self-development.">
+<BaseLayout title="Webinars" breadcrumbs={[{ name: "Webinars", href: "/webinars/" }]} description="Free professional learning recordings for teachers, in six themes: curriculum, teaching and learning, assessment, technology, wellbeing and self-development.">
   <PageHeader
     eyebrow="Webinars"
     title="Free recordings for teachers"

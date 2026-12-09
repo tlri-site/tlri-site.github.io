@@ -1,9 +1,10 @@
 ---
 title: "Igniting Imagination: 5 Creative strategies for English Language Learning"
+seoTitle: "5 Creative Strategies for English Language Learning"
 slug: "igniting-imagination-5-creative-strategies-for-english-language-learning"
 date: 2025-07-17
 author: "Pradeep Kumar"
-authorRole: ""
+authorRole: "English Department, The Indian Public School CBSE, Erode"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]
@@ -26,7 +27,7 @@ Tip for First-Time Users: Assign roles randomly or let students pick—from main
 
 Benefits: Builds empathy, strengthens comprehension, and ignites spontaneous speaking skills.
 
-![Image from the post: Igniting Imagination: 5 Creative strategies for English Language Learning](/images/blog/igniting-imagination-5-creative-strategies-for-english-language-learning/01.webp)
+<img src="/images/blog/igniting-imagination-5-creative-strategies-for-english-language-learning/01.webp" alt="Image from the post: Igniting Imagination: 5 Creative strategies for English Language Learning" width="600" height="400" loading="lazy" decoding="async" />
 
 2.  ## Visual Thinking Strategies (VTS)
 
@@ -50,7 +51,7 @@ Divide the classroom into stations: one for linguistic analysis, another for cul
 
 Teacher Insight: When this was implemented during Deep Water by William Douglas, students interpreted the story through radically different lenses. One group discussed fear as a mental health challenge; another saw it as a life metaphor. It led to deeper engagement and powerful peer-led learning.
 
-![Image from the post: Igniting Imagination: 5 Creative strategies for English Language Learning](/images/blog/igniting-imagination-5-creative-strategies-for-english-language-learning/02.webp)
+<img src="/images/blog/igniting-imagination-5-creative-strategies-for-english-language-learning/02.webp" alt="Image from the post: Igniting Imagination: 5 Creative strategies for English Language Learning" width="432" height="327" loading="lazy" decoding="async" />
 
 5.  ## Letter to the Author
 
@@ -60,7 +61,7 @@ This promotes emotional intelligence, clarity of expression, and connection with
 
 First-Time Prompt: “What would you tell the author if you could speak with them for five minutes?”
 
-![Image from the post: Igniting Imagination: 5 Creative strategies for English Language Learning](/images/blog/igniting-imagination-5-creative-strategies-for-english-language-learning/03.webp)
+<img src="/images/blog/igniting-imagination-5-creative-strategies-for-english-language-learning/03.webp" alt="Image from the post: Igniting Imagination: 5 Creative strategies for English Language Learning" width="350" height="350" loading="lazy" decoding="async" />
 
 ### Why These Strategies Work
 
@@ -70,7 +71,7 @@ They also create inclusive spaces where diverse voices are valued and students l
 
 My favorite classroom practice is ‘Learning Stations with Literary Lenses.’ It transforms my students into independent thinkers as they explore texts through diverse angles—from psychological depth to ethical questions. It’s magical to watch literature come alive through their collaborative insights!
 
-![Image from the post: Igniting Imagination: 5 Creative strategies for English Language Learning](/images/blog/igniting-imagination-5-creative-strategies-for-english-language-learning/04.webp)
+<img src="/images/blog/igniting-imagination-5-creative-strategies-for-english-language-learning/04.webp" alt="Image from the post: Igniting Imagination: 5 Creative strategies for English Language Learning" width="503" height="496" loading="lazy" decoding="async" />
 
 Mr. Pradeep Kumar
 

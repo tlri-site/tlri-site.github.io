@@ -1,9 +1,10 @@
 ---
 title: "Hands-On Manipulatives: Bringing Learning to Life in Early Childhood"
+seoTitle: "Hands-On Manipulatives in Early Childhood Learning"
 slug: "hands-on-manipulatives-bringing-learning-to-life-in-early-childhood"
 date: 2025-12-17
 author: "Dhivya"
-authorRole: ""
+authorRole: "Early Years Facilitator, The Indian Public School, Salem"
 audience: ["educators"]
 curriculum: ["Early Years"]
 theme: ["Teaching and Learning"]
@@ -12,7 +13,7 @@ coverAlt: "Cover image for the post: Hands-On Manipulatives: Bringing Learning t
 summary: "Learning takes many forms—traditional instruction, book-based learning, visual and auditory input, outdoor experiences, field trips, and more. Each approach offers children unique ways to explore and understand concepts."
 importedFrom: "https://tlriindia.com/2025/12/17/hands-on-manipulatives-bringing-learning-to-life-in-early-childhood/"
 ---
-![Incorporating Learning Centres In Early Childhood Education - Aussie  Childcare Network](/images/blog/hands-on-manipulatives-bringing-learning-to-life-in-early-childhood/01.webp)
+<img src="/images/blog/hands-on-manipulatives-bringing-learning-to-life-in-early-childhood/01.webp" alt="Incorporating Learning Centres In Early Childhood Education - Aussie  Childcare Network" width="600" height="314" loading="lazy" decoding="async" />
 
                      Learning takes many forms—traditional instruction, book-based learning, visual and auditory input, outdoor experiences, field trips, and more. Each approach offers children unique ways to explore and understand concepts.
 
@@ -20,7 +21,7 @@ importedFrom: "https://tlriindia.com/2025/12/17/hands-on-manipulatives-bringing-
 
 Why Hands-On Manipulatives Matter
 
-![Image from the post: Hands-On Manipulatives: Bringing Learning to Life in Early Childhood](/images/blog/hands-on-manipulatives-bringing-learning-to-life-in-early-childhood/02.webp)
+<img src="/images/blog/hands-on-manipulatives-bringing-learning-to-life-in-early-childhood/02.webp" alt="Image from the post: Hands-On Manipulatives: Bringing Learning to Life in Early Childhood" width="331" height="443" loading="lazy" decoding="async" />
 
 Let’s take the example of learning numbers. Children are taught what numbers look like, shown their written forms, and asked to practise through books or worksheets. Suddenly, they are expected to apply these concepts in real-life situations. Some children may manage, but this method does not support every learner.
 
@@ -52,7 +53,7 @@ Benefits of Using Hands-On Manipulatives
 
 What Can Be Used to Create Hands-On Manipulatives?
 
-![13+ Thousand Montessori Materials Royalty-Free Images, Stock Photos &  Pictures | Shutterstock](/images/blog/hands-on-manipulatives-bringing-learning-to-life-in-early-childhood/03.webp)
+<img src="/images/blog/hands-on-manipulatives-bringing-learning-to-life-in-early-childhood/03.webp" alt="13+ Thousand Montessori Materials Royalty-Free Images, Stock Photos &amp;  Pictures | Shutterstock" width="347" height="280" loading="lazy" decoding="async" />
 
 In our kindergarten classrooms, we use a wide range of manipulatives made from natural, safe, and reusable materials. Some commonly used items include:
 
@@ -86,7 +87,7 @@ How hands-on manipulatives support inclusion:
 
 -   Allow children to learn at their own pace
 
--   ![Image from the post: Hands-On Manipulatives: Bringing Learning to Life in Early Childhood](/images/blog/hands-on-manipulatives-bringing-learning-to-life-in-early-childhood/04.webp)
+-   <img src="/images/blog/hands-on-manipulatives-bringing-learning-to-life-in-early-childhood/04.webp" alt="Image from the post: Hands-On Manipulatives: Bringing Learning to Life in Early Childhood" width="352" height="499" loading="lazy" decoding="async" />
 
     Enable children with varying abilities to access the same concept in different ways
 
@@ -126,7 +127,7 @@ Art and Creativity
 
 Creating patterns, designs, and simple structures using wooden pieces, beads, cardboard, and other materials.
 
-![Image from the post: Hands-On Manipulatives: Bringing Learning to Life in Early Childhood](/images/blog/hands-on-manipulatives-bringing-learning-to-life-in-early-childhood/05.webp)
+<img src="/images/blog/hands-on-manipulatives-bringing-learning-to-life-in-early-childhood/05.webp" alt="Image from the post: Hands-On Manipulatives: Bringing Learning to Life in Early Childhood" width="446" height="631" loading="lazy" decoding="async" />
 
 Motor and Sensorial Skills
 
@@ -142,7 +143,7 @@ Hands-on learning makes education real, inclusive, and joyful—exactly what ear
 
 Blog By,
 
-![Image from the post: Hands-On Manipulatives: Bringing Learning to Life in Early Childhood](/images/blog/hands-on-manipulatives-bringing-learning-to-life-in-early-childhood/06.webp)
+<img src="/images/blog/hands-on-manipulatives-bringing-learning-to-life-in-early-childhood/06.webp" alt="Image from the post: Hands-On Manipulatives: Bringing Learning to Life in Early Childhood" width="1280" height="1268" loading="lazy" decoding="async" />
 
 Ms.Dhivya,
 

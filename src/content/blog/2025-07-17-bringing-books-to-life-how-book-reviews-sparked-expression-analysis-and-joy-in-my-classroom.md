@@ -1,5 +1,6 @@
 ---
 title: "Bringing Books to Life – How Book Reviews Sparked Expression, Analysis, and Joy in My Classroom"
+seoTitle: "How Book Reviews Sparked Expression and Joy in Class"
 slug: "bringing-books-to-life-how-book-reviews-sparked-expression-analysis-and-joy-in-my-classroom"
 date: 2025-07-17
 author: "Dr. Ajay Vissnu M. Nair"
@@ -14,7 +15,7 @@ importedFrom: "https://tlriindia.com/2025/07/17/bringing-books-to-life-how-book-
 ---
 There’s a special kind of magic that happens when children talk about books—not just read them, but really talk about them. This week, that magic filled our classroom as students took center stage to present their book reviews. What began as a simple reading activity blossomed into a dynamic display of analysis, creativity, and expressive communication.
 
-![Image from the post: Bringing Books to Life – How Book Reviews Sparked Expression, Analysis, and Joy in My Classroom](/images/blog/bringing-books-to-life-how-book-reviews-sparked-expression-analysis-and-joy-in-my-classroom/01.webp)
+<img src="/images/blog/bringing-books-to-life-how-book-reviews-sparked-expression-analysis-and-joy-in-my-classroom/01.webp" alt="Image from the post: Bringing Books to Life – How Book Reviews Sparked Expression, Analysis, and Joy in My Classroom" width="459" height="612" loading="lazy" decoding="async" />
 
 Teaching Strategy That Sparked It All
 
@@ -26,7 +27,7 @@ Creative Classroom Practices That Made It Work
 
 To prepare students for their reviews, we used a few creative tools and techniques:
 
-![Image from the post: Bringing Books to Life – How Book Reviews Sparked Expression, Analysis, and Joy in My Classroom](/images/blog/bringing-books-to-life-how-book-reviews-sparked-expression-analysis-and-joy-in-my-classroom/02.webp)
+<img src="/images/blog/bringing-books-to-life-how-book-reviews-sparked-expression-analysis-and-joy-in-my-classroom/02.webp" alt="Image from the post: Bringing Books to Life – How Book Reviews Sparked Expression, Analysis, and Joy in My Classroom" width="319" height="213" loading="lazy" decoding="async" />
 
 -   Book Review Templates: I provided a scaffolded template that helped students organize their thoughts. This reduced the pressure of “what to say” and increased focus on “how to say it.”
 
@@ -52,7 +53,7 @@ Srinikha brought laughter with her witty pick from Rick Riordan’s The Hammer o
 
 “You are still a mystery wrapped in a question mark wrapped in flannel.”
 
-![Image from the post: Bringing Books to Life – How Book Reviews Sparked Expression, Analysis, and Joy in My Classroom](/images/blog/bringing-books-to-life-how-book-reviews-sparked-expression-analysis-and-joy-in-my-classroom/03.webp)
+<img src="/images/blog/bringing-books-to-life-how-book-reviews-sparked-expression-analysis-and-joy-in-my-classroom/03.webp" alt="Image from the post: Bringing Books to Life – How Book Reviews Sparked Expression, Analysis, and Joy in My Classroom" width="369" height="656" loading="lazy" decoding="async" />
 
 Their reviews were crisp, insightful, and often amusing. It was heartening to see even the more reserved students light up when discussing a book they loved. They clearly understood the structure of a review, but more importantly, they owned it.
 
@@ -66,7 +67,7 @@ Reflections and Learnings
 
 This experience reaffirmed an important belief: when students are trusted with choice and expression, they rise beautifully to the occasion.
 
-![Image from the post: Bringing Books to Life – How Book Reviews Sparked Expression, Analysis, and Joy in My Classroom](/images/blog/bringing-books-to-life-how-book-reviews-sparked-expression-analysis-and-joy-in-my-classroom/04.webp)
+<img src="/images/blog/bringing-books-to-life-how-book-reviews-sparked-expression-analysis-and-joy-in-my-classroom/04.webp" alt="Image from the post: Bringing Books to Life – How Book Reviews Sparked Expression, Analysis, and Joy in My Classroom" width="428" height="761" loading="lazy" decoding="async" />
 
 I also learned that the review process isn’t just about critiquing a book—it’s about thinking critically, making connections, and learning to communicate persuasively. Through this activity, students built confidence, honed public speaking skills, and grew as readers and thinkers.
 
@@ -84,7 +85,7 @@ If you’re looking for a simple yet meaningful way to encourage reading, give s
 
 What are your favorite strategies to promote joyful reading in class? I’d love to hear from you.
 
-![Image from the post: Bringing Books to Life – How Book Reviews Sparked Expression, Analysis, and Joy in My Classroom](/images/blog/bringing-books-to-life-how-book-reviews-sparked-expression-analysis-and-joy-in-my-classroom/05.webp)
+<img src="/images/blog/bringing-books-to-life-how-book-reviews-sparked-expression-analysis-and-joy-in-my-classroom/05.webp" alt="Image from the post: Bringing Books to Life – How Book Reviews Sparked Expression, Analysis, and Joy in My Classroom" width="667" height="374" loading="lazy" decoding="async" />
 
 Dr. Ajay Vissnu M.Nair
 

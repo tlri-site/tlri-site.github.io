@@ -3,7 +3,7 @@ title: "Failing Forward: Learning That Lasts"
 slug: "failing-forward-learning-that-lasts"
 date: 2026-02-26
 author: "Pradeep Sharma"
-authorRole: ""
+authorRole: "SME, Cambridge Global Perspectives and Social Science, The Indian Public School, Erode"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]
@@ -18,7 +18,7 @@ As this academic year comes to an end, one powerful truth stands out in my teach
 
 Rather than treating assessments as endpoints, I began viewing them as opportunities for growth—both for my students and for myself as an educator.
 
-![Image from the post: Failing Forward: Learning That Lasts](/images/blog/failing-forward-learning-that-lasts/01.webp)
+<img src="/images/blog/failing-forward-learning-that-lasts/01.webp" alt="Image from the post: Failing Forward: Learning That Lasts" width="1024" height="683" loading="lazy" decoding="async" />
 
 A Classroom Pattern worth Rethinking
 
@@ -30,7 +30,7 @@ From Telling to Questioning
 
 Instead of pointing out mistakes directly, I started asking reflective questions:
 
--   ![Image from the post: Failing Forward: Learning That Lasts](/images/blog/failing-forward-learning-that-lasts/02.webp)
+-   <img src="/images/blog/failing-forward-learning-that-lasts/02.webp" alt="Image from the post: Failing Forward: Learning That Lasts" width="505" height="337" loading="lazy" decoding="async" />
 
     Why do you think this answer did not meet the criteria?
 
@@ -49,7 +49,7 @@ Reflect–Revise–Resubmit: Closing the Learning Loop
 
 To make reflection more structured, I introduced a simple strategy called Reflect–Revise–Resubmit. After assessments, learners revisited their work, identified specific gaps, and rewrote selected responses with clearer arguments, better evidence, and improved structure.
 
-![Image from the post: Failing Forward: Learning That Lasts](/images/blog/failing-forward-learning-that-lasts/03.webp)
+<img src="/images/blog/failing-forward-learning-that-lasts/03.webp" alt="Image from the post: Failing Forward: Learning That Lasts" width="517" height="345" loading="lazy" decoding="async" />
 
 My role shifted significantly—from evaluating answers to facilitating thinking. Instead of supplying solutions, I guided learners through probing questions and success criteria. The results were encouraging. Improvement was visible not only in scores, but in confidence and classroom engagement.
 
@@ -61,7 +61,7 @@ Through this process, learners became more articulate, reflective, and independe
 
 The classroom gradually transformed into a safer space—one where questioning was encouraged, risk-taking was valued, and growth was celebrated.
 
-![Image from the post: Failing Forward: Learning That Lasts](/images/blog/failing-forward-learning-that-lasts/04.webp)
+<img src="/images/blog/failing-forward-learning-that-lasts/04.webp" alt="Image from the post: Failing Forward: Learning That Lasts" width="722" height="481" loading="lazy" decoding="async" />
 
 A Teacher Learning Alongside Students
 
@@ -75,7 +75,7 @@ As the year concludes, I am convinced that when learners are taught how to learn
 
 The Learning Loop is not just a strategy—it is a mind-set that sustains growth, curiosity, and confidence for both students and educators.
 
-![Image from the post: Failing Forward: Learning That Lasts](/images/blog/failing-forward-learning-that-lasts/05.webp)
+<img src="/images/blog/failing-forward-learning-that-lasts/05.webp" alt="Image from the post: Failing Forward: Learning That Lasts" width="855" height="1015" loading="lazy" decoding="async" />
 
 Blog By
 

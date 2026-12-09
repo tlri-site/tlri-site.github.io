@@ -1,0 +1,53 @@
+"""Publish only the drafts Madan approved in TLRI-Drafts-For-Approval.xlsx.
+
+Usage: python scripts/apply-approved-drafts.py [path-to-xlsx]
+Writes:
+  scripts/blog-image-descriptions.json   used by scripts/import-blog.mjs
+  scripts/blog-in-short.json             used by scripts/import-blog.mjs
+  src/data/faq-work-with-us.json         shown on /work-with-us/
+Then run: node scripts/import-blog.mjs, and build.
+A row is used when 'Approve?' is Yes. 'Your version', when filled, replaces the draft.
+"""
+import json
+import sys
+from pathlib import Path
+
+from openpyxl import load_workbook
+
+ROOT = Path(__file__).resolve().parent.parent
+book = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / "TLRI-private" / "TLRI-Drafts-For-Approval.xlsx"
+wb = load_workbook(book)
+
+
+def approved(value):
+    return str(value or "").strip().lower() in ("yes", "y")
+
+
+def text(draft, mine):
+    return (str(mine).strip() if mine and str(mine).strip() else str(draft or "").strip())
+
+
+images, summaries, faq = {}, {}, []
+for row in wb["Image descriptions"].iter_rows(min_row=2, values_only=True):
+    _pic, _blog, path, draft, ok, mine = (list(row) + [None] * 6)[:6]
+    if path and approved(ok):
+        images[path] = text(draft, mine)
+for row in wb["In short"].iter_rows(min_row=2, values_only=True):
+    _blog, draft, ok, mine, slug = (list(row) + [None] * 5)[:5]
+    if slug and approved(ok):
+        summaries[slug] = text(draft, mine)
+for row in wb["Work With Us FAQ"].iter_rows(min_row=2, values_only=True):
+    q, draft, ok, mine = (list(row) + [None] * 4)[:4]
+    if q and approved(ok):
+        faq.append({"q": str(q).strip(), "a": text(draft, mine)})
+
+
+def write(path, data):
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+write(ROOT / "scripts" / "blog-image-descriptions.json", images)
+write(ROOT / "scripts" / "blog-in-short.json", summaries)
+write(ROOT / "src" / "data" / "faq-work-with-us.json", faq)
+print(f"Approved: {len(images)} image descriptions, {len(summaries)} summaries, {len(faq)} FAQ items.")
+print("Next: node scripts/import-blog.mjs, then build.")

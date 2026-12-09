@@ -1,9 +1,10 @@
 ---
 title: "The Hidden Pressure on Children: How Expectations Affect Young Minds"
+seoTitle: "How Expectations Put Hidden Pressure on Children"
 slug: "the-hidden-pressure-on-children-how-expectations-affect-young-minds"
 date: 2025-08-18
 author: "Mehala Rajendran"
-authorRole: ""
+authorRole: "IB PYP Facilitator, The Indian Public School, Erode"
 audience: ["parents","educators"]
 curriculum: ["General"]
 theme: ["Inclusivity and Wellbeing"]
@@ -32,11 +33,11 @@ We think we’re giving them the best, premium education, nutritious food, extra
 
 -   Do they feel seen, heard, and trusted?
 
-![Image from the post: The Hidden Pressure on Children: How Expectations Affect Young Minds](/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/01.webp)
+<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/01.webp" alt="Image from the post: The Hidden Pressure on Children: How Expectations Affect Young Minds" width="644" height="214" loading="lazy" decoding="async" />
 
 The Invisible Timetable They Carry
 
-![Image from the post: The Hidden Pressure on Children: How Expectations Affect Young Minds](/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/02.webp)
+<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/02.webp" alt="Image from the post: The Hidden Pressure on Children: How Expectations Affect Young Minds" width="400" height="400" loading="lazy" decoding="async" />
 
 Let’s take a look at the daily rhythm of many children today:
 
@@ -100,7 +101,7 @@ How innocent they are.
 
 We’re pushing these young minds in two opposite ways:
 
-![Image from the post: The Hidden Pressure on Children: How Expectations Affect Young Minds](/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/03.webp)
+<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/03.webp" alt="Image from the post: The Hidden Pressure on Children: How Expectations Affect Young Minds" width="711" height="491" loading="lazy" decoding="async" />
 
 -   With either too much expectation or no expectation at all.
 
@@ -132,7 +133,7 @@ So let’s pause. Let’s reflect.
 
 What Your Child Needs Most: Your Belief, Not Just Your Expectations
 
-![Image from the post: The Hidden Pressure on Children: How Expectations Affect Young Minds](/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/04.webp)
+<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/04.webp" alt="Image from the post: The Hidden Pressure on Children: How Expectations Affect Young Minds" width="797" height="438" loading="lazy" decoding="async" />
 
 Let’s loosen the invisible threads of stress and tighten the invisible thread of BELIEF.
 
@@ -148,7 +149,7 @@ Here’s a simple guide to help us reflect:
 
 <table><tbody><tr><td><p>WHAT CAN YOU DO?</p></td><td><p>WHAT YOU SHOULD AVOID</p></td></tr><tr><td><p>Believe in your child and their unique strengths.</p></td><td><p>X Don’t compare your child with others — it kills confidence.</p></td></tr><tr><td><p>Help them identify their passion and support them in pursuing it.</p></td><td><p>X Don’t force your unfulfilled dreams or ambitions on them.</p></td></tr><tr><td><p>Keep realistic</p><p>expectations – not too high, not too low.</p></td><td><p>X Don’t burden them with constant pressure to perform.</p></td></tr><tr><td><p>Listen when they fail – be their safe space.</p></td><td><p>X Don’t react with anger, disappointment, or</p><p>sarcasm when they share setbacks.</p></td></tr><tr><td><p>Celebrate small wins and efforts, not just results.</p></td><td><p>X Don’t only praise outcomes or top scores.</p></td></tr><tr><td><p>Encourage open conversations about school, friends, and emotions.</p></td><td><p>X Don’t dismiss their feelings as “silly” or</p><p>“dramatic'”</p></td></tr><tr><td><p>Let them know your love is unconditional</p></td><td><p>X Don’t make your love or approval feel performance-based</p></td></tr><tr><td><p>Stand by them – privately and publicly. Be their protector</p></td><td><p>X Don’t shame or scold them in front of others</p></td></tr></tbody></table>
 
-![Image from the post: The Hidden Pressure on Children: How Expectations Affect Young Minds](/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/05.webp)
+<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/05.webp" alt="Image from the post: The Hidden Pressure on Children: How Expectations Affect Young Minds" width="741" height="489" loading="lazy" decoding="async" />
 
 Children celebrate growth. We need to celebrate it with them.
 
@@ -168,4 +169,4 @@ IB PYP Facilitator, Erode
 
 The Indian Public School
 
-![Image from the post: The Hidden Pressure on Children: How Expectations Affect Young Minds](/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/06.webp)
+<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/06.webp" alt="Image from the post: The Hidden Pressure on Children: How Expectations Affect Young Minds" width="351" height="351" loading="lazy" decoding="async" />

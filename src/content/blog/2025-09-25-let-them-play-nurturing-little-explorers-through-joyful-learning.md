@@ -1,9 +1,10 @@
 ---
 title: "Let them play – nurturing little explorers through joyful learning"
+seoTitle: "Let Them Play: Joyful Learning for Little Explorers"
 slug: "let-them-play-nurturing-little-explorers-through-joyful-learning"
 date: 2025-09-25
 author: "Dhyan Aparna M"
-authorRole: ""
+authorRole: "Early Years Facilitator, TIPS IB, Erode"
 audience: ["educators","parents"]
 curriculum: ["Early Years"]
 theme: ["Curriculum and Teaching"]
@@ -14,7 +15,7 @@ importedFrom: "https://tlriindia.com/2025/09/25/let-them-play-nurturing-little-e
 ---
 When we push academics too early, we risk undermining the very foundation of learning. By introducing formal academics too soon, we can:
 
-![Image from the post: Let them play – nurturing little explorers through joyful learning](/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/01.webp)
+<img src="/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/01.webp" alt="Image from the post: Let them play – nurturing little explorers through joyful learning" width="623" height="467" loading="lazy" decoding="async" />
 
 When was the last time you saw a child completely lost in play—building, imagining, laughing? That moment of joy is also a moment of learning.
 
@@ -36,7 +37,7 @@ For example, I recall a child who was forced to focus on academics at a young ag
 
 Unlocking the power of Play-Based Learning
 
-![Image from the post: Let them play – nurturing little explorers through joyful learning](/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/02.webp)
+<img src="/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/02.webp" alt="Image from the post: Let them play – nurturing little explorers through joyful learning" width="390" height="520" loading="lazy" decoding="async" />
 
 Play-based learning, on the other hand, offers a wealth of benefits, including:
 
@@ -52,7 +53,7 @@ As educators, we can design play-based activities that cater to different learni
 
 Practical Ways to Support Play-Based Learning
 
-![Image from the post: Let them play – nurturing little explorers through joyful learning](/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/03.webp)
+<img src="/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/03.webp" alt="Image from the post: Let them play – nurturing little explorers through joyful learning" width="687" height="515" loading="lazy" decoding="async" />
 
 So, how can we support play-based learning in the Early Years?
 
@@ -82,7 +83,7 @@ A play-rich environment is one that is filled with opportunities for exploration
 
 From Boss to Guide: Shaping Our Role in Children’s Play
 
-![Image from the post: Let them play – nurturing little explorers through joyful learning](/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/04.webp)
+<img src="/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/04.webp" alt="Image from the post: Let them play – nurturing little explorers through joyful learning" width="643" height="482" loading="lazy" decoding="async" />
 
 As adults, our role in play-based learning is to facilitate, not dictate.
 
@@ -116,4 +117,4 @@ Ms.Dhyan Aparna M
 
 TIPS IB,Erode,Early Years Facilitator
 
-![Image from the post: Let them play – nurturing little explorers through joyful learning](/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/05.webp)
+<img src="/images/blog/let-them-play-nurturing-little-explorers-through-joyful-learning/05.webp" alt="Image from the post: Let them play – nurturing little explorers through joyful learning" width="529" height="549" loading="lazy" decoding="async" />

@@ -1,0 +1,129 @@
+// Structured data (schema.org JSON-LD) for search engines and AI answer engines.
+// Facts come from src/data/site.json only (CLAUDE.md rule 5).
+import site from '../data/site.json';
+
+type Node = Record<string, unknown>;
+
+export const abs = (path: string, base: URL | string) => new URL(path, base).href;
+
+export function organization(base: URL): Node {
+  return {
+    '@type': 'EducationalOrganization',
+    '@id': abs('/#organization', base),
+    name: site.name,
+    alternateName: site.shortName,
+    slogan: site.tagline,
+    description: site.description,
+    url: abs('/', base),
+    logo: { '@type': 'ImageObject', url: abs('/favicon-512.png', base), width: 512, height: 512 },
+    image: abs('/og-default.png', base),
+    email: site.email,
+    address: { '@type': 'PostalAddress', ...site.postalAddress },
+    parentOrganization: { '@type': 'EducationalOrganization', name: site.parentOrganization },
+    founder: { '@type': 'Person', name: site.founder },
+    knowsAbout: [...site.curricula.filter((c) => c.tag !== 'General').map((c) => `${c.name} teaching`), ...site.themes],
+    sameAs: [site.social.youtube, site.social.linkedin].filter(Boolean),
+  };
+}
+
+export function website(base: URL): Node {
+  return {
+    '@type': 'WebSite',
+    '@id': abs('/#website', base),
+    url: abs('/', base),
+    name: site.name,
+    inLanguage: 'en-IN',
+    publisher: { '@id': abs('/#organization', base) },
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: { '@type': 'EntryPoint', urlTemplate: abs('/search/', base) + '?q={search_term_string}' },
+      'query-input': 'required name=search_term_string',
+    },
+  };
+}
+
+export function breadcrumbs(items: { name: string; href: string }[], base: URL): Node {
+  return {
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((item, i) => ({ '@type': 'ListItem', position: i + 1, name: item.name, item: abs(item.href, base) })),
+  };
+}
+
+export function blogPosting(
+  p: {
+    url: string;
+    title: string;
+    summary: string;
+    date: Date;
+    author: string;
+    authorRole?: string;
+    image?: string;
+    keywords: string[];
+    words: number;
+  },
+  base: URL,
+): Node {
+  const iso = p.date.toISOString().slice(0, 10);
+  return {
+    '@type': 'BlogPosting',
+    '@id': abs(p.url, base) + '#article',
+    headline: p.title,
+    description: p.summary,
+    datePublished: iso,
+    dateModified: iso,
+    author: { '@type': 'Person', name: p.author, ...(p.authorRole ? { jobTitle: p.authorRole } : {}) },
+    publisher: { '@id': abs('/#organization', base) },
+    image: p.image ? [abs(p.image, base)] : [abs('/og-default.png', base)],
+    mainEntityOfPage: abs(p.url, base),
+    isPartOf: { '@type': 'Blog', '@id': abs('/blog/#blog', base), name: 'The Learning Loop', url: abs('/blog/', base) },
+    keywords: p.keywords.join(', '),
+    wordCount: p.words,
+    inLanguage: 'en-IN',
+  };
+}
+
+export function blog(base: URL): Node {
+  return {
+    '@type': 'Blog',
+    '@id': abs('/blog/#blog', base),
+    name: 'The Learning Loop',
+    description: 'Blogs by educators, for educators, with posts for parents and students too.',
+    url: abs('/blog/', base),
+    publisher: { '@id': abs('/#organization', base) },
+    inLanguage: 'en-IN',
+  };
+}
+
+export function course(
+  c: { title: string; summary: string; anchor: string; mode?: string; duration?: string; certificate?: string; trainer?: string },
+  base: URL,
+): Node {
+  const online = /online/i.test(c.mode ?? '');
+  const onsite = /onsite|in person/i.test(c.mode ?? '');
+  return {
+    '@type': 'Course',
+    '@id': abs(`/work-with-us/#${c.anchor}`, base),
+    name: c.title,
+    description: c.summary,
+    url: abs(`/work-with-us/#${c.anchor}`, base),
+    provider: { '@id': abs('/#organization', base) },
+    ...(c.certificate ? { educationalCredentialAwarded: c.certificate } : {}),
+    hasCourseInstance: {
+      '@type': 'CourseInstance',
+      courseMode: [online && 'Online', onsite && 'Onsite'].filter(Boolean),
+      ...(c.trainer ? { instructor: { '@type': 'Person', name: c.trainer } } : {}),
+    },
+    inLanguage: 'en-IN',
+  };
+}
+
+export function faqPage(items: { q: string; a: string }[]): Node {
+  return {
+    '@type': 'FAQPage',
+    mainEntity: items.map((i) => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })),
+  };
+}
+
+// Safe to place inside a <script> tag.
+export const toJsonLd = (graph: Node[]) =>
+  JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');

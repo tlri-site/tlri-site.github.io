@@ -3,7 +3,7 @@ title: "One Day, One Victory – The Science of Daily Discipline"
 slug: "one-day-one-victory-the-science-of-daily-discipline"
 date: 2025-08-18
 author: "Latha Maheshwari"
-authorRole: ""
+authorRole: "Academic Director, Integrated Wing, and IIT-JEE Mathematics Faculty"
 audience: ["students","educators"]
 curriculum: ["General"]
 theme: ["Self-Development"]
@@ -14,7 +14,7 @@ importedFrom: "https://tlriindia.com/2025/08/18/one-day-one-victory-the-science-
 ---
 ###  How Daily Discipline Builds Toppers – In School, Exams, and Life
 
-![Image from the post: One Day, One Victory – The Science of Daily Discipline](/images/blog/one-day-one-victory-the-science-of-daily-discipline/01.webp)
+<img src="/images/blog/one-day-one-victory-the-science-of-daily-discipline/01.webp" alt="Image from the post: One Day, One Victory – The Science of Daily Discipline" width="265" height="190" loading="lazy" decoding="async" />
 
 There’s a quiet truth I’ve come to embrace after mentoring countless students and walking with them through their highs and lows:
 
@@ -61,7 +61,7 @@ That’s why I always say: real toppers study smart, not sleepless.
 Now you might ask—“Isn’t one day too small?”
 Absolutely not. One day is everything. One day of clear learning. One day of math practice. One day of mistake analysis. One day of going to bed with a plan.Do it again. And again. That’s it. Success is not a mood. It’s a method.
 
-![Image from the post: One Day, One Victory – The Science of Daily Discipline](/images/blog/one-day-one-victory-the-science-of-daily-discipline/02.webp)
+<img src="/images/blog/one-day-one-victory-the-science-of-daily-discipline/02.webp" alt="Image from the post: One Day, One Victory – The Science of Daily Discipline" width="1400" height="933" loading="lazy" decoding="async" />
 
 School Hours Are Prime Time
 
@@ -77,7 +77,7 @@ Sunday – Your Compass for Growth
 
 Make Sunday your practice test day. Time yourself, analyze mistakes, and reflect on your readiness. Weekly mock tests build confidence and highlight areas that need focus.
 
-![Image from the post: One Day, One Victory – The Science of Daily Discipline](/images/blog/one-day-one-victory-the-science-of-daily-discipline/03.webp)
+<img src="/images/blog/one-day-one-victory-the-science-of-daily-discipline/03.webp" alt="Image from the post: One Day, One Victory – The Science of Daily Discipline" width="535" height="535" loading="lazy" decoding="async" />
 
 So here’s my invitation to you—dear student, dear parent, dear teacher:
 Let’s stop chasing perfection. Let’s start building one day.
@@ -98,4 +98,4 @@ Academic Director
 
 Integrated Wing, IIT-JEE Mathematics Faculty
 
-![Image from the post: One Day, One Victory – The Science of Daily Discipline](/images/blog/one-day-one-victory-the-science-of-daily-discipline/04.webp)
+<img src="/images/blog/one-day-one-victory-the-science-of-daily-discipline/04.webp" alt="Image from the post: One Day, One Victory – The Science of Daily Discipline" width="364" height="322" loading="lazy" decoding="async" />

@@ -15,7 +15,7 @@ const teamWithBios = await Promise.all(
 );
 ---
 
-<BaseLayout title="About" description="TLRI is the teacher training wing of The Indian Public School, Erode. Meet our founder and team.">
+<BaseLayout title="About" breadcrumbs={[{ name: "About", href: "/about/" }]} description="TLRI is the teacher training wing of The Indian Public School, Erode. Meet our founder and team.">
   <PageHeader
     eyebrow="About TLRI"
     title="Built on a foundation of excellence"

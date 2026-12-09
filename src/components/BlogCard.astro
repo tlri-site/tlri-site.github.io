@@ -4,8 +4,10 @@ import { postUrl, postDate, readingMinutes, type Post } from '../lib/blog';
 interface Props {
   post: Post;
   headingLevel?: 'h2' | 'h3';
+  /** Load the image straight away (for the first card on a page). */
+  eager?: boolean;
 }
-const { post, headingLevel = 'h3' } = Astro.props;
+const { post, headingLevel = 'h3', eager = false } = Astro.props;
 const Heading = headingLevel;
 const { title, author, coverImage, coverAlt, summary } = post.data;
 ---
@@ -13,7 +15,7 @@ const { title, author, coverImage, coverAlt, summary } = post.data;
 <a href={postUrl(post)} class="card card-lift group flex h-full flex-col overflow-hidden">
   {
     coverImage ? (
-      <img src={coverImage} alt={coverAlt ?? ''} loading="lazy" decoding="async" width="640" height="360" class="aspect-[16/9] w-full bg-navy-50 object-cover" />
+      <img src={coverImage} alt={coverAlt ?? ''} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" width="640" height="360" class="aspect-[16/9] w-full bg-navy-50 object-cover" />
     ) : (
       <span aria-hidden="true" class="block aspect-[16/9] w-full bg-[linear-gradient(135deg,var(--color-navy-100),var(--color-leaf-100))]" />
     )

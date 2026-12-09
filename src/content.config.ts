@@ -66,6 +66,10 @@ const blog = defineCollection({
     coverImage: z.string().optional(),
     coverAlt: z.string().optional(),
     summary: z.string(),
+    // Optional short search title, used when the full title is too long for Google (about 60 characters).
+    seoTitle: z.string().max(65).optional(),
+    // "In short" box at the top of the post: 2 or 3 sentences, approved before publishing.
+    inShort: z.string().optional(),
     // The old address on tlriindia.com, kept for reference.
     importedFrom: z.url().optional(),
   }),

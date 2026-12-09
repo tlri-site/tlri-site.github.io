@@ -1,9 +1,10 @@
 ---
 title: "Bringing Student Agency to Life through Inquiry-Based Assessment"
+seoTitle: "Student Agency Through Inquiry-Based Assessment"
 slug: "bringing-student-agency-to-life-through-inquiry-based-assessment"
 date: 2025-10-08
 author: "C. Suguna Saravanan"
-authorRole: ""
+authorRole: "IB PYP Facilitator, TIPS Salem"
 audience: ["educators"]
 curriculum: ["IB PYP"]
 theme: ["Assessment"]
@@ -22,7 +23,7 @@ importedFrom: "https://tlriindia.com/2025/10/08/bringing-student-agency-to-life-
 
  “What happens when we let students take the reins of their own assessment? In my classroom, I watched confidence bloom and curiosity take the lead.”
 
-![Image from the post: Bringing Student Agency to Life through Inquiry-Based Assessment](/images/blog/bringing-student-agency-to-life-through-inquiry-based-assessment/01.webp)
+<img src="/images/blog/bringing-student-agency-to-life-through-inquiry-based-assessment/01.webp" alt="Image from the post: Bringing Student Agency to Life through Inquiry-Based Assessment" width="300" height="168" loading="lazy" decoding="async" />
 
 Inquiry-based assessment evaluates how students demonstrate understanding through a learning process rather than just memorising facts. It encourages curiosity, exploration, and real-world connections. This type of assessment focuses on knowledge, inquiry skills, communication, collaboration, and reflection, giving value to both the learning process and the final product. Connecting passion with intention, the inquiry process builds capacity through student agency, where voice, choice, and ownership feature strongly.
 
@@ -34,7 +35,7 @@ This shift transformed the assessment from teacher – designed to student – d
 
 Here’s how it unfolded:
 
-![Image from the post: Bringing Student Agency to Life through Inquiry-Based Assessment](/images/blog/bringing-student-agency-to-life-through-inquiry-based-assessment/02.webp)
+<img src="/images/blog/bringing-student-agency-to-life-through-inquiry-based-assessment/02.webp" alt="Image from the post: Bringing Student Agency to Life through Inquiry-Based Assessment" width="849" height="555" loading="lazy" decoding="async" />
 
  Step 1: Co-Designing the Task
 Co-designing the task means students and teacher work together to plan and shape the assessment, rather than the teacher deciding everything in advance. In this process, students contribute ideas, share their interests, and help determine the product, goals, and expectations of the task.  After thoughtful brainstorming, collaborative discussions, and mapping to learning outcomes, students chose to engage in a debate.
@@ -61,7 +62,7 @@ Structured inquiry provides guidance while still allowing students to explore th
 
 This phase blended student voice with teacher scaffolding, keeping inquiry open but purposeful.
 
-![Image from the post: Bringing Student Agency to Life through Inquiry-Based Assessment](/images/blog/bringing-student-agency-to-life-through-inquiry-based-assessment/03.webp)
+<img src="/images/blog/bringing-student-agency-to-life-through-inquiry-based-assessment/03.webp" alt="Image from the post: Bringing Student Agency to Life through Inquiry-Based Assessment" width="275" height="183" loading="lazy" decoding="async" />
 
   Step 3: Co-Constructing the Assessment Criteria
 We collaboratively created a checklist using “I can” statements, giving students clarity and ownership over their success.
@@ -69,7 +70,7 @@ We collaboratively created a checklist using “I can” statements, giving stud
 Examples included:
 ✅ I can use appropriate persuasive language
 
-![Image from the post: Bringing Student Agency to Life through Inquiry-Based Assessment](/images/blog/bringing-student-agency-to-life-through-inquiry-based-assessment/04.webp)
+<img src="/images/blog/bringing-student-agency-to-life-through-inquiry-based-assessment/04.webp" alt="Image from the post: Bringing Student Agency to Life through Inquiry-Based Assessment" width="828" height="946" loading="lazy" decoding="async" />
 
 ✅ I can support my views with strong reasons, facts and examples
 
@@ -92,7 +93,7 @@ Assessment became more than just a final judgment; it became a part of the learn
 
 Final Reflection
 
-![Image from the post: Bringing Student Agency to Life through Inquiry-Based Assessment](/images/blog/bringing-student-agency-to-life-through-inquiry-based-assessment/05.webp)
+<img src="/images/blog/bringing-student-agency-to-life-through-inquiry-based-assessment/05.webp" alt="Image from the post: Bringing Student Agency to Life through Inquiry-Based Assessment" width="741" height="756" loading="lazy" decoding="async" />
 
 When we move from “assessment done to students” to “assessment done with students,” we unlock a learning culture where curiosity, ownership, and growth thrive. By inviting learners to co-construct tasks, set success criteria, and engage in meaningful feedback, we empower them to see themselves not just as students, but as assessment capable learners. In this way, assessment becomes more than a measure of achievement; it becomes a powerful tool for growth.
 
@@ -100,7 +101,7 @@ When learners co-own their assessment, they don’t just learn for the grade —
 
 Blog By,
 
-![Image from the post: Bringing Student Agency to Life through Inquiry-Based Assessment](/images/blog/bringing-student-agency-to-life-through-inquiry-based-assessment/06.webp)
+<img src="/images/blog/bringing-student-agency-to-life-through-inquiry-based-assessment/06.webp" alt="Image from the post: Bringing Student Agency to Life through Inquiry-Based Assessment" width="316" height="506" loading="lazy" decoding="async" />
 
 Ms. C. Suguna. Sarvanan
 
