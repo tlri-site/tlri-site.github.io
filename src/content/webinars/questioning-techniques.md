@@ -7,7 +7,7 @@ series: "Mastery Miles"
 curriculum: ["General"]
 speakers: []
 summary: "Session by Ms.Abilashini"
-takeaways: []
+keyPoints: []
 duration: 5495
 thumbnail: "/images/webinars/jWRWeuX2QY4.webp"
 ---

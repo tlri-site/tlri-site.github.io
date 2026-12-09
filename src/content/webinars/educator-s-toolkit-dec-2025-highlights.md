@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: []
 summary: ""
-takeaways: []
+keyPoints: []
 duration: 71
 thumbnail: "/images/webinars/Jp8o3_XHSbc.webp"
 ---

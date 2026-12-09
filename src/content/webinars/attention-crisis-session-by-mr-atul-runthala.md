@@ -7,7 +7,7 @@ series: "The Learning Edge"
 curriculum: ["General"]
 speakers: ["Atul Runthala"]
 summary: "This theme based webinar is part of the Learning Edge 2.0 Virtual Conference"
-takeaways: []
+keyPoints: []
 duration: 3338
 thumbnail: "/images/webinars/dsT483da2Lo.webp"
 ---

@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Kavinmadhi"]
 summary: "In this session educators explored the three online tools that can help students to collaborate and communicate their learnings and action digitally."
-takeaways: []
+keyPoints: []
 duration: 1588
 thumbnail: "/images/webinars/pdDCqzuKKZM.webp"
 ---

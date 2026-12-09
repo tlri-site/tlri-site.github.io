@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Anoop PR"]
 summary: ""
-takeaways: []
+keyPoints: []
 duration: 2435
 thumbnail: "/images/webinars/r3s_7k3uO10.webp"
 ---

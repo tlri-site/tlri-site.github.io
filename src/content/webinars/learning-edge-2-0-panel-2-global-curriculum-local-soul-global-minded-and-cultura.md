@@ -7,7 +7,7 @@ series: "The Learning Edge"
 curriculum: ["General"]
 speakers: []
 summary: "0 is a virtual conference where we have 2 panel discussions and 9 webinars. In this panel we discussed the topic, \"Global curriculum local soul - Global minded & culturally rooted” We had the below members: 1. Philip Rajan - Managinig Director, International Schools Partnership, India 2. Mr."
-takeaways: []
+keyPoints: []
 duration: 3528
 thumbnail: "/images/webinars/2DF7QZmhUnQ.webp"
 ---

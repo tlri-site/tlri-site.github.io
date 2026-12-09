@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Santhiya"]
 summary: "This training shared various ways how reflective journaling helps in our self development."
-takeaways: []
+keyPoints: []
 duration: 1802
 thumbnail: "/images/webinars/79Y1vcOq5BM.webp"
 ---

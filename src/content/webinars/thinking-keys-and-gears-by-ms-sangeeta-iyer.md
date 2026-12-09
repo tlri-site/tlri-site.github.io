@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Sangeeta Iyer"]
 summary: "She explained, how thinking gears and Thinking Keys can foster thinking skills within the classroom."
-takeaways: []
+keyPoints: []
 duration: 1900
 thumbnail: "/images/webinars/plAdrNFJD8w.webp"
 ---

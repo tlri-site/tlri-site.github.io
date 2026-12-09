@@ -7,7 +7,7 @@ series: "Mastery Miles"
 curriculum: ["General"]
 speakers: []
 summary: "Session by Reena Ruben and Vidhya S"
-takeaways: []
+keyPoints: []
 duration: 5550
 thumbnail: "/images/webinars/YEOQtC0vnes.webp"
 ---

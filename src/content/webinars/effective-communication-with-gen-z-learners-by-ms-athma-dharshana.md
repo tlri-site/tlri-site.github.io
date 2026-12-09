@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Athma Dharshana"]
 summary: "It was a wonderful session to learn how to communicate with new Gen Z lingos and names."
-takeaways: []
+keyPoints: []
 duration: 2336
 thumbnail: "/images/webinars/TT7w4wpf31k.webp"
 ---

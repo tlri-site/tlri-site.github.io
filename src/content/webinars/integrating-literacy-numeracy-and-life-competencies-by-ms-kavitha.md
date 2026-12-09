@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Kavitha"]
 summary: "Ms."
-takeaways: []
+keyPoints: []
 duration: 1724
 thumbnail: "/images/webinars/8uBQhNHIpDM.webp"
 ---

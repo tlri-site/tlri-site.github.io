@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Nancy Geetha"]
 summary: "This sessions demonstrated the usage of the tool Magic school ai and geogebra to reduce teacher time and increase efficiency."
-takeaways: []
+keyPoints: []
 duration: 1660
 thumbnail: "/images/webinars/3cqcjLrVvXQ.webp"
 ---

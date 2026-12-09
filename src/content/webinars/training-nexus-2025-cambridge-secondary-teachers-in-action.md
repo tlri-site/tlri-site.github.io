@@ -6,7 +6,7 @@ series: "Our Impact"
 curriculum: ["Cambridge"]
 speakers: []
 summary: "Training NEXUS @ Erode - Cambridge Secondary teachers of three campuses joined together for five days of learning"
-takeaways: []
+keyPoints: []
 duration: 51
 thumbnail: "/images/webinars/9dETSy2bW60.webp"
 ---

@@ -6,7 +6,7 @@ series: "Our Impact"
 curriculum: ["Early Years"]
 speakers: []
 summary: "Training NEXUS @ TIPS Erode Early year programme and Kindergarten teachers of three campuses joined together for five days of learning"
-takeaways: []
+keyPoints: []
 duration: 45
 thumbnail: "/images/webinars/QrhPO_frX3c.webp"
 ---

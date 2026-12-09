@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Sangeeta G"]
 summary: "This session shares insight about inclusive spaces"
-takeaways: []
+keyPoints: []
 duration: 1433
 thumbnail: "/images/webinars/l_TvVFH8RHk.webp"
 ---

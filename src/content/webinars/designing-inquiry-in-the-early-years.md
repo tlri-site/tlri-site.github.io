@@ -7,7 +7,7 @@ series: "Mastery Miles"
 curriculum: ["Early Years"]
 speakers: []
 summary: "Session taken by Usha - our Early years facilitator"
-takeaways: []
+keyPoints: []
 duration: 5041
 thumbnail: "/images/webinars/VF5Bg2lyuVM.webp"
 ---

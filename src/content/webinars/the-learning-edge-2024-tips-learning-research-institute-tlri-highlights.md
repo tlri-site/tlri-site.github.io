@@ -6,7 +6,7 @@ theme: "Teaching and Learning"
 curriculum: ["General"]
 speakers: []
 summary: ""
-takeaways: []
+keyPoints: []
 duration: 82
 thumbnail: "/images/webinars/v7stnI09gsg.webp"
 ---

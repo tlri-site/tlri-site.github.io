@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["Early Years"]
 speakers: ["Thenmozhi"]
 summary: "The training session is designed to empower teachers towards play based learning."
-takeaways: []
+keyPoints: []
 duration: 1965
 thumbnail: "/images/webinars/Wi3P2W91CcQ.webp"
 ---

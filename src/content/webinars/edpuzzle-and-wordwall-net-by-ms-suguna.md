@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Suguna"]
 summary: "net which can help learning and revision more fun and engaging."
-takeaways: []
+keyPoints: []
 duration: 1721
 thumbnail: "/images/webinars/_qqz6S0X88g.webp"
 ---

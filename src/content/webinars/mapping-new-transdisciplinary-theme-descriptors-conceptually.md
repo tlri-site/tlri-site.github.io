@@ -7,7 +7,7 @@ series: "Mastery Miles"
 curriculum: ["General"]
 speakers: []
 summary: "Mapping new transdisciplinary theme descriptors conceptually"
-takeaways: []
+keyPoints: []
 duration: 4725
 thumbnail: "/images/webinars/5mUZ64jxJ_k.webp"
 ---

@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Rudhra Devi"]
 summary: "This session shares two important strategies that can help you give strategic and constructive feed back to students"
-takeaways: []
+keyPoints: []
 duration: 1448
 thumbnail: "/images/webinars/aE6CgGaY8WU.webp"
 ---

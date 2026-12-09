@@ -7,7 +7,7 @@ series: "The Learning Edge"
 curriculum: ["General"]
 speakers: ["Bharathi"]
 summary: "Classroom management by Ms Bharathi as part of Learning Edge 2.0 virtual conference"
-takeaways: []
+keyPoints: []
 duration: 2921
 thumbnail: "/images/webinars/WYI4WfOG2H0.webp"
 ---

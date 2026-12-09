@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Menaka"]
 summary: "This session explores the Importance and the process of co constructing success criteria with students"
-takeaways: []
+keyPoints: []
 duration: 1788
 thumbnail: "/images/webinars/4yWRUUKDcmw.webp"
 ---

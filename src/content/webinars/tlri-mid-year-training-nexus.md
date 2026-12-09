@@ -6,7 +6,7 @@ series: "Our Impact"
 curriculum: ["General"]
 speakers: []
 summary: "3 day Mid year training NEXUS conducted in The Indian Public School, Erode campus."
-takeaways: []
+keyPoints: []
 duration: 144
 thumbnail: "/images/webinars/bBsElYzuPOg.webp"
 ---

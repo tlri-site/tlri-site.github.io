@@ -3,6 +3,7 @@
 import { render, getCollection } from 'astro:content';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import BlogCard from '../../../../components/BlogCard.astro';
+import ShareButtons from '../../../../components/ShareButtons.astro';
 import { allPosts, postParts, postUrl, postDate, readingMinutes, relatedPosts, type Post } from '../../../../lib/blog';
 import site from '../../../../data/site.json';
 import { blogPosting } from '../../../../lib/schema';
@@ -20,7 +21,6 @@ const { post, all } = Astro.props;
 const { Content } = await render(post);
 const { title, author, authorRole, summary, coverImage, curriculum, theme, audience } = post.data;
 const url = new URL(postUrl(post), Astro.site).href;
-const whatsapp = `https://wa.me/?text=${encodeURIComponent(`${title} ${url}`)}`;
 const related = relatedPosts(post, all);
 const hubFor = (c: string) => site.curricula.find((x) => x.tag === c);
 const tags = [
@@ -118,11 +118,7 @@ const training = pick
 
       <div class="mt-12 flex flex-wrap items-center gap-3 border-t border-line pt-8" data-pagefind-ignore>
         <span class="mr-2 font-semibold text-navy-900">Share this post</span>
-        <a href={whatsapp} target="_blank" rel="noopener" class="btn btn-primary !min-h-11">
-          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z" /></svg>
-          Share on WhatsApp
-        </a>
-        <a href={postUrl(post)} class="btn btn-ghost !min-h-11" data-copy-post>Copy link</a>
+        <ShareButtons path={postUrl(post)} title={title} />
       </div>
     </div>
   </article>

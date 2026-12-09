@@ -7,7 +7,7 @@ series: "The Learning Edge"
 curriculum: ["General"]
 speakers: ["Shalini Nair"]
 summary: "Design Thinking by Ms Shalini Nair as part of Learning Edge 2.0 conference"
-takeaways: []
+keyPoints: []
 duration: 3732
 thumbnail: "/images/webinars/EZ9eyjFAb1M.webp"
 ---

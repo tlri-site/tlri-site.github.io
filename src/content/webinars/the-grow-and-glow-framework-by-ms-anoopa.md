@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Anoopa"]
 summary: "This session suggested various strategies for self development"
-takeaways: []
+keyPoints: []
 duration: 1654
 thumbnail: "/images/webinars/zonr3xJTDtA.webp"
 ---

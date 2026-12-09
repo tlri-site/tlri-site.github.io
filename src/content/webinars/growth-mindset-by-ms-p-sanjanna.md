@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["P Sanjanna"]
 summary: "She shared various strategies to develop growth mindset among educators"
-takeaways: []
+keyPoints: []
 duration: 1642
 thumbnail: "/images/webinars/NeV9fONNCI8.webp"
 ---

@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Joe Adaikalaraj"]
 summary: "This session helps you to design lessons that leads to understanding and transfer"
-takeaways: []
+keyPoints: []
 duration: 2135
 thumbnail: "/images/webinars/Oj9vSW7sjEQ.webp"
 ---

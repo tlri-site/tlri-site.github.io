@@ -7,7 +7,7 @@ series: "Mastery Miles"
 curriculum: ["General"]
 speakers: ["Mehala Rajendran"]
 summary: "How inner beliefs can change the way you perceive students"
-takeaways: []
+keyPoints: []
 duration: 3183
 thumbnail: "/images/webinars/CUqEXPRx4D8.webp"
 ---

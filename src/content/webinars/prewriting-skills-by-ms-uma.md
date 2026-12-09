@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["Early Years"]
 speakers: ["Uma"]
 summary: "This sessions talks about prewriting skills in early years students"
-takeaways: []
+keyPoints: []
 duration: 1379
 thumbnail: "/images/webinars/ksuz7wnSn08.webp"
 ---

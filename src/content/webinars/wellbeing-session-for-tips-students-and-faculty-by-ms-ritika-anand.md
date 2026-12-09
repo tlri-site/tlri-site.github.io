@@ -6,7 +6,7 @@ series: "Our Impact"
 curriculum: ["General"]
 speakers: ["Ms.Ritika Anand"]
 summary: ""
-takeaways: []
+keyPoints: []
 duration: 29
 thumbnail: "/images/webinars/3u1gcmulb84.webp"
 ---

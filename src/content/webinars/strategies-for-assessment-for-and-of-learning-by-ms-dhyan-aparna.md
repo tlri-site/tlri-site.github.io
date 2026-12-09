@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["Early Years"]
 speakers: ["Dhyan Aparna"]
 summary: "This session shares various useful strategies for early years that can be used for formative and summative assessment."
-takeaways: []
+keyPoints: []
 duration: 1438
 thumbnail: "/images/webinars/Ezr3VDEYCeA.webp"
 ---

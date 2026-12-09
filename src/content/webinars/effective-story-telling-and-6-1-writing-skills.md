@@ -7,7 +7,7 @@ series: "Mastery Miles"
 curriculum: ["General"]
 speakers: []
 summary: "Session by Subhashini"
-takeaways: []
+keyPoints: []
 duration: 4065
 thumbnail: "/images/webinars/T3nErjUSceM.webp"
 ---

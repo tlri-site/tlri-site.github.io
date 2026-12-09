@@ -6,7 +6,7 @@ theme: "Technology"
 curriculum: ["General"]
 speakers: []
 summary: ""
-takeaways: []
+keyPoints: []
 duration: 3386
 thumbnail: "/images/webinars/bYdnKEvM4Ps.webp"
 ---

@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["Early Years"]
 speakers: ["Selvarani"]
 summary: "This training provided insights into how early years students can be given voice, choice and ownership in their classroom."
-takeaways: []
+keyPoints: []
 duration: 1172
 thumbnail: "/images/webinars/FR81sijgPQk.webp"
 ---

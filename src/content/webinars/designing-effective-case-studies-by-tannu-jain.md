@@ -7,7 +7,7 @@ series: "The Learning Edge"
 curriculum: ["General"]
 speakers: ["Tannu Jain"]
 summary: "Designing effective case studys by Tannu Jain as part of Learning Edge 2.0 conference"
-takeaways: []
+keyPoints: []
 duration: 2503
 thumbnail: "/images/webinars/MSqadvehTrg.webp"
 ---

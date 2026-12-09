@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Pradeep sharma"]
 summary: "this session helps use to foster thinking skills during our teaching and learning"
-takeaways: []
+keyPoints: []
 duration: 1863
 thumbnail: "/images/webinars/W55fSnK6ID8.webp"
 ---

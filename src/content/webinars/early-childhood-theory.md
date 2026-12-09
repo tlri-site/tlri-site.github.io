@@ -7,7 +7,7 @@ series: "Mastery Miles"
 curriculum: ["Early Years"]
 speakers: []
 summary: ""
-takeaways: []
+keyPoints: []
 duration: 4876
 thumbnail: "/images/webinars/2eT2JsvrrBU.webp"
 ---

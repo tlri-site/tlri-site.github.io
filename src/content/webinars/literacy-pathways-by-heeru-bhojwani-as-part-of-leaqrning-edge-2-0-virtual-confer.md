@@ -7,7 +7,7 @@ series: "The Learning Edge"
 curriculum: ["General"]
 speakers: ["Heeru Bhojwani"]
 summary: ""
-takeaways: []
+keyPoints: []
 duration: 3139
 thumbnail: "/images/webinars/JtLAKV8jEdw.webp"
 ---

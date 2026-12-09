@@ -6,7 +6,7 @@ series: "Our Impact"
 curriculum: ["IB PYP"]
 speakers: []
 summary: "Training NEXUS @ TIPS Erode IB Primary year programme teachers of three campuses joined together for five days of learning"
-takeaways: []
+keyPoints: []
 duration: 83
 thumbnail: "/images/webinars/yFX1uJBRn_g.webp"
 ---

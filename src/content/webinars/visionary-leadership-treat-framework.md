@@ -7,7 +7,7 @@ series: "Mastery Miles"
 curriculum: ["General"]
 speakers: []
 summary: ""
-takeaways: []
+keyPoints: []
 duration: 3327
 thumbnail: "/images/webinars/OMYQCdbeUCk.webp"
 ---

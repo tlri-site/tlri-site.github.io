@@ -7,7 +7,7 @@ series: "The Learning Edge"
 curriculum: ["General"]
 speakers: []
 summary: "0 is a virtual conference where we have 2 panel discussions and 9 webinars. ” We had the below members: 1. Mr. Sandeep Bhalla - Regional Manager- Student Engagement - St. Xaviers College. Bamgalore 2. Ms. Amudhavalli Ranganathan - Director - New Initiatives & E-Commerce CavinKare 3. Ms."
-takeaways: []
+keyPoints: []
 duration: 3456
 thumbnail: "/images/webinars/kJhlYOsYGZU.webp"
 ---

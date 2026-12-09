@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Madhumathi"]
 summary: "This session explored the purpose,the process and the benefits of backward by design in an elementary classroom."
-takeaways: []
+keyPoints: []
 duration: 2575
 thumbnail: "/images/webinars/CPGbCBUskcg.webp"
 ---

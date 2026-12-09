@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Indhu KI"]
 summary: "This session explored 2 different learning engagements within classroom which can foster Thinking, social, communication,research and self-management skills of students. this can be applied at any stage and for any age."
-takeaways: []
+keyPoints: []
 duration: 2193
 thumbnail: "/images/webinars/3WdLl2csbn8.webp"
 ---

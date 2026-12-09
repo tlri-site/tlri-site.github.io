@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Ramya"]
 summary: "This sessions gave awareness about the GAMMA AI and Notebook LM ai tool"
-takeaways: []
+keyPoints: []
 duration: 1929
 thumbnail: "/images/webinars/q6vS0cite8E.webp"
 ---

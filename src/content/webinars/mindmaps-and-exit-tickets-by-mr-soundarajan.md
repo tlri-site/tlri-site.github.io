@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Soundarajan"]
 summary: "This sessions shared the importance and different types of exit ticket and mindmap strategies for student to reflect on their learning"
-takeaways: []
+keyPoints: []
 duration: 2258
 thumbnail: "/images/webinars/ML0zoczCH0E.webp"
 ---

@@ -48,9 +48,9 @@ const webinars = defineCollection({
     speakers: z.array(z.string()).default([]),
     // The video's own YouTube description, trimmed. Empty when YouTube has none.
     summary: z.string().default(''),
-    // A fuller summary and three takeaways, added only after approval.
+    // Added only after approval: a fuller summary and up to five key points.
     approvedSummary: z.string().optional(),
-    takeaways: z.array(z.string()).max(3).default([]),
+    keyPoints: z.array(z.string()).max(5).default([]),
     duration: z.number().optional(), // seconds
     thumbnail: z.string().default(''),
     relatedResources: z.array(z.string()).default([]),

@@ -6,7 +6,7 @@ series: "Our Impact"
 curriculum: ["Cambridge","CBSE"]
 speakers: []
 summary: "0 on 29th Nov, 2025. it was a virtual event for educators across IBPYP, CBSE and Cambridge curricula joined together."
-takeaways: []
+keyPoints: []
 duration: 108
 thumbnail: "/images/webinars/X8M5Fx_sNGI.webp"
 ---

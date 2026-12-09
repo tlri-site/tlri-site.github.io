@@ -7,7 +7,7 @@
 // - The summary is the video's own YouTube description, trimmed. Empty descriptions stay empty.
 // - Thumbnails are copied onto the site (public/images/webinars/<id>.webp), so pages load nothing
 //   from YouTube until the visitor presses play.
-// - Files that already exist keep any approved summary/takeaways added by hand (approvedSummary, takeaways).
+// - Approved five-point summaries come from scripts/webinar-key-points.json (keyed by YouTube id).
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
@@ -111,12 +111,16 @@ const readFront = (file) => {
   if (!existsSync(file)) return {};
   const text = readFileSync(file, 'utf8');
   const keep = {};
-  for (const key of ['approvedSummary', 'takeaways']) {
+  for (const key of ['approvedSummary', 'keyPoints']) {
     const line = text.split('\n').find((l) => l.startsWith(`${key}: `));
     if (line) keep[key] = JSON.parse(line.slice(key.length + 2));
   }
   return keep;
 };
+
+// Approved five-point summaries (scripts/webinar-key-points.json, written by apply-approved-drafts.py).
+const pointsFile = join(here, 'webinar-key-points.json');
+const approvedPoints = existsSync(pointsFile) ? JSON.parse(readFileSync(pointsFile, 'utf8')) : {};
 
 const ids = [...new Set([...uploads, ...playlists.flatMap((p) => p.videos)])];
 const report = { written: 0, missingDetails: [], suggestedTheme: [], noDescription: 0 };
@@ -171,7 +175,7 @@ for (const id of ids) {
     `speakers: ${yaml(speakersOf(v.title))}`,
     `summary: ${yaml(summary)}`,
     kept.approvedSummary ? `approvedSummary: ${yaml(kept.approvedSummary)}` : null,
-    `takeaways: ${yaml(kept.takeaways ?? [])}`,
+    `keyPoints: ${yaml(approvedPoints[id] ?? kept.keyPoints ?? [])}`,
     v.duration ? `duration: ${Math.round(v.duration)}` : null,
     `thumbnail: ${yaml(existsSync(thumb) ? `/images/webinars/${id}.webp` : '')}`,
     '---',

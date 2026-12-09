@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Thenmolli"]
 summary: "This session provides 2 wonderful strategies to educators to improve your growth mindset and well being."
-takeaways: []
+keyPoints: []
 duration: 1829
 thumbnail: "/images/webinars/kp_RIyDj4Kc.webp"
 ---

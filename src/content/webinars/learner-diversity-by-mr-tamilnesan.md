@@ -7,7 +7,7 @@ series: "Training Nexus"
 curriculum: ["General"]
 speakers: ["Tamilnesan"]
 summary: "This session provided insights hoe can learner diversity be incorporated while planning."
-takeaways: []
+keyPoints: []
 duration: 1761
 thumbnail: "/images/webinars/yfT5_FUGkSI.webp"
 ---

@@ -6,7 +6,7 @@ theme: "Technology"
 curriculum: ["General"]
 speakers: []
 summary: ""
-takeaways: []
+keyPoints: []
 duration: 3760
 thumbnail: "/images/webinars/c5abxJaVEXo.webp"
 ---
