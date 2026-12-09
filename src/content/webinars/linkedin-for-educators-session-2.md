@@ -6,7 +6,7 @@ theme: "Technology"
 curriculum: ["General"]
 speakers: []
 summary: ""
-keyPoints: []
+keyPoints: ["How to use LinkedIn in a better way for educators"]
 duration: 3760
 thumbnail: "/images/webinars/c5abxJaVEXo.webp"
 ---
