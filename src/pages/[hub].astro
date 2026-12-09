@@ -3,6 +3,8 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeader from '../components/PageHeader.astro';
+import BlogCard from '../components/BlogCard.astro';
+import { allPosts } from '../lib/blog';
 import site from '../data/site.json';
 
 export function getStaticPaths() {
@@ -13,7 +15,7 @@ const { hub } = Astro.props;
 const tagged = <T extends { data: { curriculum: string[] } }>(items: T[]) => items.filter((i) => i.data.curriculum.includes(hub.tag));
 const resources = tagged(await getCollection('resources'));
 const webinars = tagged(await getCollection('webinars'));
-const posts = tagged(await getCollection('blog'));
+const posts = tagged(await allPosts());
 const groups = site.resourceTypes
   .map((type) => ({ type, items: resources.filter((r) => r.data.type === type) }))
   .filter((g) => g.items.length > 0);
@@ -80,11 +82,18 @@ const isGeneral = hub.tag === 'General';
     posts.length > 0 && (
       <section class="container-page pb-16" aria-labelledby="blogs-h">
         <h2 id="blogs-h" class="text-3xl">Blogs</h2>
-        <ul class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {posts.map((p) => (
-            <li class="card p-6 font-serif text-lg font-semibold text-navy-900">{p.data.title}</li>
+        <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {posts.slice(0, 6).map((p) => (
+            <li>
+              <BlogCard post={p} />
+            </li>
           ))}
         </ul>
+        {posts.length > 6 && (
+          <a href={`/blog/?curriculum=${encodeURIComponent(hub.tag)}`} class="btn btn-ghost mt-8">
+            See all {posts.length} posts →
+          </a>
+        )}
       </section>
     )
   }

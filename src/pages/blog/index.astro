@@ -1,18 +1,102 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
+import BlogCard from '../../components/BlogCard.astro';
+import { allPosts } from '../../lib/blog';
+import site from '../../data/site.json';
+
+const posts = await allPosts();
+const used = (key: 'curriculum' | 'theme' | 'audience') => new Set(posts.flatMap((p) => p.data[key] as string[]));
+const curricula = site.curricula.filter((c) => used('curriculum').has(c.tag)).map((c) => ({ value: c.tag, label: c.tag === 'General' ? 'Any curriculum' : c.name }));
+const themes = site.themes.filter((t) => used('theme').has(t)).map((t) => ({ value: t, label: t }));
+const audiences = ['educators', 'parents', 'students'].filter((a) => used('audience').has(a)).map((a) => ({ value: a, label: `For ${a}` }));
+const filters = [
+  { key: 'curriculum', label: 'Curriculum', all: 'All curricula', options: curricula },
+  { key: 'theme', label: 'Theme', all: 'All themes', options: themes },
+  { key: 'audience', label: 'Written for', all: 'Everyone', options: audiences },
+];
 ---
 
-<BaseLayout title="Blog: The Learning Loop" description="The Learning Loop: blogs by educators, for educators, with a few for parents and students.">
+<BaseLayout title="Blog: The Learning Loop" description="The Learning Loop: blogs by educators, for educators, with posts for parents and students too.">
   <PageHeader
     eyebrow="Blog"
     title="The Learning Loop"
-    intro="By the educator, for the educator. Real stories and ideas from classrooms across India, with a few posts for parents and students."
+    intro="By the educator, for the educator. Real stories and ideas from classrooms across India, with posts for parents and students too."
   />
-  <section class="container-page py-16">
-    <div class="card p-8" data-reveal>
-      <h2 class="text-2xl">Our posts are moving here</h2>
-      <p class="mt-3 max-w-2xl text-muted">Every post from The Learning Loop is being moved to this site. Links you have already shared will keep working.</p>
-    </div>
+
+  <section class="container-page py-12" aria-label="Posts">
+    <form class="hidden flex-wrap items-end gap-3 [.filters-ready_&]:flex" data-filters aria-label="Filter posts" data-pagefind-ignore>
+      {
+        filters.map((f) => (
+          <label class="flex min-w-[12rem] flex-1 flex-col gap-1.5 text-sm font-semibold text-navy-900 sm:flex-none">
+            {f.label}
+            <select name={f.key} class="min-h-11 rounded-full border border-line bg-white px-4 font-normal text-ink outline-none focus:border-navy-600">
+              <option value="">{f.all}</option>
+              {f.options.map((o) => (
+                <option value={o.value}>{o.label}</option>
+              ))}
+            </select>
+          </label>
+        ))
+      }
+      <button type="reset" class="btn btn-ghost !min-h-11 text-sm">Clear</button>
+      <p class="w-full text-sm text-muted sm:ml-auto sm:w-auto" aria-live="polite" data-count>{posts.length} posts</p>
+    </form>
+
+    <ul class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-post-list>
+      {
+        posts.map((post) => (
+          <li data-curriculum={post.data.curriculum.join('|')} data-theme={post.data.theme.join('|')} data-audience={post.data.audience.join('|')}>
+            <BlogCard post={post} headingLevel="h2" />
+          </li>
+        ))
+      }
+    </ul>
+    <p class="mt-10 hidden text-center text-lg text-muted" data-empty>No posts match these filters yet. Try clearing one.</p>
   </section>
 </BaseLayout>
+
+<script>
+  import { animate, stagger } from 'motion';
+
+  document.addEventListener('astro:page-load', () => {
+    const form = document.querySelector<HTMLFormElement>('[data-filters]');
+    const list = document.querySelector<HTMLElement>('[data-post-list]');
+    if (!form || !list) return;
+    form.closest('section')?.classList.add('filters-ready');
+    const items = Array.from(list.children) as HTMLElement[];
+    const count = form.querySelector<HTMLElement>('[data-count]')!;
+    const empty = document.querySelector<HTMLElement>('[data-empty]')!;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Filters can be shared as a link, for example /blog/?audience=parents
+    const params = new URLSearchParams(location.search);
+    for (const key of ['curriculum', 'theme', 'audience']) {
+      const v = params.get(key);
+      const select = form.elements.namedItem(key) as HTMLSelectElement | null;
+      if (v && select && [...select.options].some((o) => o.value === v)) select.value = v;
+    }
+
+    const apply = (animated: boolean) => {
+      const chosen = Object.fromEntries(['curriculum', 'theme', 'audience'].map((k) => [k, (form.elements.namedItem(k) as HTMLSelectElement).value]));
+      const shown: HTMLElement[] = [];
+      for (const li of items) {
+        const ok = Object.entries(chosen).every(([k, v]) => !v || (li.dataset[k] ?? '').split('|').includes(v));
+        li.hidden = !ok;
+        if (ok) shown.push(li);
+      }
+      count.textContent = `${shown.length} ${shown.length === 1 ? 'post' : 'posts'}`;
+      empty.classList.toggle('hidden', shown.length > 0);
+      const qs = new URLSearchParams(Object.entries(chosen).filter(([, v]) => v)).toString();
+      history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
+      if (animated && !reduced && shown.length) {
+        animate(shown.slice(0, 12), { opacity: [0, 1], y: [10, 0] }, { duration: 0.35, delay: stagger(0.03) });
+      }
+    };
+
+    form.addEventListener('change', () => apply(true));
+    form.addEventListener('reset', () => setTimeout(() => apply(true)));
+    form.addEventListener('submit', (e) => e.preventDefault());
+    apply(false);
+  });
+</script>

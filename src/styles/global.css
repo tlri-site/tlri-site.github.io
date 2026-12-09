@@ -122,7 +122,38 @@
     border-radius: 999px; background: var(--color-leaf-500);
   }
   .prose-tlri a { color: var(--color-navy-700); text-decoration: underline; text-underline-offset: 3px; }
-  .prose-tlri strong { color: var(--color-navy-900); }
+  .prose-tlri strong, .prose-tlri b { color: var(--color-navy-900); font-weight: 650; }
+
+  /* Blog posts */
+  .prose-post { max-width: 70ch; margin-inline: auto; line-height: 1.75; }
+  .prose-post > * + * { margin-top: 1.15em; }
+  .prose-post h2 { font-size: clamp(1.5rem, 1.2rem + 1vw, 1.9rem); margin-top: 2em; }
+  .prose-post h3 { font-size: 1.35rem; margin-top: 1.8em; }
+  .prose-post h4 { font-size: 1.15rem; margin-top: 1.6em; }
+  .prose-post h2 + *, .prose-post h3 + *, .prose-post h4 + * { margin-top: 0.6em; }
+  .prose-post ol { list-style: decimal; padding-left: 1.6rem; }
+  .prose-post ol > li { padding-left: 0.3rem; }
+  .prose-post ol > li::before { display: none; }
+  .prose-post li > p { margin: 0; }
+  .prose-post img {
+    display: block; width: auto; max-width: 100%; max-height: 34rem; height: auto;
+    margin: 2rem auto; border-radius: 1rem; box-shadow: 0 10px 30px -18px rgb(11 37 54 / 0.45);
+  }
+  .prose-post p:has(> img:only-child) { margin-block: 0; }
+  .prose-post blockquote {
+    margin-block: 1.8em; padding: 1.1rem 1.4rem; border-left: 4px solid var(--color-ember-500);
+    background: var(--color-ember-50); border-radius: 0 1rem 1rem 0;
+    font-family: var(--font-serif); font-size: 1.15em; color: var(--color-navy-900);
+  }
+  .prose-post blockquote > * + * { margin-top: 0.6em; }
+  .prose-post hr { border: 0; height: 1px; background: var(--color-line); margin-block: 2.5em; }
+  .prose-post table {
+    display: block; overflow-x: auto; width: 100%; border-collapse: collapse; font-size: 0.95em;
+    border: 1px solid var(--color-line); border-radius: 0.75rem;
+  }
+  .prose-post th, .prose-post td { border: 1px solid var(--color-line); padding: 0.6rem 0.8rem; vertical-align: top; text-align: left; }
+  .prose-post th { background: var(--color-navy-50); color: var(--color-navy-900); }
+  .prose-post td p { margin: 0; }
 }
 
 /* Scroll reveal: elements are hidden only when JavaScript has confirmed motion is allowed. */

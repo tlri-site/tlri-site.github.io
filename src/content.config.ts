@@ -66,6 +66,8 @@ const blog = defineCollection({
     coverImage: z.string().optional(),
     coverAlt: z.string().optional(),
     summary: z.string(),
+    // The old address on tlriindia.com, kept for reference.
+    importedFrom: z.url().optional(),
   }),
 });
 

@@ -9,7 +9,7 @@ With more than 20 years as a CBSE school, and the added experience of IB PYP and
 
 ### Six training areas
 
-- **Curriculum and planning:** curriculum alignment, lesson planning and mapping across grades.
+- **Curriculum and teaching:** curriculum alignment, lesson planning and mapping across grades.
 - **Teaching and learning:** classroom strategies, student engagement and classroom management.
 - **Assessment:** formative assessment, tools and feedback.
 - **Technology:** using technology to make teaching and learning better.

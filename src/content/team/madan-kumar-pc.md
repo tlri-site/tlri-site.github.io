@@ -6,4 +6,7 @@ photoAlt: Portrait of Madan Kumar PC
 link: https://pcmadankumar.github.io
 order: 2
 ---
-Madan leads the team that guides high school students towards their university and career goals. He runs teacher workshops on pedagogy and on using technology well in school. As the school's education technology lead, he shapes technology decisions at TIPS and supports work such as the Cambridge affiliation.
+
+Madan coordinates Cambridge programmes across three Cambridge campuses as HQ Coordinator and Exam Controller. He leads the Future Pathways team, which has helped more than 500 students plan their undergraduate futures, and he advises schools on AI and EdTech. Before moving into education, he spent five years in IT consulting at Ernst & Young and Infosys.
+
+As Professional Development Coordinator, he is part of the training team that runs whole-school training for 400+ staff three times a year, on Cambridge curriculum delivery, pedagogy and practical AI tools for the classroom.

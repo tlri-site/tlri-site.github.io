@@ -1,6 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
+import { postUrl } from '../lib/blog';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SocialButtons from '../components/SocialButtons.astro';
 import NextEvent from '../components/NextEvent.astro';
@@ -15,16 +16,11 @@ const byDate = <T extends { data: Record<string, any> }>(items: T[], key: string
 const latestResource = byDate(await getCollection('resources'), 'dateAdded');
 const latestWebinar = byDate(await getCollection('webinars'), 'date');
 const latestBlog = byDate(await getCollection('blog'), 'date');
-const blogHref = (p: { data: { date: Date; slug: string } }) => {
-  const d = p.data.date;
-  const mm = String(d.getUTCMonth() + 1).padStart(2, '0');
-  const dd = String(d.getUTCDate()).padStart(2, '0');
-  return `/${d.getUTCFullYear()}/${mm}/${dd}/${p.data.slug}/`;
-};
+
 const latest = [
   latestResource && { kind: 'New resource', title: latestResource.data.title, href: `/resources/${latestResource.id}/` },
   latestWebinar && { kind: 'New recording', title: latestWebinar.data.title, href: `/webinars/${latestWebinar.id}/` },
-  latestBlog && { kind: 'New blog', title: latestBlog.data.title, href: blogHref(latestBlog) },
+  latestBlog && { kind: 'New blog', title: latestBlog.data.title, href: postUrl(latestBlog) },
 ].filter(Boolean) as { kind: string; title: string; href: string }[];
 
 // One colour per curriculum, all from the logo. Text colours keep at least 4.5:1 contrast.
