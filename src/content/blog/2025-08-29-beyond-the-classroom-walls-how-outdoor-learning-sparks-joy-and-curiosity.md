@@ -4,7 +4,7 @@ seoTitle: "How Outdoor Learning Sparks Joy and Curiosity"
 slug: "beyond-the-classroom-walls-how-outdoor-learning-sparks-joy-and-curiosity"
 date: 2025-08-29
 author: "Aruna Maheshwari"
-authorRole: "Academic Director, International Baccalaureate Primary Year Programme - The Indian Public School"
+authorRole: "Academic Director, International Baccalaureate Primary Years Programme - The Indian Public School"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Teaching and Learning"]

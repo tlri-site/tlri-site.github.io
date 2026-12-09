@@ -4,7 +4,7 @@ seoTitle: "Student Agency Through Inquiry-Based Assessment"
 slug: "bringing-student-agency-to-life-through-inquiry-based-assessment"
 date: 2025-10-08
 author: "C. Suguna Saravanan"
-authorRole: "International Baccalaureate Primary Year Programme Facilitator, The Indian Public School - Salem"
+authorRole: "International Baccalaureate Primary Years Programme Facilitator, The Indian Public School - Salem"
 audience: ["educators"]
 curriculum: ["IB PYP"]
 theme: ["Assessment"]
