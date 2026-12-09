@@ -1,0 +1,171 @@
+---
+// Enquiry form. Sends to Web3Forms from the browser (free; the access key is public by design).
+// With no key in site.json, the form is replaced by email and WhatsApp buttons.
+import site from '../data/site.json';
+
+const accessKey = (site.web3formsAccessKey ?? '').trim();
+const mailto = `mailto:${site.email}?subject=${encodeURIComponent('Enquiry from the TLRI website')}`;
+
+const roles = ['A teacher', 'A school leader', 'A parent', 'Other'];
+const interests = [
+  { value: 'micro-pd', label: 'Micro PDs (short courses)' },
+  { value: 'pathway', label: 'A curriculum pathway for my school' },
+  { value: 'partnership', label: 'A school partnership' },
+  { value: 'events', label: 'Training events' },
+  { value: 'other', label: 'Something else' },
+];
+
+const field = 'block w-full min-w-0 min-h-11 rounded-xl border border-line bg-surface px-4 py-2.5 text-base text-ink placeholder:text-muted focus:border-navy-600';
+const label = 'block font-semibold text-ink';
+---
+
+{
+  accessKey ? (
+    <form data-enquiry-form class="grid gap-5">
+      <input type="hidden" name="access_key" value={accessKey} />
+      <input type="hidden" name="subject" value="New enquiry from the TLRI website" />
+      <input type="hidden" name="from_name" value="TLRI website" />
+      <input type="checkbox" name="botcheck" class="hidden" style="display: none;" tabindex="-1" autocomplete="off" />
+
+      <p class="text-muted">
+        Fields marked <span aria-hidden="true">*</span><span class="sr-only">with a star</span> are needed. We will reply by email.
+      </p>
+
+      <div class="grid min-w-0 gap-5 sm:grid-cols-2">
+        <div class="min-w-0">
+          <label for="enq-name" class={label}>Name <span aria-hidden="true" class="text-ember-700">*</span></label>
+          <input id="enq-name" name="name" type="text" autocomplete="name" required class:list={[field, 'mt-2']} />
+        </div>
+        <div class="min-w-0">
+          <label for="enq-email" class={label}>Email <span aria-hidden="true" class="text-ember-700">*</span></label>
+          <input id="enq-email" name="email" type="email" autocomplete="email" required class:list={[field, 'mt-2']} />
+        </div>
+        <div class="min-w-0">
+          <label for="enq-phone" class={label}>Phone or WhatsApp</label>
+          <input id="enq-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" class:list={[field, 'mt-2']} />
+        </div>
+        <div class="min-w-0">
+          <label for="enq-org" class={label}>School or organisation</label>
+          <input id="enq-org" name="organisation" type="text" autocomplete="organization" class:list={[field, 'mt-2']} />
+        </div>
+        <div class="min-w-0">
+          <label for="enq-role" class={label}>I am</label>
+          <select id="enq-role" name="i_am" class:list={[field, 'mt-2']}>
+            {roles.map((r) => <option value={r}>{r}</option>)}
+          </select>
+        </div>
+        <div class="min-w-0">
+          <label for="enq-interest" class={label}>I am interested in</label>
+          <select id="enq-interest" name="interest" class:list={[field, 'mt-2']}>
+            {interests.map((i) => <option value={i.value}>{i.label}</option>)}
+          </select>
+        </div>
+      </div>
+
+      <div class="min-w-0">
+        <label for="enq-message" class={label}>Message <span aria-hidden="true" class="text-ember-700">*</span></label>
+        <textarea id="enq-message" name="message" rows="6" required class:list={[field, 'mt-2 resize-y']}></textarea>
+      </div>
+
+      <div>
+        <button type="submit" class="btn btn-accent w-full sm:w-auto disabled:cursor-wait disabled:opacity-70" data-submit>
+          Send enquiry
+        </button>
+      </div>
+
+      <div aria-live="polite" data-result>
+        <div hidden data-success class="rounded-xl border border-line bg-leaf-50 p-5 text-ink">
+          <p class="font-semibold">Thank you. Your enquiry has been sent to the TLRI team.</p>
+        </div>
+        <div hidden data-error class="rounded-xl border border-line bg-ember-50 p-5 text-ink">
+          <p class="font-semibold">Sorry, your enquiry was not sent.</p>
+          <p class="mt-1 text-muted" data-error-message></p>
+          <p class="mt-3">
+            Your text is still in the form. You can try again, or email us at{' '}
+            <a href={mailto} class="[overflow-wrap:anywhere] font-semibold text-navy-800 underline underline-offset-4 hover:text-ember-700">{site.email}</a>.
+          </p>
+        </div>
+      </div>
+    </form>
+  ) : (
+    <div>
+      <p class="text-lg text-ink">Write to us by email, or message us in our WhatsApp community. We will reply by email.</p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href={mailto} class="btn btn-accent max-w-full [overflow-wrap:anywhere]">Email {site.email}</a>
+        <a href={site.social.whatsappCommunity} target="_blank" rel="noopener" class="btn btn-ghost">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z" />
+          </svg>
+          WhatsApp community
+        </a>
+      </div>
+    </div>
+  )
+}
+
+<script>
+  // Sends the enquiry to Web3Forms. Bound on every page load (view transitions), once per form.
+  document.addEventListener('astro:page-load', () => {
+    const form = document.querySelector<HTMLFormElement>('form[data-enquiry-form]');
+    if (!form || form.dataset.bound) return;
+    form.dataset.bound = 'true';
+
+    const button = form.querySelector<HTMLButtonElement>('[data-submit]')!;
+    const success = form.querySelector<HTMLElement>('[data-success]')!;
+    const failure = form.querySelector<HTMLElement>('[data-error]')!;
+    const failureMessage = form.querySelector<HTMLElement>('[data-error-message]')!;
+    const interest = form.querySelector<HTMLSelectElement>('select[name="interest"]')!;
+    const buttonText = button.textContent?.trim() || 'Send enquiry';
+
+    // Other pages can link to /enquire/?interest=partnership.
+    const wanted = new URLSearchParams(location.search).get('interest');
+    if (wanted && Array.from(interest.options).some((o) => o.value === wanted)) interest.value = wanted;
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (button.disabled) return;
+      success.hidden = true;
+      failure.hidden = true;
+      if (!form.reportValidity()) return;
+
+      const data = Object.fromEntries(new FormData(form)) as Record<string, string>;
+      // Send the readable choice, not the short value, so the email is easy to read.
+      data.interest = interest.selectedOptions[0]?.textContent?.trim() ?? data.interest;
+
+      button.disabled = true;
+      button.textContent = 'Sending…';
+      try {
+        let ok = false;
+        let message = '';
+        try {
+          const res = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify(data),
+          });
+          let body: { success?: boolean; message?: string } = {};
+          try {
+            body = await res.json();
+          } catch {
+            body = {};
+          }
+          ok = res.ok && body.success === true;
+          message = body.message || (res.status === 429 ? 'Too many enquiries were sent just now. Please wait a minute.' : `The form service answered with error ${res.status}.`);
+        } catch {
+          message = 'We could not reach the form service. Please check your internet connection.';
+        }
+
+        if (ok) {
+          form.reset();
+          success.hidden = false;
+        } else {
+          failureMessage.textContent = message;
+          failure.hidden = false;
+        }
+      } finally {
+        button.disabled = false;
+        button.textContent = buttonText;
+      }
+    });
+  });
+</script>

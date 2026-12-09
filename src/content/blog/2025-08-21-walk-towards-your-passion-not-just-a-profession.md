@@ -3,6 +3,7 @@ title: "Walk Towards Your Passion, Not Just a Profession"
 slug: "walk-towards-your-passion-not-just-a-profession"
 date: 2025-08-21
 author: "Amutha A"
+authorPhoto: "/images/blog/walk-towards-your-passion-not-just-a-profession/04.webp"
 authorRole: "Future Pathways Counsellor, The Indian Public School, Salem"
 audience: ["students"]
 curriculum: ["General"]
@@ -91,5 +92,3 @@ Future Pathways Advisor
 Career Guidance & Placement Services.
 
 The Indian Public School – Salem.
-
-<img src="/images/blog/walk-towards-your-passion-not-just-a-profession/04.webp" alt="Amutha A" width="982" height="871" loading="lazy" decoding="async" />

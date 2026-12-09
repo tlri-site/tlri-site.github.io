@@ -3,6 +3,7 @@ title: "Creative Learning-An Erudition of an Education Journey"
 slug: "creative-learning-an-erudition-of-an-education-journey"
 date: 2025-09-08
 author: "Abilashini Anand"
+authorPhoto: "/images/blog/creative-learning-an-erudition-of-an-education-journey/05.webp"
 authorRole: "Grade 5 International Baccalaureate Primary Years Programme Facilitator, The Indian Public School, Erode International"
 audience: ["educators"]
 curriculum: ["General"]
@@ -157,5 +158,3 @@ Ms. Abilashini Anand
 Grade 5 IB PYP Facilitator
 
 The Indian Public School, Erode International.
-
-<img src="/images/blog/creative-learning-an-erudition-of-an-education-journey/05.webp" alt="Abilashini Anand" width="1066" height="1599" loading="lazy" decoding="async" />

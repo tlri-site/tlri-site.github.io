@@ -4,6 +4,7 @@ seoTitle: "How Stories Build Connection with Children"
 slug: "through-the-eyes-of-a-storyteller-how-stories-build-connection-with-children"
 date: 2025-08-21
 author: "Subhasini N"
+authorPhoto: "/images/blog/through-the-eyes-of-a-storyteller-how-stories-build-connection-with-children/05.webp"
 authorRole: "English Enhancement Facilitator, The Indian Public School, Erode International"
 audience: ["educators"]
 curriculum: ["Early Years"]
@@ -141,5 +142,3 @@ Ms.Subhashini.N
 Language Enhancement Expert
 
 The Indian Public School-Erode International
-
-<img src="/images/blog/through-the-eyes-of-a-storyteller-how-stories-build-connection-with-children/05.webp" alt="Subhasini N" width="1150" height="1280" loading="lazy" decoding="async" />

@@ -3,6 +3,7 @@ title: "Failing Forward: Learning That Lasts"
 slug: "failing-forward-learning-that-lasts"
 date: 2026-02-26
 author: "Pradeep Sharma"
+authorPhoto: "/images/blog/failing-forward-learning-that-lasts/05.webp"
 authorRole: "Subject Matter Expert, Cambridge Global Perspectives and Social Science, The Indian Public School, Erode"
 audience: ["educators"]
 curriculum: ["General"]
@@ -75,8 +76,6 @@ Closing Thoughts
 As the year concludes, I am convinced that when learners are taught how to learn from their mistakes, they become more resilient and thoughtful thinkers. And when teachers embrace the same mind-set, classrooms evolve into communities of continuous learning.
 
 The Learning Loop is not just a strategy—it is a mind-set that sustains growth, curiosity, and confidence for both students and educators.
-
-<img src="/images/blog/failing-forward-learning-that-lasts/05.webp" alt="Pradeep Sharma" width="855" height="1015" loading="lazy" decoding="async" />
 
 Blog By
 

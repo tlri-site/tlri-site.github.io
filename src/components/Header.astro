@@ -1,18 +1,20 @@
 ---
 import { Image } from 'astro:assets';
 import logo from '../assets/brand/tlri-logo.png';
-import site from '../data/site.json';
 
 const path = Astro.url.pathname;
+const resources = [
+  { href: '/webinars/', label: 'Webinars', note: 'Free recorded sessions' },
+  { href: '/blog/', label: 'Blogs', note: 'The Learning Loop' },
+  { href: '/podcasts/', label: 'Podcasts', note: 'Coming soon' },
+  { href: '/knowledge-hub/', label: 'Knowledge Hub', note: 'Lesson plans and activities by curriculum' },
+];
 const main = [
-  { href: '/webinars/', label: 'Webinars' },
-  { href: '/blog/', label: 'Blog' },
-  { href: '/events/', label: 'Events' },
-  { href: '/work-with-us/', label: 'Work With Us' },
+  { href: '/training/', label: 'Training' },
   { href: '/about/', label: 'About' },
 ];
-const curricula = site.curricula.map((c) => ({ href: `/${c.slug}/`, label: c.name }));
 const isActive = (href: string) => path === href || (href !== '/' && path.startsWith(href));
+const resourcesActive = path.startsWith('/resources/') || resources.some((r) => isActive(r.href)) || /^\/\d{4}\//.test(path);
 ---
 
 <header class="sticky top-0 z-50 bg-surface/95 backdrop-blur supports-[backdrop-filter]:bg-surface/85 border-b border-line">
@@ -24,6 +26,40 @@ const isActive = (href: string) => path === href || (href !== '/' && path.starts
 
     <nav aria-label="Main" class="hidden lg:block">
       <ul class="flex items-center gap-1">
+        <li class="relative" data-dropdown>
+          <button
+            type="button"
+            aria-expanded="false"
+            aria-controls="menu-resources"
+            data-dropdown-toggle
+            class:list={[
+              'inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-[0.95rem] font-medium transition-colors',
+              resourcesActive ? 'bg-navy-50 text-navy-800' : 'text-ink hover:bg-navy-50 hover:text-navy-800',
+            ]}>
+            Resources
+            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="transition-transform [[aria-expanded=true]>&]:rotate-180"><path d="m6 9 6 6 6-6" /></svg>
+          </button>
+          <div id="menu-resources" hidden data-dropdown-panel class="absolute left-0 top-full z-50 mt-2 w-80 rounded-2xl bg-surface p-2 shadow-xl shadow-navy-900/15 ring-1 ring-line">
+            <ul>
+              {
+                resources.map((r) => (
+                  <li>
+                    <a
+                      href={r.href}
+                      aria-current={isActive(r.href) ? 'page' : undefined}
+                      class="flex flex-col rounded-xl px-4 py-2.5 hover:bg-navy-50 aria-[current=page]:bg-navy-50">
+                      <span class="font-semibold text-navy-900">{r.label}</span>
+                      <span class="text-sm text-muted">{r.note}</span>
+                    </a>
+                  </li>
+                ))
+              }
+            </ul>
+            <a href="/resources/" class="mt-1 flex min-h-10 items-center justify-between rounded-xl border-t border-line px-4 pt-2 text-sm font-semibold text-navy-800 hover:text-ember-700">
+              All resources <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </li>
         {
           main.map((item) => (
             <li>
@@ -45,7 +81,7 @@ const isActive = (href: string) => path === href || (href !== '/' && path.starts
       <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
     </a>
 
-    <a href="/work-with-us/#enquire" class="btn btn-accent !min-h-11 !px-3.5 text-sm min-[400px]:!px-4 lg:!px-5">Enquire</a>
+    <a href="/enquire/" class="btn btn-accent !min-h-11 !px-3.5 text-sm min-[400px]:!px-4 lg:!px-5">Enquire</a>
 
     <button
       type="button"
@@ -91,13 +127,13 @@ const isActive = (href: string) => path === href || (href !== '/' && path.starts
           class="w-full rounded-full border border-line bg-paper px-5 py-3 text-base outline-none focus:border-navy-600"
         />
       </form>
-      <p class="eyebrow mb-2">Choose your curriculum</p>
-      <ul class="grid grid-cols-2 gap-2 mb-6">
+      <p class="eyebrow mb-2">Resources</p>
+      <ul class="mb-6 grid grid-cols-2 gap-2">
         {
-          curricula.map((c, i) => (
-            <li class={i === curricula.length - 1 ? "col-span-2" : undefined}>
-              <a href={c.href} class="flex min-h-12 items-center rounded-xl bg-navy-50 px-4 font-semibold text-navy-800">
-                {c.label}
+          resources.map((r) => (
+            <li>
+              <a href={r.href} class="flex min-h-12 items-center rounded-xl bg-navy-50 px-4 font-semibold text-navy-800">
+                {r.label}
               </a>
             </li>
           ))
@@ -105,7 +141,7 @@ const isActive = (href: string) => path === href || (href !== '/' && path.starts
       </ul>
       <ul class="divide-y divide-line border-y border-line">
         {
-          [{ href: '/', label: 'Home' }, ...main, { href: '/contact/', label: 'Contact' }].map((item) => (
+          [{ href: '/', label: 'Home' }, ...main, { href: '/events/', label: 'Events' }, { href: '/enquire/', label: 'Enquire' }, { href: '/contact/', label: 'Contact' }].map((item) => (
             <li>
               <a href={item.href} class="flex min-h-13 items-center justify-between py-3 text-lg font-medium text-ink">
                 {item.label}

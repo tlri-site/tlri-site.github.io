@@ -3,6 +3,7 @@ title: "Attention Economy – Own your attention, Own your life"
 slug: "attention-economy-own-your-attention-own-your-life"
 date: 2025-10-28
 author: "VidhyaDevi"
+authorPhoto: "/images/blog/attention-economy-own-your-attention-own-your-life/04.webp"
 authorRole: "Exams Officer, The Indian Public School, Salem"
 audience: ["educators"]
 curriculum: ["General"]
@@ -80,8 +81,6 @@ The Way Forward
 The future will only get noisier. But we can choose how to respond. Each of us can build an “attention practice”—a conscious effort to notice when we are pulled away and gently return to what truly matters. Whether it’s spending uninterrupted time with family, reading a book, or walking without headphones, these small acts of focus remind us that our attention is our most valuable currency.
 
 The true winners in the attention economy aren’t apps or advertisers—they are the people who choose where to direct their focus. Whoever controls their attention… controls their life.
-
-<img src="/images/blog/attention-economy-own-your-attention-own-your-life/04.webp" alt="VidhyaDevi" width="832" height="1248" loading="lazy" decoding="async" />
 
 Blog by,
 

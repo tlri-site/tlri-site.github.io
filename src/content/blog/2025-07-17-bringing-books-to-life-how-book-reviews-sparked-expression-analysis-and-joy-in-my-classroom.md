@@ -4,6 +4,7 @@ seoTitle: "How Book Reviews Sparked Expression and Joy in Class"
 slug: "bringing-books-to-life-how-book-reviews-sparked-expression-analysis-and-joy-in-my-classroom"
 date: 2025-07-17
 author: "Dr. Ajay Vissnu M. Nair"
+authorPhoto: "/images/blog/bringing-books-to-life-how-book-reviews-sparked-expression-analysis-and-joy-in-my-classroom/05.webp"
 authorRole: "English Department, The Indian Public School - Erode International"
 audience: ["educators"]
 curriculum: ["General"]
@@ -85,8 +86,6 @@ Try This in Your Classroom!
 If you’re looking for a simple yet meaningful way to encourage reading, give student-led book reviews a try. Let them speak, create, and connect. You’ll be surprised by what they bring to the table—and to the bookshelf.
 
 What are your favorite strategies to promote joyful reading in class? I’d love to hear from you.
-
-<img src="/images/blog/bringing-books-to-life-how-book-reviews-sparked-expression-analysis-and-joy-in-my-classroom/05.webp" alt="Dr. Ajay Vissnu M. Nair" width="667" height="374" loading="lazy" decoding="async" />
 
 Dr. Ajay Vissnu M.Nair
 

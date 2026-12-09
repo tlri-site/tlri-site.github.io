@@ -3,6 +3,7 @@ title: "Foodie Fridays: Little Chefs, Big Lessons"
 slug: "foodie-fridays-little-chefs-big-lessons"
 date: 2025-09-25
 author: "Priyadharshini N"
+authorPhoto: "/images/blog/foodie-fridays-little-chefs-big-lessons/04.webp"
 authorRole: "Early Years Facilitator, The Indian Public School - International Baccalaureate, Erode"
 audience: ["educators","parents"]
 curriculum: ["Early Years"]
@@ -106,5 +107,3 @@ Blog By-
 Ms. Priya Dharshini N
 
 TIPS IB Erode ,Early Years Facilitator
-
-<img src="/images/blog/foodie-fridays-little-chefs-big-lessons/04.webp" alt="Priyadharshini N" width="346" height="297" loading="lazy" decoding="async" />

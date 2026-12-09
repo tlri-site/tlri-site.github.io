@@ -3,6 +3,7 @@ title: "Your Digital Stuff is a Mess? Let’s Fix It!"
 slug: "your-digital-stuff-is-a-mess-lets-fix-it"
 date: 2025-07-02
 author: "Madan Kumar PC"
+authorPhoto: "/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/04.webp"
 authorRole: "Future Pathways Head and Trainer, The Indian Public School"
 audience: ["educators"]
 curriculum: ["General"]
@@ -121,12 +122,6 @@ Organizing your digital life may sound dull, but I promise, it’s life-changing
 **Reference:**
 
 Forte, Tiago. *Building a Second Brain: A Proven Method to Organize Your Digital Life and Unlock Your Creative Potential*. Atria Books, 2022. *(or the specific year of publication if different)*
-
-**
-
-<img src="/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/04.webp" alt="Madan Kumar PC" width="340" height="333" loading="lazy" decoding="async" />
-
-**
 
 **Mr.
 Mad****an Kumar PC**

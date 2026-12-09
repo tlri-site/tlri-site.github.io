@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "mastery-miles",
+    "title": "Mastery Miles",
+    "seriesValue": "Mastery Miles",
+    "label": "Saturday masterclasses",
+    "summary": "Ninety-minute Saturday masterclasses for teachers of every curriculum and grade, with classroom-ready teaching strategies.",
+    "intro": [
+      "Mastery Miles is our Saturday masterclass series. Each session lasts 90 minutes and is open to teachers of every curriculum and grade.",
+      "The series is planned as a journey of 12 sessions. Each one shares practical teaching strategies that work in IB, CBSE, Cambridge and other classrooms, from Early Years to Secondary.",
+      "Masterclasses run online and face to face. Some focus on one curriculum. Others suit every teacher."
+    ]
+  },
+  {
+    "slug": "learning-edge",
+    "title": "The Learning Edge",
+    "seriesValue": "The Learning Edge",
+    "label": "Virtual conference",
+    "summary": "A one-day online conference. Educators and school leaders share ideas across IB, Cambridge and CBSE through panels and theme-based webinars.",
+    "intro": [
+      "The Learning Edge is our one-day virtual conference. It brings educators, school leaders and practitioners together on one platform.",
+      "The day has panel discussions and theme-based webinars across IB, Cambridge and CBSE. Teachers from different curricula learn from each other and share what works."
+    ]
+  },
+  {
+    "slug": "training-nexus",
+    "title": "Training NEXUS",
+    "seriesValue": "Training Nexus",
+    "label": "Face-to-face training",
+    "summary": "Our flagship in-person training for Early Years, Primary and Secondary teachers in IB PYP, CBSE and Cambridge schools.",
+    "intro": [
+      "Training NEXUS is our flagship face-to-face training for Early Years, Primary and Secondary teachers in IB PYP, CBSE and Cambridge schools.",
+      "It runs twice in May for five days each time, and again for three days in September. Together that is more than 40 hours of training, shaped to each school's needs.",
+      "Sessions cover curriculum planning, teaching and learning, assessment, technology, wellbeing, inclusion and teachers' own growth."
+    ]
+  }
+]

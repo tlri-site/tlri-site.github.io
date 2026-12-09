@@ -9,6 +9,8 @@
     "label": "teachers trained thrice a year"
   },
   "email": "tlri@tipse.info",
+  "_web3formsNote": "Enquiry form: free Web3Forms access key for tlri@tipse.info (safe to be public). Empty = the form is replaced by email and WhatsApp buttons.",
+  "web3formsAccessKey": "",
   "address": [
     "TIPS Learning and Research Institute",
     "The Indian Public School",

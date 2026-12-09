@@ -4,6 +4,7 @@ seoTitle: "From Lessons to Journeys: Reflection, Voice, Transformation"
 slug: "from-lessons-to-journeys-reflection-voice-and-transformati"
 date: 2026-02-20
 author: "Pradeep Kumar"
+authorPhoto: "/images/blog/from-lessons-to-journeys-reflection-voice-and-transformati/03.webp"
 authorRole: "Facilitator, English Department, The Indian Public School - Erode CBSE"
 audience: ["educators"]
 curriculum: ["General"]
@@ -53,8 +54,6 @@ Sharing these stories strengthens our collective voice and keeps the loop of lea
 Such moments remind us that transformative teaching does not demand extraordinary resources or radical change. It begins with intentional listening, reflective pauses, and the courage to redesign learning experiences around students’ voices.
 
 Transformation is not a destination; it is a continuous, reflective process shaped by everyday classroom choices. Each reflection, each voice, and each practice adds to the collective narrative of growth. And in that narrative, we find the true power of education: the ability to inspire, to connect, and to transform lives.
-
-<img src="/images/blog/from-lessons-to-journeys-reflection-voice-and-transformati/03.webp" alt="Pradeep Kumar" width="503" height="496" loading="lazy" decoding="async" />
 
 Blog by,
 

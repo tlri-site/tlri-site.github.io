@@ -1,6 +1,7 @@
 // Structured data (schema.org JSON-LD) for search engines and AI answer engines.
 // Facts come from src/data/site.json only (CLAUDE.md rule 5).
 import site from '../data/site.json';
+import { offeringUrl } from './offerings';
 
 type Node = Record<string, unknown>;
 
@@ -102,10 +103,10 @@ export function course(
   const onsite = /onsite|in person/i.test(c.mode ?? '');
   return {
     '@type': 'Course',
-    '@id': abs(`/work-with-us/#${c.anchor}`, base),
+    '@id': abs(offeringUrl({ kind: 'course', anchor: c.anchor }), base),
     name: c.title,
     description: c.summary,
-    url: abs(`/work-with-us/#${c.anchor}`, base),
+    url: abs(offeringUrl({ kind: 'course', anchor: c.anchor }), base),
     provider: { '@id': abs('/#organization', base) },
     ...(c.certificate ? { educationalCredentialAwarded: c.certificate } : {}),
     hasCourseInstance: {

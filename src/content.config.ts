@@ -66,6 +66,8 @@ const blog = defineCollection({
     date: z.coerce.date(),
     author: z.string(),
     authorRole: z.string().default(''),
+    // Small photo shown beside the author's name (an author portrait from the post).
+    authorPhoto: z.string().optional(),
     audience: z.array(z.enum(['educators', 'parents', 'students'])).min(1),
     curriculum: z.array(curriculum).default([]),
     theme: z.array(theme).default([]),
@@ -85,7 +87,7 @@ const events = defineCollection({
   loader: glob({ base: './src/content/events', pattern: '**/[^_]*.md' }),
   schema: z.object({
     title: z.string(),
-    series: z.enum(['The Learning Edge', 'Educator Masterclasses', 'Training Nexus', 'Other']),
+    series: z.enum(['Mastery Miles', 'The Learning Edge', 'Training Nexus', 'Other']),
     // Write it with the IST offset, for example 2027-01-16T18:00:00+05:30
     startDateTime: z.string().regex(/\+05:30$/, 'Write the time in IST with +05:30 at the end.'),
     mode: z.enum(['Online', 'Onsite', 'Online and onsite']),

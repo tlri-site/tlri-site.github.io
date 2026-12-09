@@ -3,6 +3,7 @@ title: "One Day, One Victory – The Science of Daily Discipline"
 slug: "one-day-one-victory-the-science-of-daily-discipline"
 date: 2025-08-18
 author: "Latha Maheshwari"
+authorPhoto: "/images/blog/one-day-one-victory-the-science-of-daily-discipline/04.webp"
 authorRole: "Academic Director, Integrated Wing, and IIT-JEE Mathematics Faculty"
 audience: ["students","educators"]
 curriculum: ["General"]
@@ -98,5 +99,3 @@ Ms. Latha Maheswari,
 Academic Director
 
 Integrated Wing, IIT-JEE Mathematics Faculty
-
-<img src="/images/blog/one-day-one-victory-the-science-of-daily-discipline/04.webp" alt="Latha Maheshwari" width="364" height="322" loading="lazy" decoding="async" />

@@ -1,0 +1,76 @@
+---
+// The four kinds of free resources, as cards. Used on the home page and on /resources/.
+import { getCollection } from 'astro:content';
+import { allWebinars } from '../lib/webinars';
+import { allPosts } from '../lib/blog';
+
+interface Props {
+  headingLevel?: 'h2' | 'h3';
+}
+const { headingLevel = 'h3' } = Astro.props;
+const Heading = headingLevel;
+
+const counts = {
+  webinars: (await allWebinars()).length,
+  blogs: (await allPosts()).length,
+  resources: (await getCollection('resources')).length,
+};
+
+const cards = [
+  {
+    href: '/knowledge-hub/',
+    title: 'Knowledge Hub',
+    text: 'Lesson plans, activities, ideas, task sheets, templates and rubrics, curriculum by curriculum.',
+    note: counts.resources ? `${counts.resources} resources` : 'First resources being added',
+    accent: 'bg-leaf-500',
+    icon: 'M4 5.5A1.5 1.5 0 0 1 5.5 4H10l2 2h6.5A1.5 1.5 0 0 1 20 7.5v11a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18.5v-13ZM8 11h8M8 14.5h5',
+  },
+  {
+    href: '/webinars/',
+    title: 'Webinars',
+    text: 'Free recorded sessions for Early Years to Secondary teachers, in six themes.',
+    note: `${counts.webinars} recordings`,
+    accent: 'bg-ember-500',
+    icon: 'M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v8a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 14.5v-8ZM10.5 8.2v4.6l4-2.3-4-2.3ZM8 20h8',
+  },
+  {
+    href: '/blog/',
+    title: 'Blogs',
+    text: 'The Learning Loop: real stories and ideas from classrooms, for teachers, parents and students.',
+    note: `${counts.blogs} posts`,
+    accent: 'bg-navy-600',
+    icon: 'M6 4h9l3 3v13H6V4ZM15 4v3h3M9 10h6M9 13.5h6M9 17h4',
+  },
+  {
+    href: '/podcasts/',
+    title: 'Podcasts',
+    text: 'Conversations with educators, to listen to on the go.',
+    note: 'Coming soon',
+    accent: 'bg-navy-800',
+    icon: 'M12 3.5a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0v-5a3 3 0 0 1 3-3ZM6.5 11a5.5 5.5 0 0 0 11 0M12 16.5V20M9 20h6',
+  },
+];
+---
+
+<ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4" data-reveal-group>
+  {
+    cards.map((c) => (
+      <li data-reveal>
+        <a href={c.href} class="card card-lift group relative flex h-full flex-col overflow-hidden p-6">
+          <span aria-hidden="true" class:list={['absolute inset-x-0 top-0 h-1.5', c.accent]} />
+          <span aria-hidden="true" class="flex h-12 w-12 items-center justify-center rounded-2xl bg-navy-50 text-navy-800 ring-1 ring-navy-100">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d={c.icon} />
+            </svg>
+          </span>
+          <Heading class="mt-5 text-xl group-hover:text-ember-700">{c.title}</Heading>
+          <span class="mt-2 text-[0.95rem] text-muted">{c.text}</span>
+          <span class="mt-auto flex items-center justify-between pt-5 text-sm font-semibold text-navy-800">
+            {c.note}
+            <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">→</span>
+          </span>
+        </a>
+      </li>
+    ))
+  }
+</ul>

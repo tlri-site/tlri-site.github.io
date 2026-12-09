@@ -4,6 +4,7 @@ seoTitle: "Technology in the Classroom and Academic Integrity"
 slug: "technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what"
 date: 2025-07-30
 author: "Vidhya S"
+authorPhoto: "/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/04.webp"
 authorRole: "Facilitator, Global Perspectives, The Indian Public School - Erode International"
 audience: ["educators"]
 curriculum: ["General"]
@@ -83,5 +84,3 @@ Ms. Vidhya . S
 Cambridge Global Perspectives Facilitator
 
 The Indian Public School, Erode.
-
-<img src="/images/blog/technology-in-the-classroom-a-double-edged-sword-for-academic-integrity-what-so-what-and-now-what/04.webp" alt="Vidhya S" width="332" height="499" loading="lazy" decoding="async" />

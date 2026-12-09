@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import EnquiryForm from '../components/EnquiryForm.astro';
+import SocialButtons from '../components/SocialButtons.astro';
+import site from '../data/site.json';
+---
+
+<BaseLayout
+  title="Enquire"
+  breadcrumbs={[{ name: 'Enquire', href: '/enquire/' }]}
+  description="Ask TLRI about Micro PDs, a curriculum pathway for your school, a school partnership or training events."
+>
+  <PageHeader eyebrow="Enquire" title="Tell us what you need" intro="Tell us about your school and what you are looking for, and the TLRI team will write back." />
+
+  <section class="container-page grid gap-6 py-16 sm:py-20 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:items-start">
+    <div class="card min-w-0 p-6 sm:p-8">
+      <h2 class="text-2xl">Send us an enquiry</h2>
+      <div class="mt-6"><EnquiryForm /></div>
+    </div>
+
+    <aside class="card min-w-0 p-6 sm:p-8" aria-labelledby="other-ways-h">
+      <h2 id="other-ways-h" class="text-xl">Other ways to reach us</h2>
+      <p class="mt-3 text-muted">Email the TLRI team:</p>
+      <a href={`mailto:${site.email}`} class="mt-1 inline-flex min-h-11 items-center py-2 [overflow-wrap:anywhere] font-semibold text-navy-800 underline decoration-leaf-500 decoration-2 underline-offset-4 hover:text-ember-700">
+        {site.email}
+      </a>
+      <p class="mt-5 text-muted">Join the community for new resources and events:</p>
+      <div class="mt-3"><SocialButtons labels /></div>
+    </aside>
+  </section>
+</BaseLayout>

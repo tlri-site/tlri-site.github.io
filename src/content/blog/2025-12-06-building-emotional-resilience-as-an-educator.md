@@ -3,6 +3,7 @@ title: "Building Emotional Resilience as an Educator"
 slug: "building-emotional-resilience-as-an-educator"
 date: 2025-12-06
 author: "Shalini Padmanabhan"
+authorPhoto: "/images/blog/building-emotional-resilience-as-an-educator/06.webp"
 authorRole: "Early Years Coordinator, The Indian Public School, Salem"
 audience: ["educators"]
 curriculum: ["General"]
@@ -96,8 +97,6 @@ Learners flourish under emotionally resilient facilitators. They feel secure eno
 “What helps you stay emotionally grounded as an educator? Take a moment to honour the practices that uplift you.”
 
 Blog By,
-
-<img src="/images/blog/building-emotional-resilience-as-an-educator/06.webp" alt="Shalini Padmanabhan" width="323" height="435" loading="lazy" decoding="async" />
 
 Ms.Shalini Padmanabhan
 

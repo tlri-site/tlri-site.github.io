@@ -4,6 +4,7 @@ seoTitle: "5 Creative Strategies for English Language Learning"
 slug: "igniting-imagination-5-creative-strategies-for-english-language-learning"
 date: 2025-07-17
 author: "Pradeep Kumar"
+authorPhoto: "/images/blog/igniting-imagination-5-creative-strategies-for-english-language-learning/04.webp"
 authorRole: "English Department, The Indian Public School CBSE, Erode"
 audience: ["educators"]
 curriculum: ["General"]
@@ -71,8 +72,6 @@ They move beyond rote learning and invite students to think, feel, and express. 
 They also create inclusive spaces where diverse voices are valued and students learn not just the “how” of language, but the “why” behind it.
 
 My favorite classroom practice is ‘Learning Stations with Literary Lenses.’ It transforms my students into independent thinkers as they explore texts through diverse angles—from psychological depth to ethical questions. It’s magical to watch literature come alive through their collaborative insights!
-
-<img src="/images/blog/igniting-imagination-5-creative-strategies-for-english-language-learning/04.webp" alt="Pradeep Kumar" width="503" height="496" loading="lazy" decoding="async" />
 
 Mr. Pradeep Kumar
 

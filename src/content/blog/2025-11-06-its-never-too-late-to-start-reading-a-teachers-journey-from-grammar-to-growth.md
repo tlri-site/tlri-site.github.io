@@ -4,6 +4,7 @@ seoTitle: "It’s Never Too Late to Start Reading: A Teacher’s Journey"
 slug: "its-never-too-late-to-start-reading-a-teachers-journey-from-grammar-to-growth"
 date: 2025-11-06
 author: "Raghavi N"
+authorPhoto: "/images/blog/its-never-too-late-to-start-reading-a-teachers-journey-from-grammar-to-growth/05.webp"
 authorRole: "Secondary English Facilitator, The Indian Public School, Cambridge International, Erode"
 audience: ["educators"]
 curriculum: ["General"]
@@ -61,8 +62,6 @@ So, here’s my little nudge: why not try a 5-minute reading ritual in your own 
 After all, the best time to start reading was years ago — the next best time is now.
 
 Blog By-
-
-<img src="/images/blog/its-never-too-late-to-start-reading-a-teachers-journey-from-grammar-to-growth/05.webp" alt="Raghavi N" width="1067" height="1600" loading="lazy" decoding="async" />
 
 Ms. Raghavi. N,
 

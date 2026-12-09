@@ -4,6 +4,7 @@ seoTitle: "AI vs Human Intelligence: Brilliance or Convenience?"
 slug: "ai-vs-human-intelligence-are-we-trading-brilliance-for-convenience"
 date: 2025-09-12
 author: "Christy Priscilla Tamar"
+authorPhoto: "/images/blog/ai-vs-human-intelligence-are-we-trading-brilliance-for-convenience/04.webp"
 authorRole: "International Baccalaureate Primary Years Programme ICT Facilitator, The Indian Public School, Erode International"
 audience: ["educators"]
 curriculum: ["General"]
@@ -47,5 +48,3 @@ Ms.Christy Priscilla J
 IB-PYP  ICT Facilitator,
 
 The Indian Public School, Erode International.
-
-<img src="/images/blog/ai-vs-human-intelligence-are-we-trading-brilliance-for-convenience/04.webp" alt="Christy Priscilla Tamar" width="513" height="863" loading="lazy" decoding="async" />

@@ -4,6 +4,7 @@ seoTitle: "Student Agency Through Inquiry-Based Assessment"
 slug: "bringing-student-agency-to-life-through-inquiry-based-assessment"
 date: 2025-10-08
 author: "C. Suguna Saravanan"
+authorPhoto: "/images/blog/bringing-student-agency-to-life-through-inquiry-based-assessment/06.webp"
 authorRole: "International Baccalaureate Primary Years Programme Facilitator, The Indian Public School - Salem"
 audience: ["educators"]
 curriculum: ["IB PYP"]
@@ -101,8 +102,6 @@ When we move from “assessment done to students” to “assessment done with s
 When learners co-own their assessment, they don’t just learn for the grade — they learn for life.
 
 Blog By,
-
-<img src="/images/blog/bringing-student-agency-to-life-through-inquiry-based-assessment/06.webp" alt="C. Suguna Saravanan" width="316" height="506" loading="lazy" decoding="async" />
 
 Ms. C. Suguna. Sarvanan
 

@@ -3,6 +3,7 @@ title: "Judging Students – It’s Just Not Worth It!"
 slug: "judging-students-its-just-not-worth-it"
 date: 2025-07-09
 author: "Atul Runthala"
+authorPhoto: "/images/blog/judging-students-its-just-not-worth-it/04.webp"
 authorRole: "Principal, The Indian Public School CBSE, Erode"
 audience: ["educators"]
 curriculum: ["General"]
@@ -70,8 +71,6 @@ Call to Action:
 💡 Let’s challenge ourselves this week—pick one student you’ve silently judged, and take a step to know them better. Ask a question. Offer support. Rewrite the story you’ve held in your mind. And watch what happens.
 
 Let’s build schools where every child is believed in, not boxed in. Because judging students? It’s just not worth it.
-
-<img src="/images/blog/judging-students-its-just-not-worth-it/04.webp" alt="Atul Runthala" width="337" height="313" loading="lazy" decoding="async" />
 
 Mr. Atul Runthala
 

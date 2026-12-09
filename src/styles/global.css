@@ -271,3 +271,25 @@
   [data-reveal] { opacity: 1 !important; transform: none !important; }
   .btn:hover, .card-lift:hover, .card-lift:focus-within { transform: none !important; }
 }
+
+/* "In short" box on blog posts: same width as the post text, clearly highlighted. */
+.in-short {
+  position: relative;
+  padding: 1.35rem 1.5rem 1.4rem 1.6rem;
+  border-radius: 1.1rem;
+  background: linear-gradient(135deg, var(--color-leaf-50), var(--color-navy-50));
+  border: 1px solid var(--color-leaf-100);
+  border-left: 5px solid var(--color-leaf-500);
+  box-shadow: 0 12px 30px -22px rgb(11 37 54 / 0.45);
+  font-weight: 500;
+}
+.in-short-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-leaf-700);
+}

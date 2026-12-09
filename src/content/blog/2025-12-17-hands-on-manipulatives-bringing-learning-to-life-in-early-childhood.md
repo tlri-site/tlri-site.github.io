@@ -4,6 +4,7 @@ seoTitle: "Hands-On Manipulatives in Early Childhood Learning"
 slug: "hands-on-manipulatives-bringing-learning-to-life-in-early-childhood"
 date: 2025-12-17
 author: "Dhivya"
+authorPhoto: "/images/blog/hands-on-manipulatives-bringing-learning-to-life-in-early-childhood/06.webp"
 authorRole: "Early Years Facilitator, The Indian Public School, Salem"
 audience: ["educators"]
 curriculum: ["Early Years"]
@@ -143,8 +144,6 @@ Seeing the impact of hands-on manipulatives reaffirms why exploration-based lear
 Hands-on learning makes education real, inclusive, and joyful—exactly what early childhood learning should be.
 
 Blog By,
-
-<img src="/images/blog/hands-on-manipulatives-bringing-learning-to-life-in-early-childhood/06.webp" alt="Dhivya" width="1280" height="1268" loading="lazy" decoding="async" />
 
 Ms.Dhivya,
 

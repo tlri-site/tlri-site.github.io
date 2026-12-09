@@ -1,0 +1,74 @@
+---
+// Client behaviour shared by the Training pages:
+// tabs for the pathways, opening a course or pathway from the address (#anchor), and "Copy link".
+// Works with view transitions: everything is set up again on each astro:page-load.
+---
+
+<script>
+  // A link can point at a course, a pathway, or a heading inside a pathway (for example from search).
+  const openFromHash = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (!id) return;
+    const el = document.getElementById(id);
+    if (!el) return;
+    const panel = el.closest<HTMLElement>('[data-tab-panel]');
+    if (panel) document.querySelector<HTMLButtonElement>(`[role="tab"][aria-controls="${panel.id}"]`)?.click();
+    const details = el.closest('details');
+    if (details) details.open = true;
+    if (panel || details) el.scrollIntoView({ block: 'start' });
+  };
+
+  // Registered once, not on every page load, so it never stacks up.
+  window.addEventListener('hashchange', openFromHash);
+
+  document.addEventListener('astro:page-load', () => {
+    const tabsRoot = document.querySelector<HTMLElement>('[data-tabs]');
+    if (tabsRoot) {
+      tabsRoot.classList.add('tabs-ready');
+      const tabs = Array.from(tabsRoot.querySelectorAll<HTMLButtonElement>('[role="tab"]'));
+      const panels = Array.from(tabsRoot.querySelectorAll<HTMLElement>('[data-tab-panel]'));
+      const select = (id: string, focus = false) => {
+        tabs.forEach((t) => {
+          const on = t.getAttribute('aria-controls') === id;
+          t.setAttribute('aria-selected', String(on));
+          t.tabIndex = on ? 0 : -1;
+          if (on && focus) t.focus();
+        });
+        panels.forEach((p) => (p.hidden = p.id !== id));
+      };
+      tabs.forEach((t, i) => {
+        t.addEventListener('click', () => {
+          const id = t.getAttribute('aria-controls')!;
+          select(id);
+          // Keep a link to a heading inside this panel; otherwise point the address at the panel.
+          const current = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+          if (!current || current.closest('[data-tab-panel]')?.id !== id) history.replaceState(history.state, '', `#${id}`);
+        });
+        t.addEventListener('keydown', (e) => {
+          const dir = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+          if (!dir) return;
+          e.preventDefault();
+          const next = tabs[(i + dir + tabs.length) % tabs.length];
+          next.click();
+          next.focus();
+        });
+      });
+      if (tabs.length) select(tabs[0].getAttribute('aria-controls')!);
+    }
+
+    openFromHash();
+
+    document.querySelectorAll<HTMLAnchorElement>('[data-copy-link]').forEach((a) => {
+      a.addEventListener('click', async (e) => {
+        e.preventDefault();
+        const url = new URL(a.getAttribute('href')!, location.href).href;
+        try {
+          await navigator.clipboard.writeText(url);
+          a.textContent = 'Link copied';
+        } catch {
+          location.hash = new URL(url).hash;
+        }
+      });
+    });
+  });
+</script>

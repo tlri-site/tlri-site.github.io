@@ -6,6 +6,7 @@ import { getCollection } from 'astro:content';
 import { allPosts, postUrl, postDate } from '../lib/blog';
 import { allWebinars, webinarUrl, webinarDate } from '../lib/webinars';
 import site from '../data/site.json';
+import { offeringUrl } from '../lib/offerings';
 
 const posts = await allPosts();
 const webinars = await allWebinars();
@@ -20,18 +21,21 @@ const groups = [
     title: 'Main pages',
     links: [
       { href: '/', label: 'Home' },
-      { href: '/work-with-us/', label: 'Work With Us' },
+      { href: '/training/', label: 'Training' },
+      { href: '/enquire/', label: 'Enquire' },
       { href: '/about/', label: 'About' },
       { href: '/contact/', label: 'Contact' },
       { href: '/events/', label: 'Events' },
       { href: '/webinars/', label: 'Webinars' },
-      { href: '/resources/', label: 'Resource library' },
+      { href: '/resources/', label: 'Resources' },
+      { href: '/knowledge-hub/', label: 'Knowledge Hub' },
+      { href: '/podcasts/', label: 'Podcasts' },
       { href: '/blog/', label: 'Blog: The Learning Loop' },
       { href: '/search/', label: 'Search' },
       { href: '/privacy/', label: 'Privacy' },
     ],
   },
-  { title: 'Curriculum hubs', links: site.curricula.map((c) => ({ href: `/${c.slug}/`, label: c.name })) },
+  { title: 'Knowledge Hub by curriculum', links: site.curricula.map((c) => ({ href: `/knowledge-hub/#${c.slug}`, label: c.name })) },
 ];
 ---
 
@@ -52,14 +56,14 @@ const groups = [
       ))
     }
     <section aria-labelledby="sm-work">
-      <h2 id="sm-work" class="text-2xl">Work With Us</h2>
+      <h2 id="sm-work" class="text-2xl">Training</h2>
       {
         kinds.map((k) => (
           <>
             <h3 class="mt-5 font-sans text-sm font-semibold uppercase tracking-[0.12em] text-ember-700">{k.label}</h3>
             <ul class="mt-2 space-y-1">
               {offerings.filter((o) => o.data.kind === k.kind).map((o) => (
-                <li><a href={`/work-with-us/#${o.data.anchor}`} class="inline-flex min-h-10 items-center text-navy-800 underline-offset-4 hover:text-ember-700 hover:underline">{o.data.title}{k.kind === 'pathway' ? ' pathway' : ''}</a></li>
+                <li><a href={offeringUrl(o)} class="inline-flex min-h-10 items-center text-navy-800 underline-offset-4 hover:text-ember-700 hover:underline">{o.data.title}{k.kind === 'pathway' ? ' pathway' : ''}</a></li>
               ))}
             </ul>
           </>
@@ -74,7 +78,7 @@ const groups = [
       {
         posts.map((p) => (
           <li class="border-b border-line py-3">
-            <a href={postUrl(p)} class="text-navy-800 underline-offset-4 hover:text-ember-700 hover:underline">{p.data.title}</a>
+            <a href={postUrl(p)} class="inline-flex min-h-10 items-center text-navy-800 underline-offset-4 hover:text-ember-700 hover:underline">{p.data.title}</a>
             <span class="mt-0.5 block text-sm text-muted">{p.data.author} · {postDate(p)}</span>
           </li>
         ))
@@ -88,7 +92,7 @@ const groups = [
       {
         webinars.map((w) => (
           <li class="border-b border-line py-3">
-            <a href={webinarUrl(w)} class="text-navy-800 underline-offset-4 hover:text-ember-700 hover:underline">{w.data.title}</a>
+            <a href={webinarUrl(w)} class="inline-flex min-h-10 items-center text-navy-800 underline-offset-4 hover:text-ember-700 hover:underline">{w.data.title}</a>
             <span class="mt-0.5 block text-sm text-muted">{[w.data.theme ?? w.data.series, webinarDate(w)].filter(Boolean).join(' · ')}</span>
           </li>
         ))

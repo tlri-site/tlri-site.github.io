@@ -59,7 +59,7 @@ const video = {
       {
         curriculum.map((c) => (
           <li>
-            <a href={`/${hubFor(c)?.slug ?? 'every-educator'}/`} class="inline-flex min-h-9 items-center rounded-full bg-navy-50 px-3 font-medium text-navy-800 ring-1 ring-navy-100">
+            <a href={`/knowledge-hub/#${hubFor(c)?.slug ?? 'every-educator'}`} class="inline-flex min-h-9 items-center rounded-full bg-navy-50 px-3 font-medium text-navy-800 ring-1 ring-navy-100">
               {hubFor(c)?.name ?? c}
             </a>
           </li>

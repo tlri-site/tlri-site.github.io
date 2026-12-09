@@ -4,6 +4,7 @@ seoTitle: "Intellectual Grooming for Critical Thinking and EQ"
 slug: "intellectual-grooming-for-critical-thinking-and-emotional-intelligence"
 date: 2025-10-22
 author: "Cynthia Shirley"
+authorPhoto: "/images/blog/intellectual-grooming-for-critical-thinking-and-emotional-intelligence/05.webp"
 authorRole: "Math Facilitator and Grade 8 Lead, The Indian Public School, Erode CBSE"
 audience: ["educators"]
 curriculum: ["General"]
@@ -76,8 +77,6 @@ Intellectual grooming is not a destination but an ongoing process of self-evolut
 As educators and lifelong learners, our mission goes beyond transmitting knowledge.
 
  “We must groom not just intellects, but identities—cultivating minds that question, hearts that understand, and spirits that uplift. That is the essence of true education.”
-
-<img src="/images/blog/intellectual-grooming-for-critical-thinking-and-emotional-intelligence/05.webp" alt="Cynthia Shirley" width="385" height="569" loading="lazy" decoding="async" />
 
 Blog by-
 

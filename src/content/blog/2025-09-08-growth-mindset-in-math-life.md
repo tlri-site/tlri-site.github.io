@@ -3,6 +3,7 @@ title: "Growth Mindset in Math & Life"
 slug: "growth-mindset-in-math-life"
 date: 2025-09-08
 author: "Sriram C"
+authorPhoto: "/images/blog/growth-mindset-in-math-life/03.webp"
 authorRole: "Secondary Math Facilitator, The Indian Public School - Erode (CBSE)"
 audience: ["educators","students"]
 curriculum: ["General"]
@@ -126,5 +127,3 @@ Mr. Sriram. C
 Secondary Math Facilitator,
 
 TIPS, Erode, CBSE
-
-<img src="/images/blog/growth-mindset-in-math-life/03.webp" alt="Sriram C" width="268" height="223" loading="lazy" decoding="async" />

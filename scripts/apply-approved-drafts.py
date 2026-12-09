@@ -34,6 +34,7 @@ AUTHOR_PORTRAITS = {"/images/blog/you-are-your-only-competition/05.webp"}  # sam
 
 images, summaries, faq = {}, {}, []
 portraits = 0
+portrait_paths = []
 for row in wb["Image descriptions"].iter_rows(min_row=2, values_only=True):
     _pic, _blog, path, draft, ok, mine = (list(row) + [None] * 6)[:6]
     if not path or not approved(ok):
@@ -42,6 +43,7 @@ for row in wb["Image descriptions"].iter_rows(min_row=2, values_only=True):
     if not value or path in AUTHOR_PORTRAITS:
         value = author_of.get(path.split("/")[3], "")
         portraits += 1
+        portrait_paths.append(path)
     if value:
         images[path] = value
 for row in wb["In short"].iter_rows(min_row=2, values_only=True):
@@ -60,6 +62,8 @@ def write(path, data):
 
 write(ROOT / "scripts" / "blog-image-descriptions.json", images)
 write(ROOT / "scripts" / "blog-in-short.json", summaries)
+# Author portraits are shown small beside the author name, not inside the post.
+write(ROOT / "scripts" / "blog-author-portraits.json", sorted(portrait_paths))
 write(ROOT / "src" / "data" / "faq-work-with-us.json", faq)
 print(f"Approved: {len(images)} image descriptions ({portraits} author portraits named), {len(summaries)} summaries, {len(faq)} FAQ items.")
 print("Next: node scripts/import-blog.mjs, then build.")

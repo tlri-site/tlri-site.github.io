@@ -3,6 +3,7 @@ title: "Ninaivugal – Where Every Memory Became a Story"
 slug: "ninaivugal-where-every-memory-became-a-story"
 date: 2025-08-08
 author: "Abhinaya"
+authorPhoto: "/images/blog/ninaivugal-where-every-memory-became-a-story/02.webp"
 authorRole: ""
 audience: ["educators"]
 curriculum: ["General"]
@@ -76,8 +77,6 @@ But it’s only the beginning of their journey.
 To my dear learners, thank you for trusting me with your stories. I hope you’ll carry them with you, no matter where you go.
 
 Link : [https://theindianpublicschool.aflip.in/NINAIVUKAL-TRICHY-GR5](https://theindianpublicschool.aflip.in/NINAIVUKAL-TRICHY-GR5)
-
-<img src="/images/blog/ninaivugal-where-every-memory-became-a-story/02.webp" alt="Abhinaya" width="811" height="1062" loading="lazy" decoding="async" />
 
 With all my heart,
 Abinaya.

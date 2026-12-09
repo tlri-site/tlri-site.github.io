@@ -4,6 +4,7 @@ seoTitle: "How Expectations Put Hidden Pressure on Children"
 slug: "the-hidden-pressure-on-children-how-expectations-affect-young-minds"
 date: 2025-08-18
 author: "Mehala Rajendran"
+authorPhoto: "/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/06.webp"
 authorRole: "International Baccalaureate Primary Years Programme Facilitator, The Indian Public School, Erode"
 audience: ["parents","educators"]
 curriculum: ["General"]
@@ -169,5 +170,3 @@ Ms. Mehala Rajendran
 IB PYP Facilitator, Erode
 
 The Indian Public School
-
-<img src="/images/blog/the-hidden-pressure-on-children-how-expectations-affect-young-minds/06.webp" alt="Mehala Rajendran" width="351" height="351" loading="lazy" decoding="async" />

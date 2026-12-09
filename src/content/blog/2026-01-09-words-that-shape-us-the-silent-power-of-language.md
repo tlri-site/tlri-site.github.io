@@ -3,6 +3,7 @@ title: "Words That Shape Us: The Silent Power of Language"
 slug: "words-that-shape-us-the-silent-power-of-language"
 date: 2026-01-09
 author: "Atul Runthala"
+authorPhoto: "/images/blog/words-that-shape-us-the-silent-power-of-language/04.webp"
 authorRole: "Principal, The Indian Public School - Erode CBSE"
 audience: ["educators"]
 curriculum: ["General"]
@@ -62,8 +63,6 @@ As members of a learning community, it is worth pausing to observe the words we 
 Because in the end, the language we use today quietly shapes the person we become tomorrow.
 
                     “Because every word we speak is a brick in the foundation of who we become.”
-
-<img src="/images/blog/words-that-shape-us-the-silent-power-of-language/04.webp" alt="Atul Runthala" width="337" height="313" loading="lazy" decoding="async" />
 
 Blog By,
 

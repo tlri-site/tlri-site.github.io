@@ -4,6 +4,7 @@ seoTitle: "The Power of “We”: Transforming Classrooms Together"
 slug: "the-power-of-we-transforming-classrooms-through-collective-growth"
 date: 2025-07-09
 author: "Bharathi J. R."
+authorPhoto: "/images/blog/the-power-of-we-transforming-classrooms-through-collective-growth/04.webp"
 authorRole: "Academic Coordinator, International Baccalaureate Primary Years Programme, The Indian Public School - Salem"
 audience: ["educators"]
 curriculum: ["General"]
@@ -79,8 +80,6 @@ Start with something simple. The next time you plan a lesson or talk to your cla
 Invite collaboration. Empower ownership. Celebrate progress—together.
 
 Because in classrooms where “We” is the norm, success is never solitary—it’s shared, meaningful, and lasting
-
-<img src="/images/blog/the-power-of-we-transforming-classrooms-through-collective-growth/04.webp" alt="Bharathi J. R." width="520" height="480" loading="lazy" decoding="async" />
 
 Ms. Bharathi J,R.
 

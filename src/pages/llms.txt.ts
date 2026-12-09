@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import site from '../data/site.json';
 import { allPosts, postUrl } from '../lib/blog';
 import { allWebinars, webinarUrl } from '../lib/webinars';
+import { offeringUrl } from '../lib/offerings';
 
 // /llms.txt: a plain Markdown guide to the site for AI tools (https://llmstxt.org).
 // Everything here comes from site.json and the content collections, so it stays current.
@@ -31,20 +32,22 @@ export async function GET(context: APIContext) {
     '',
     link('Home', '/', 'Start here: curriculum hubs, latest blog posts, webinars and events.'),
     link('About', '/about/', `Who we are and the team behind ${site.shortName}.`),
-    link('Work with us', '/work-with-us/', 'Courses, school partnerships and curriculum pathways.'),
+    link('Training', '/training/', 'Mastery Miles, The Learning Edge, Training NEXUS, Micro PDs (short courses), curriculum pathways and school partnerships.'),
+    link('Enquire', '/enquire/', 'Contact form for courses, pathways and partnerships.'),
+    link('Knowledge Hub', '/knowledge-hub/', 'Lesson plans, activities and other resources, curriculum by curriculum.'),
     link('Contact', '/contact/', `Email ${site.email} and the school address.`),
     link('Search', '/search/', 'Search every blog post, resource and webinar.'),
     '',
     '## Curriculum hubs',
     '',
-    ...site.curricula.map((c) => link(c.name, `/${c.slug}/`, c.intro)),
+    ...site.curricula.map((c) => link(c.name, `/knowledge-hub/#${c.slug}`, c.intro)),
     '',
     '## Courses and training',
     '',
     ...offerings.map((o) => {
       const extra = [o.data.duration, o.data.mode].filter(Boolean).join(', ');
       const note = `${KIND_LABEL[o.data.kind]}. ${o.data.summary}${extra ? ` (${extra})` : ''}`;
-      return link(o.data.title, `/work-with-us/#${o.data.anchor}`, note);
+      return link(o.data.title, offeringUrl(o), note);
     }),
     '',
     '## Blog: The Learning Loop',

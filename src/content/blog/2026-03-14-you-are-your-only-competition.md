@@ -3,6 +3,7 @@ title: "You Are Your Only Competition"
 slug: "you-are-your-only-competition"
 date: 2026-03-14
 author: "Madan Kumar PC"
+authorPhoto: "/images/blog/you-are-your-only-competition/05.webp"
 authorRole: "Future Pathways Head and Trainer, TIPS Learning and Research Institute - The Indian Public School"
 audience: ["students","educators"]
 curriculum: ["General"]
@@ -92,8 +93,6 @@ At the end of the day, other people aren’t your benchmarks. They are just peop
 The best feeling in the world isn’t standing on a podium looking down at the people you beat. It’s that quiet moment of realization when you look in the mirror and see that you’ve become the person you once thought you could never be. That is the only victory that lasts.
 
 Blog By,
-
-<img src="/images/blog/you-are-your-only-competition/05.webp" alt="Madan Kumar PC" width="340" height="333" loading="lazy" decoding="async" />
 
 Mr.Madankumar.P.C
 

@@ -6,10 +6,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import SocialButtons from '../components/SocialButtons.astro';
 import NextEvent from '../components/NextEvent.astro';
 import AboutSections from '../components/AboutSections.astro';
+import ResourceCards from '../components/ResourceCards.astro';
+import TrainingCards from '../components/TrainingCards.astro';
 import site from '../data/site.json';
 import heroPhoto from '../assets/photos/teachers-group-work.jpg';
 import sidePhoto from '../assets/photos/workshop-table.jpg';
-import teaserPhoto from '../assets/photos/teachers-laptops.jpg';
 
 // Latest additions: shown only when there is something to show (no empty boxes).
 const byDate = <T extends { data: Record<string, any> }>(items: T[], key: string) =>
@@ -24,14 +25,7 @@ const latest = [
   latestBlog && { kind: 'New blog', title: latestBlog.data.title, href: postUrl(latestBlog) },
 ].filter(Boolean) as { kind: string; title: string; href: string }[];
 
-// One colour per curriculum, all from the logo. Text colours keep at least 4.5:1 contrast.
-const accents = [
-  'from-navy-900 to-navy-700 text-white',
-  'from-ember-700 to-ember-600 text-white',
-  'from-[#3f5912] to-leaf-700 text-white',
-  'from-leaf-500 to-[#cfe59a] text-navy-900',
-  'from-navy-700 to-navy-600 text-white',
-];
+
 ---
 
 <BaseLayout>
@@ -56,7 +50,7 @@ const accents = [
         </p>
         <div class="mt-9 flex flex-wrap gap-3">
           <a href="/resources/" class="btn btn-primary">Explore resources <span aria-hidden="true">→</span></a>
-          <a href="/work-with-us/" class="btn btn-ghost">Work with us</a>
+          <a href="/training/" class="btn btn-ghost">Explore training</a>
         </div>
       </div>
 
@@ -85,39 +79,14 @@ const accents = [
     </div>
   </section>
 
-  <!-- Choose your curriculum -->
-  <section class="container-page py-20 sm:py-24" aria-labelledby="choose">
+  <!-- Resources -->
+  <section class="container-page py-20 sm:py-24" aria-labelledby="resources-h">
     <div class="max-w-2xl" data-reveal>
-      <p class="eyebrow">Start here</p>
-      <h2 id="choose" class="mt-3 text-3xl sm:text-4xl">Choose your curriculum</h2>
-      <p class="mt-4 text-lg text-muted">Each curriculum has its own home: lesson plans, activities, ideas, recordings and blogs, in your stage names.</p>
+      <p class="eyebrow">Resources</p>
+      <h2 id="resources-h" class="mt-3 text-3xl sm:text-4xl">Free resources for your classroom</h2>
+      <p class="mt-4 text-lg text-muted">Lesson plans and activities by curriculum, recorded webinars, blogs and podcasts. All free.</p>
     </div>
-    <ul class="mt-10 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5" data-reveal-group>
-      {
-        site.curricula.map((c, i) => (
-          <li data-reveal class={i === site.curricula.length - 1 ? "col-span-2 lg:col-span-1" : undefined}>
-            <a
-              href={`/${c.slug}/`}
-              data-pointer-card
-              class:list={[
-                'brand-surface group relative flex h-full min-h-40 flex-col sm:min-h-44 overflow-hidden rounded-[1.4rem] bg-gradient-to-br p-5 shadow-lg sm:p-6 shadow-navy-900/10',
-                'transition-[transform,box-shadow] duration-300 ease-[var(--ease-soft)] hover:shadow-2xl hover:shadow-navy-900/25 will-change-transform',
-                accents[i],
-              ]}>
-              <span
-                aria-hidden="true"
-                class="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100 bg-[radial-gradient(16rem_circle_at_var(--mx,50%)_var(--my,50%),rgb(255_255_255/0.22),transparent_60%)]"
-              />
-              <span class="relative text-sm font-medium">{c.blurb}</span>
-              <span class="relative mt-auto pt-6 font-serif text-[1.35rem] sm:text-2xl font-semibold leading-tight">{c.name}</span>
-              <span class="relative mt-3 inline-flex items-center gap-1.5 text-sm font-semibold">
-                Open hub <span aria-hidden="true" class="transition-transform duration-300 group-hover:translate-x-1">→</span>
-              </span>
-            </a>
-          </li>
-        ))
-      }
-    </ul>
+    <div class="mt-10"><ResourceCards /></div>
   </section>
 
   {
@@ -163,42 +132,21 @@ const accents = [
     </div>
   </section>
 
+  <!-- Training -->
+  <section class="container-page py-20 sm:py-24" aria-labelledby="training-h">
+    <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between" data-reveal>
+      <div class="max-w-2xl">
+        <p class="eyebrow">Training</p>
+        <h2 id="training-h" class="mt-3 text-3xl sm:text-4xl">Training for teachers and whole schools</h2>
+        <p class="mt-4 text-lg text-muted">Masterclasses, conferences, training days, short certified courses and curriculum pathways.</p>
+      </div>
+      <a href="/training/" class="btn btn-ghost shrink-0">All training <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="mt-10"><TrainingCards /></div>
+  </section>
+
   <!-- About TLRI: story, founder and team (also on /about/) -->
   <AboutSections />
-
-  <!-- Work with us teaser -->
-  <section class="container-page py-20 sm:py-24" aria-labelledby="work">
-    <div class="grid items-center gap-12 lg:grid-cols-2">
-      <div class="relative order-last lg:order-first" data-reveal>
-        <Image
-          src={teaserPhoto}
-          alt="Teachers learning together on laptops during a TLRI course"
-          widths={[480, 720, 960]}
-          sizes="(min-width: 1024px) 560px, 92vw"
-          class="aspect-[5/4] w-full rounded-[1.75rem] object-cover shadow-xl shadow-navy-900/15"
-        />
-        <div aria-hidden="true" class="absolute -right-4 -top-4 h-20 w-20 rounded-2xl bg-ember-500/85"></div>
-      </div>
-      <div data-reveal>
-        <p class="eyebrow">Work with us</p>
-        <h2 id="work" class="mt-3 text-3xl sm:text-4xl">Training for teachers and whole schools</h2>
-        <p class="mt-5 text-lg text-muted">
-          Short certified courses for educators. Term, annual and customised partnerships for schools. Training pathways for CBSE, IB PYP,
-          Cambridge and Early Years teams.
-        </p>
-        <div class="mt-8 grid gap-3 sm:grid-cols-2">
-          <a href="/work-with-us/#courses" class="card card-lift p-5">
-            <span class="block font-serif text-xl font-semibold text-navy-900">I am an educator</span>
-            <span class="mt-1 block text-[0.95rem] text-muted">See courses and certificates →</span>
-          </a>
-          <a href="/work-with-us/#partnerships" class="card card-lift p-5">
-            <span class="block font-serif text-xl font-semibold text-navy-900">I lead a school</span>
-            <span class="mt-1 block text-[0.95rem] text-muted">See partnerships and pathways →</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- Community -->
   <section class="container-page" aria-labelledby="community">

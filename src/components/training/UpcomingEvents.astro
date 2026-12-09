@@ -1,0 +1,63 @@
+---
+// Upcoming events of one series. Like NextEvent, the date check also runs in the visitor's
+// browser, so an event disappears on its own once it has started, without a rebuild.
+// Shows nothing when there is no upcoming event.
+import { getCollection } from 'astro:content';
+
+interface Props {
+  /** The events collection's series value, for example "Mastery Miles". */
+  series: string;
+}
+const { series } = Astro.props;
+
+const now = Date.now();
+const upcoming = (await getCollection('events'))
+  .filter((e) => e.data.series === series && Date.parse(e.data.startDateTime) > now)
+  .sort((a, b) => Date.parse(a.data.startDateTime) - Date.parse(b.data.startDateTime));
+
+const fmt = (iso: string) =>
+  new Intl.DateTimeFormat('en-IN', {
+    weekday: 'short', day: 'numeric', month: 'long', year: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'Asia/Kolkata',
+  }).format(new Date(iso)) + ' IST';
+---
+
+{
+  upcoming.length > 0 && (
+    <section class="container-page pt-16" aria-labelledby="upcoming-h" data-training-upcoming hidden>
+      <p class="eyebrow">Coming up</p>
+      <h2 id="upcoming-h" class="mt-3 text-3xl sm:text-4xl">Upcoming</h2>
+      <div class="mt-6 space-y-4">
+        {upcoming.map((e) => (
+          <article class="card flex flex-col gap-4 p-6 sm:flex-row sm:items-center sm:justify-between" data-start={e.data.startDateTime} hidden>
+            <div>
+              <h3 class="text-2xl">{e.data.title}</h3>
+              <p class="mt-2 text-muted">
+                {fmt(e.data.startDateTime)} · {e.data.mode}
+                {e.data.speakers.length > 0 && <> · {e.data.speakers.join(', ')}</>}
+              </p>
+            </div>
+            {e.data.registrationLink && (
+              <a href={e.data.registrationLink} target="_blank" rel="noopener" class="btn btn-accent shrink-0">
+                Register
+              </a>
+            )}
+          </article>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+<script>
+  document.addEventListener('astro:page-load', () => {
+    const wrap = document.querySelector<HTMLElement>('[data-training-upcoming]');
+    if (!wrap) return;
+    let any = false;
+    wrap.querySelectorAll<HTMLElement>('[data-start]').forEach((el) => {
+      const future = Date.parse(el.dataset.start!) > Date.now();
+      el.hidden = !future;
+      any ||= future;
+    });
+    wrap.hidden = !any;
+  });
+</script>

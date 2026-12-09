@@ -33,6 +33,8 @@ const posts = JSON.parse(readFileSync(join(here, 'blog-posts.json'), 'utf8'));
 const readJson = (name) => (existsSync(join(here, name)) ? JSON.parse(readFileSync(join(here, name), 'utf8')) : {});
 const imageDescriptions = readJson('blog-image-descriptions.json'); // { "/images/blog/<slug>/01.webp": "..." }
 const inShort = readJson('blog-in-short.json'); // { "<slug>": "..." }
+const portraitList = existsSync(join(here, 'blog-author-portraits.json')) ? JSON.parse(readFileSync(join(here, 'blog-author-portraits.json'), 'utf8')) : [];
+const portraits = new Set(portraitList); // author photos: shown beside the name, not in the post
 const only = process.argv.find((a) => a.startsWith('--row='))?.slice(6);
 
 // ---------- helpers ----------
@@ -215,6 +217,7 @@ for (const post of posts) {
 
   // Images: copy each one onto the new site.
   let n = 0;
+  let authorPhoto = '';
   for (const img of [...root.querySelectorAll('img')]) {
     const src = img.getAttribute('src') || '';
     const got = await getImageBytes(src);
@@ -244,6 +247,15 @@ for (const post of posts) {
     for (const a of [...img.attributes]) img.removeAttribute(a.name);
     img.setAttribute('src', `/images/blog/${slug}/${name}`);
     img.setAttribute('alt', alt);
+    if (portraits.has(`/images/blog/${slug}/${name}`)) {
+      // The author's photo: keep the file, show it small in the post header instead.
+      if (!authorPhoto) authorPhoto = `/images/blog/${slug}/${name}`;
+      const parent = img.parentElement;
+      img.remove();
+      if (parent && parent !== root && !parent.textContent.trim() && !parent.querySelector('img')) parent.remove();
+      r.images++;
+      continue;
+    }
     if (size?.width) {
       img.setAttribute('width', String(size.width));
       img.setAttribute('height', String(size.height));
@@ -294,6 +306,7 @@ for (const post of posts) {
     `slug: ${yaml(slug)}`,
     `date: ${y}-${m}-${d}`,
     `author: ${yaml(post.author)}`,
+    authorPhoto ? `authorPhoto: ${yaml(authorPhoto)}` : null,
     `authorRole: ${yaml(post.authorRole || '')}`,
     `audience: ${yaml(post.audience)}`,
     `curriculum: ${yaml(post.curriculum)}`,

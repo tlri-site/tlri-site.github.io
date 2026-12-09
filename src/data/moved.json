@@ -1,59 +1,59 @@
 {
-  "_note": "Old tlriindia.com pages (not blog posts) and where they now live. Each gets a short 'this page has moved' page (PRD F7). Blog posts keep their exact address; the only blog address here is the duplicate copy of a post (row 51 in the PRD), which forwards to the original.",
+  "_note": "Old tlriindia.com pages (not blog posts) and where they now live. Each gets a short 'this page has moved' page (PRD F7). Blog posts keep their exact address; the only blog address here is the duplicate copy of a post (row 51 in the PRD), which forwards to the original. Curriculum hubs (/cbse/ and others) now forward to their Knowledge Hub tab.",
   "pages": [
     {
       "from": "courses",
-      "to": "/work-with-us/#courses",
+      "to": "/training/micro-pds/",
       "title": "Courses"
     },
     {
       "from": "training-course",
-      "to": "/work-with-us/#concept-based-approach",
+      "to": "/training/micro-pds/#concept-based-approach",
       "title": "Re-Imagine Classrooms through Concept-Based Approach"
     },
     {
       "from": "tlri-long-course",
-      "to": "/work-with-us/#early-childhood-development",
+      "to": "/training/micro-pds/#early-childhood-development",
       "title": "Early Childhood Development Course"
     },
     {
       "from": "nlp-in-action",
-      "to": "/work-with-us/#nlp-in-action",
+      "to": "/training/micro-pds/#nlp-in-action",
       "title": "NLP in Action"
     },
     {
       "from": "ai-for-educators",
-      "to": "/work-with-us/#courses",
+      "to": "/training/micro-pds/",
       "title": "AI for Educators"
     },
     {
       "from": "cbse-training-ecosystem",
-      "to": "/work-with-us/#cbse-pathway",
+      "to": "/training/curriculum-pathways/#cbse-pathway",
       "title": "CBSE Training Pathways"
     },
     {
       "from": "ib-pyp-training-pathways",
-      "to": "/work-with-us/#ib-pyp-pathway",
+      "to": "/training/curriculum-pathways/#ib-pyp-pathway",
       "title": "IB PYP Training Pathways"
     },
     {
       "from": "ib-pyp-foundation-course",
-      "to": "/work-with-us/#ib-pyp-pathway",
+      "to": "/training/curriculum-pathways/#ib-pyp-pathway",
       "title": "IB PYP Foundation Course"
     },
     {
       "from": "training-nexus",
-      "to": "/events/",
+      "to": "/training/training-nexus/",
       "title": "Training Nexus"
     },
     {
       "from": "virtual-conference",
-      "to": "/events/",
+      "to": "/training/learning-edge/",
       "title": "The Learning Edge Virtual Conference"
     },
     {
       "from": "masterclass-series",
-      "to": "/events/",
+      "to": "/training/mastery-miles/",
       "title": "Masterclass Series"
     },
     {
@@ -75,6 +75,31 @@
       "from": "2026/10/30/when-a-child-repeats-a-shocking-word-what-are-they-really-trying-to-tell-us-2",
       "to": "/2026/10/30/when-a-child-repeats-a-shocking-word-what-are-they-really-trying-to-tell-us/",
       "title": "When a Child Repeats a Shocking Word"
+    },
+    {
+      "from": "cbse",
+      "to": "/knowledge-hub/#cbse",
+      "title": "CBSE resources"
+    },
+    {
+      "from": "cambridge",
+      "to": "/knowledge-hub/#cambridge",
+      "title": "Cambridge resources"
+    },
+    {
+      "from": "ib-pyp",
+      "to": "/knowledge-hub/#ib-pyp",
+      "title": "IB PYP resources"
+    },
+    {
+      "from": "early-years",
+      "to": "/knowledge-hub/#early-years",
+      "title": "Early Years resources"
+    },
+    {
+      "from": "every-educator",
+      "to": "/knowledge-hub/#every-educator",
+      "title": "For Every Educator resources"
     }
   ]
 }

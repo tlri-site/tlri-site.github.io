@@ -6,14 +6,15 @@ import SocialButtons from './SocialButtons.astro';
 
 const year = new Date().getFullYear();
 const explore = [
-  { href: '/resources/', label: 'Resource library' },
+  { href: '/knowledge-hub/', label: 'Knowledge Hub' },
   { href: '/webinars/', label: 'Webinars' },
   { href: '/blog/', label: 'Blog: The Learning Loop' },
   { href: '/events/', label: 'Events' },
   { href: '/search/', label: 'Search' },
 ];
 const tlri = [
-  { href: '/work-with-us/', label: 'Work With Us' },
+  { href: '/training/', label: 'Training' },
+  { href: '/enquire/', label: 'Enquire' },
   { href: '/about/', label: 'About' },
   { href: '/contact/', label: 'Contact' },
   { href: '/privacy/', label: 'Privacy' },
@@ -38,7 +39,7 @@ const tlri = [
     <nav aria-label="Curricula" class="md:col-span-2">
       <h2 class="font-sans text-sm font-semibold uppercase tracking-[0.12em] text-leaf-500">Curricula</h2>
       <ul class="mt-4 space-y-2.5">
-        {site.curricula.map((c) => <li><a class="hover:text-white" href={`/${c.slug}/`}>{c.name}</a></li>)}
+        {site.curricula.map((c) => <li><a class="hover:text-white" href={`/knowledge-hub/#${c.slug}`}>{c.name}</a></li>)}
       </ul>
     </nav>
     <nav aria-label="Explore" class="md:col-span-3">
