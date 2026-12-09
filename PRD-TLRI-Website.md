@@ -348,9 +348,9 @@ Before the switch over: keep the WordPress.com site reachable at its wordpress.c
 | Item | Use this everywhere |
 |---|---|
 | Headline number | 400+ teachers trained thrice a year |
-| Founder | Dr. Shivkumar Chinnusamy, Managing Director, TIPS |
-| Team | Tannu Jain: Trainer and Core Team member (website, LinkedIn, Instagram) |
-| | Madan Kumar PC: Future Pathways Head and Trainer (pcmadankumar.github.io, LinkedIn, Instagram @pcmadankumar) |
+| Founder | Dr. Shivkumar Chinnusamy, Managing Director, The Indian Public School - Erode, Salem and Trichy Campuses |
+| Team | Tannu Jain: Professional Learning Programme Coordinator (website, LinkedIn, Instagram) |
+| | Madan Kumar PC: Professional Learning Programme Lead; Future Pathways Head (two lines on the team card; on the TLRI site only) (pcmadankumar.github.io, LinkedIn, Instagram @pcmadankumar) |
 | | Kavitha Ramesh: Early Years Coordinator and Trainer (LinkedIn) |
 | Email | tlri@tipse.info |
 | Address | TIPS Learning and Research Institute, The Indian Public School, Senapathypalayam, Chennimalai Road, Goundachipalayam Post, Erode 638112, Tamil Nadu |
@@ -383,6 +383,7 @@ Before the switch over: keep the WordPress.com site reachable at its wordpress.c
 | 9 Dec 2026 | SEO and AI search: structured data, RSS, llms.txt, sitemap page. Light and dark mode switch. Curriculum strip removed from the header. |
 | 9 Dec 2026 | The About content also appears on the home page. Bharathi J. R. removed from the team list (role on her blog post updated). Team links as icons. |
 | 9 Dec 2026 | New menu: Resources (Webinars, Blogs, Podcasts, Knowledge Hub), Training, About. Training has five cards with partnerships and FAQ on the same page. Podcasts "coming soon". Enquiry form on the site through Web3Forms. Home shows Resources and Training cards instead of curriculum cards. |
+| 9 Dec 2026 | Roles on the team cards and on their blog posts: Dr. Shivkumar Chinnusamy, Managing Director, The Indian Public School - Erode, Salem and Trichy Campuses; Madan Kumar PC, Professional Learning Programme Lead and Future Pathways Head (TLRI site only); Tannu Jain, Professional Learning Programme Coordinator. |
 
 ---
 

@@ -4,7 +4,7 @@ slug: "your-digital-stuff-is-a-mess-lets-fix-it"
 date: 2025-07-02
 author: "Madan Kumar PC"
 authorPhoto: "/images/blog/your-digital-stuff-is-a-mess-lets-fix-it/04.webp"
-authorRole: "Future Pathways Head and Trainer, The Indian Public School"
+authorRole: "Professional Learning Programme Lead, Future Pathways Head"
 audience: ["educators"]
 curriculum: ["General"]
 theme: ["Technology"]

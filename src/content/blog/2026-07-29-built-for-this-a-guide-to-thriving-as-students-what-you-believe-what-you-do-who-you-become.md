@@ -4,7 +4,7 @@ seoTitle: "Built for This: A Guide to Thriving as a Student"
 slug: "built-for-this-a-guide-to-thriving-as-students-what-you-believe-what-you-do-who-you-become"
 date: 2026-07-29
 author: "Madan Kumar PC"
-authorRole: "Future Pathways Head and Trainer, TIPS Learning and Research Institute - The Indian Public School"
+authorRole: "Professional Learning Programme Lead, Future Pathways Head"
 audience: ["students"]
 curriculum: ["General"]
 theme: ["Self-Development"]

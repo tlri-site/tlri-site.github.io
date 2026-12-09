@@ -4,7 +4,7 @@ slug: "you-are-your-only-competition"
 date: 2026-03-14
 author: "Madan Kumar PC"
 authorPhoto: "/images/blog/you-are-your-only-competition/05.webp"
-authorRole: "Future Pathways Head and Trainer, TIPS Learning and Research Institute - The Indian Public School"
+authorRole: "Professional Learning Programme Lead, Future Pathways Head"
 audience: ["students","educators"]
 curriculum: ["General"]
 theme: ["Self-Development"]

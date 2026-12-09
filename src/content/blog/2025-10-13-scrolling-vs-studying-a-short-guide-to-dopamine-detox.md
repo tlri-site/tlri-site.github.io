@@ -3,7 +3,7 @@ title: "Scrolling Vs Studying: A short guide to Dopamine Detox"
 slug: "scrolling-vs-studying-a-short-guide-to-dopamine-detox"
 date: 2025-10-13
 author: "Madan Kumar PC"
-authorRole: "Future Pathways Head and Trainer, TIPS Learning and Research Institute - The Indian Public School"
+authorRole: "Professional Learning Programme Lead, Future Pathways Head"
 audience: ["students","educators"]
 curriculum: ["General"]
 theme: ["Self-Development"]

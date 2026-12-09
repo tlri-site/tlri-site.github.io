@@ -1,6 +1,6 @@
 ---
 name: Dr. Shivkumar Chinnusamy
-role: Managing Director, TIPS
+role: "Managing Director, The Indian Public School - Erode, Salem and Trichy Campuses"
 photo: ../../assets/team/shivkumar-chinnusamy.jpg
 photoAlt: Portrait of Dr. Shivkumar Chinnusamy
 founder: true

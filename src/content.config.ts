@@ -122,7 +122,8 @@ const team = defineCollection({
   schema: ({ image }) =>
     z.object({
       name: z.string(),
-      role: z.string(),
+      // One line, or several lines (shown one under the other).
+      role: z.union([z.string(), z.array(z.string()).min(1)]),
       photo: image(),
       photoAlt: z.string(),
       link: z.url().optional(),

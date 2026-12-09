@@ -4,7 +4,7 @@ seoTitle: "Guiding Children Towards Careers: When to Start and How"
 slug: "guiding-children-towards-their-careers-when-to-start-and-how-to-help"
 date: 2025-07-02
 author: "Dr. Shivkumar Chinnusamy"
-authorRole: "Managing Director, The Indian Public School"
+authorRole: "Managing Director, The Indian Public School - Erode, Salem and Trichy Campuses"
 audience: ["parents","educators"]
 curriculum: ["General"]
 theme: ["Self-Development"]

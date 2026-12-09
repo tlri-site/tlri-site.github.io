@@ -1,6 +1,8 @@
 ---
 name: Madan Kumar PC
-role: Future Pathways Head and Trainer
+role:
+  - Professional Learning Programme Lead
+  - Future Pathways Head
 photo: ../../assets/team/madan-kumar-pc.jpg
 photoAlt: Portrait of Madan Kumar PC
 link: https://pcmadankumar.github.io

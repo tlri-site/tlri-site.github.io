@@ -1,6 +1,6 @@
 ---
 name: Tannu Jain
-role: Trainer and Core Team member
+role: Professional Learning Programme Coordinator
 photo: ../../assets/team/tannu-jain.jpg
 photoAlt: Portrait of Tannu Jain
 order: 1
