@@ -5,6 +5,7 @@ import { postUrl } from '../lib/blog';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SocialButtons from '../components/SocialButtons.astro';
 import NextEvent from '../components/NextEvent.astro';
+import AboutSections from '../components/AboutSections.astro';
 import site from '../data/site.json';
 import heroPhoto from '../assets/photos/teachers-group-work.jpg';
 import sidePhoto from '../assets/photos/workshop-table.jpg';
@@ -161,6 +162,9 @@ const accents = [
       </div>
     </div>
   </section>
+
+  <!-- About TLRI: story, founder and team (also on /about/) -->
+  <AboutSections />
 
   <!-- Work with us teaser -->
   <section class="container-page py-20 sm:py-24" aria-labelledby="work">

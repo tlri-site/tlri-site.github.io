@@ -124,6 +124,8 @@ const team = defineCollection({
       photo: image(),
       photoAlt: z.string(),
       link: z.url().optional(),
+      // Profile links shown under the bio, e.g. Website, LinkedIn, Instagram.
+      links: z.array(z.object({ label: z.enum(['Website', 'LinkedIn', 'Instagram']), url: z.url() })).default([]),
       founder: z.boolean().default(false),
       order: z.number(),
     }),

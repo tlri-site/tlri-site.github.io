@@ -75,20 +75,20 @@ const video = {
     </div>
 
     {
+      about && (
+        <section aria-labelledby="about-h" class="mt-10">
+          <h2 id="about-h" class="text-2xl">About this session</h2>
+          <p class="mt-3 max-w-[70ch] text-lg leading-relaxed text-ink">{about}</p>
+        </section>
+      )
+    }
+    {
       keyPoints.length > 0 && (
         <section aria-labelledby="points-h" class="mt-10">
           <h2 id="points-h" class="text-2xl">Key points</h2>
           <ul class="prose-tlri mt-4 max-w-[70ch] text-lg">
             {keyPoints.map((k) => <li>{k}</li>)}
           </ul>
-        </section>
-      )
-    }
-    {
-      about && (
-        <section aria-labelledby="about-h" class="mt-10">
-          <h2 id="about-h" class="text-2xl">About this session</h2>
-          <p class="mt-3 max-w-[70ch] text-lg leading-relaxed text-ink">{about}</p>
         </section>
       )
     }
