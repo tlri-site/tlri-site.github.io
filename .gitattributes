@@ -1,0 +1,8 @@
+# Store text files with LF line endings (stops CRLF warnings on Windows).
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.xlsx binary

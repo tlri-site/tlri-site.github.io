@@ -121,7 +121,7 @@
     content: ""; position: absolute; left: 0.2rem; top: 0.7em; width: 0.5rem; height: 0.5rem;
     border-radius: 999px; background: var(--color-leaf-500);
   }
-  .prose-tlri a { color: var(--color-navy-700); text-decoration: underline; text-underline-offset: 3px; }
+  .prose-tlri a { color: var(--color-navy-700); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
   .prose-tlri strong, .prose-tlri b { color: var(--color-navy-900); font-weight: 650; }
 
   /* Blog posts */
