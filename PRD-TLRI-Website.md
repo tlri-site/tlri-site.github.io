@@ -148,7 +148,7 @@ Checks:
 Checks:
 - Changing the number in `site.json` changes it everywhere.
 - An event whose date has passed disappears on its own (the date check runs in the visitor's browser).
-- No testimonials section and no Facebook icon.
+- No testimonials section.
 
 ### F3. Knowledge Hub
 
@@ -347,14 +347,14 @@ Before the switch over: keep the WordPress.com site reachable at its wordpress.c
 
 | Item | Use this everywhere |
 |---|---|
-| Headline number | 400+ teachers trained thrice a year |
+| Headline number | 1500+ teachers trained in a year (changed 11 Dec 2026; was 400+ teachers trained thrice a year) |
 | Founder | Dr. Shivkumar Chinnusamy, Managing Director, The Indian Public School - Erode, Salem and Trichy Campuses |
 | Team | Tannu Jain: Professional Learning Programme Coordinator (website, LinkedIn, Instagram) |
 | | Madan Kumar PC: Professional Learning Programme Lead; Future Pathways Head (two lines on the team card; on the TLRI site only) (pcmadankumar.github.io, LinkedIn, Instagram @pcmadankumar) |
 | | Kavitha Ramesh: Early Years Coordinator and Trainer (LinkedIn) |
 | Email | tlri@tipse.info |
 | Address | TIPS Learning and Research Institute, The Indian Public School, Senapathypalayam, Chennimalai Road, Goundachipalayam Post, Erode 638112, Tamil Nadu |
-| Social | YouTube (@TipsLearningResearchInstitute), LinkedIn (showcase page), WhatsApp community. No Facebook |
+| Social | YouTube (@TipsLearningResearchInstitute), LinkedIn (showcase page), WhatsApp community, Facebook community page (added 11 Dec 2026) |
 | Themes | Curriculum and Teaching, Teaching and Learning, Assessment, Technology, Inclusivity and Wellbeing, Self-Development |
 | Wording | "Primary Years Programme" (not "Primary Year Programme") |
 
@@ -363,7 +363,7 @@ Before the switch over: keep the WordPress.com site reachable at its wordpress.c
 1. ~~**Web3Forms key.**~~ Done 9 Dec 2026: the enquiry form is on; a test enquiry was sent successfully.
 2. **Three YouTube videos** (8fZwUuNYfac, AVWi7XQ5Cn8, _i7V8B0FKQM) ask viewers to sign in. Check their settings in YouTube Studio.
 3. **Row 47 images.** The 23 images of the Grade 5 PYP post were saved on the author's computer, not online. Send them if available.
-4. **Headline number.** Does "400+ teachers trained thrice a year" fully replace "2,500+ educators across 30+ schools"?
+4. ~~**Headline number.**~~ Decided 11 Dec 2026: 1500+ teachers trained in a year.
 5. **Google account.** Is tlri@tipse.info a Google account that can own the forms and Search Console?
 6. **Blogspot.** Keep with a "moved" line (suggested) or delete?
 7. **Visit counter.** Is Google Search Console enough at launch?
@@ -384,6 +384,7 @@ Before the switch over: keep the WordPress.com site reachable at its wordpress.c
 | 9 Dec 2026 | The About content also appears on the home page. Bharathi J. R. removed from the team list (role on her blog post updated). Team links as icons. |
 | 9 Dec 2026 | New menu: Resources (Webinars, Blogs, Podcasts, Knowledge Hub), Training, About. Training has five cards with partnerships and FAQ on the same page. Podcasts "coming soon". Enquiry form on the site through Web3Forms. Home shows Resources and Training cards instead of curriculum cards. |
 | 9 Dec 2026 | Roles on the team cards and on their blog posts: Dr. Shivkumar Chinnusamy, Managing Director, The Indian Public School - Erode, Salem and Trichy Campuses; Madan Kumar PC, Professional Learning Programme Lead and Future Pathways Head (TLRI site only); Tannu Jain, Professional Learning Programme Coordinator. |
+| 11 Dec 2026 | Headline number changed to 1500+ teachers trained in a year (`site.json`). Facebook community page added to the social links. Kavitha Ramesh's bio added. |
 
 ---
 

@@ -94,7 +94,7 @@ const teamWithBios = await Promise.all(
               <h3 class="text-xl">{p.data.name}</h3>
               <p class="mt-1 text-[0.95rem] font-medium text-navy-700">{roleLines(p.data.role).map((line, i) => (i ? <><br />{line}</> : line))}</p>
               {p.hasBio && (
-                <div class="mt-4 text-[0.95rem] leading-relaxed text-muted">
+                <div class="mt-4 space-y-3 text-[0.95rem] leading-relaxed text-muted">
                   <p.Bio />
                 </div>
               )}

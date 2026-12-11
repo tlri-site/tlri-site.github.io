@@ -23,7 +23,7 @@ export function organization(base: URL): Node {
     parentOrganization: { '@type': 'EducationalOrganization', name: site.parentOrganization },
     founder: { '@type': 'Person', name: site.founder },
     knowsAbout: [...site.curricula.filter((c) => c.tag !== 'General').map((c) => `${c.name} teaching`), ...site.themes],
-    sameAs: [site.social.youtube, site.social.linkedin].filter(Boolean),
+    sameAs: [site.social.youtube, site.social.linkedin, site.social.facebook].filter(Boolean),
   };
 }
 

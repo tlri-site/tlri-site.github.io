@@ -4,9 +4,9 @@
   "tagline": "Empowering educators, Transforming learning",
   "description": "Free lesson plans, activities, ideas and recordings for CBSE, Cambridge, IB PYP and Early Years teachers, from the teacher training wing of The Indian Public School, Erode.",
   "headline": {
-    "value": 400,
+    "value": 1500,
     "suffix": "+",
-    "label": "teachers trained thrice a year"
+    "label": "teachers trained in a year"
   },
   "email": "tlri@tipse.info",
   "_web3formsNote": "Enquiry form: free Web3Forms access key for tlri@tipse.info (safe to be public). Empty = the form is replaced by email and WhatsApp buttons.",
@@ -32,7 +32,8 @@
   "social": {
     "youtube": "https://www.youtube.com/@TipsLearningResearchInstitute",
     "whatsappCommunity": "https://chat.whatsapp.com/IHNJFEXaA9SHntegZDmnss",
-    "linkedin": "https://www.linkedin.com/showcase/tips-learning-and-research-institute-tlri/"
+    "linkedin": "https://www.linkedin.com/showcase/tips-learning-and-research-institute-tlri/",
+    "facebook": "https://www.facebook.com/profile.php?id=61568558251933"
   },
   "curricula": [
     {
