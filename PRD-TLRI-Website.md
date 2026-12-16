@@ -152,20 +152,12 @@ Checks:
 
 ### F3. Knowledge Hub
 
-One page with a tab per curriculum. Each tab shows the curriculum's introduction and stage names, resources grouped by type, three related recordings and three related blogs (each with "see all"), and a link to that curriculum's training pathway.
-
-| Tab | Stage names |
-|---|---|
-| CBSE | Primary (Classes 1 to 5), Middle (6 to 8), Secondary (9 and 10), Senior Secondary (11 and 12) |
-| Cambridge | Primary, Lower Secondary, IGCSE, AS and A Level |
-| IB PYP | Early Years (PYP), Primary Years |
-| Early Years | Nursery, Kindergarten |
-| For Every Educator | No stage. Themes instead: the six webinar themes |
+Resources only (lesson plans, activities, projects and skill resources). Like the blog on pcmadankumar.github.io: one search box (title, description and tags, word by word), category buttons (All, Curriculum, Projects, Skills based, with counts), tag buttons (most used first; one tag at a time), clickable tags on each card, 12 per page, and "Clear". Curriculum names, subjects, stages and resource types are tags. Filters stay in the address (`?q=`, `?category=`, `?tag=`); old links such as /knowledge-hub/#cbse open with that tag.
 
 Checks:
-- A resource tagged "Cambridge" appears in the Cambridge tab; an item tagged "General" appears in "For Every Educator".
-- A tab with no resources yet shows "Lesson plans and activities for this curriculum are being added." No empty boxes.
-- /knowledge-hub/#cbse opens the CBSE tab; tabs work without reloading the page and by keyboard.
+- A resource tagged "CBSE" appears when the CBSE tag is chosen; search finds it by any word in its title, description or tags.
+- With no resources yet, the page shows "Lesson plans, activities, projects and skill resources are being added." No empty boxes.
+- Filters work without reloading the page and by keyboard; no sideways scroll at 390 px in either mode.
 
 ### F4. Resources (phase 1d)
 
@@ -268,6 +260,17 @@ A light-bulb button after Enquire switches modes. The site follows the device se
 Checks:
 - No flash of the wrong mode on page load; every text and background pair meets WCAG AA in both modes.
 
+### F15. Short links
+
+- Short addresses such as tlri-site.github.io/<name>/ (later tlriindia.com/<name>/) that go straight to any https address. No cards.
+- Made only by the free `tlri-shortlinks` Cloudflare Worker: from the password-protected /shortlinks/ page or with `/shortlink` in Claude Code. The worker keeps the list, writes the redirect page and commits it to the repository.
+- One-time setup by Madan: a fine-grained GitHub key on the tlri-site account (this repository, Contents read and write), a password, then `set-secrets.mjs` and `wrangler secret put GITHUB_TOKEN` (see tools/shortlinks-worker/README.md).
+
+Checks:
+- Names used by site pages (training, blog, cbse and others) and years are refused; only https:// destinations.
+- Eight wrong passwords lock the page for 15 minutes; only the TLRI site can call the worker.
+- Redirect pages are not in the sitemap or search; the link check still passes.
+
 ## 6. Screens
 
 | Screen | What is on it |
@@ -292,7 +295,7 @@ Every item is one Markdown file with a fixed set of fields at the top (`src/cont
 
 | Type | Fields |
 |---|---|
-| Resource | title, type, description, learningObjective, curriculum, stage, subject, timeNeeded, howToUse, file, editableFile, previewImage, contributor, approvedBy, dateAdded, relatedWebinar, relatedBlog |
+| Resource | title, category (Curriculum, Projects, Skills based), tags, description, learningObjective, timeNeeded, howToUse, file, editableFile, previewImage, contributor, approvedBy, dateAdded, relatedWebinar, relatedBlog |
 | Webinar | title, date, youtubeId, theme (optional for Our Impact), series, curriculum, speakers, summary, approvedSummary, keyPoints (up to 5, approved), duration, thumbnail |
 | Blog post | title, seoTitle, slug, date, author, authorRole, authorPhoto, audience, curriculum, theme, coverImage, coverAlt, summary, inShort (approved), importedFrom |
 | Event | title, series (Mastery Miles, The Learning Edge, Training Nexus, Other), startDateTime (IST, +05:30), mode, speakers, registrationLink, recordingLink |
@@ -384,6 +387,7 @@ Before the switch over: keep the WordPress.com site reachable at its wordpress.c
 | 9 Dec 2026 | The About content also appears on the home page. Bharathi J. R. removed from the team list (role on her blog post updated). Team links as icons. |
 | 9 Dec 2026 | New menu: Resources (Webinars, Blogs, Podcasts, Knowledge Hub), Training, About. Training has five cards with partnerships and FAQ on the same page. Podcasts "coming soon". Enquiry form on the site through Web3Forms. Home shows Resources and Training cards instead of curriculum cards. |
 | 9 Dec 2026 | Roles on the team cards and on their blog posts: Dr. Shivkumar Chinnusamy, Managing Director, The Indian Public School - Erode, Salem and Trichy Campuses; Madan Kumar PC, Professional Learning Programme Lead and Future Pathways Head (TLRI site only); Tannu Jain, Professional Learning Programme Coordinator. |
+| 16 Dec 2026 | Knowledge Hub rebuilt: three categories (Curriculum, Projects, Skills based) and tags, with a search box like the portfolio blog; resources only; a page per resource. Short links added (portfolio method, every link straight through), waiting for Madan's GitHub key and password. |
 | 11 Dec 2026 | Headline number changed to 1500+ teachers trained in a year (`site.json`). Facebook community page added to the social links. Kavitha Ramesh's bio added. |
 
 ---

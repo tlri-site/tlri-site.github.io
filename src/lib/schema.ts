@@ -125,6 +125,43 @@ export function faqPage(items: { q: string; a: string }[]): Node {
   };
 }
 
+export function learningResource(
+  r: {
+    url: string;
+    title: string;
+    description: string;
+    category: string;
+    tags: string[];
+    file: string;
+    fileType: string;
+    contributor: string;
+    dateAdded: Date;
+    timeNeeded?: string;
+    learningObjective?: string;
+    image?: string;
+  },
+  base: URL,
+): Node {
+  return {
+    '@type': 'LearningResource',
+    '@id': abs(r.url, base) + '#resource',
+    name: r.title,
+    description: r.description,
+    url: abs(r.url, base),
+    learningResourceType: r.category,
+    keywords: r.tags.join(', '),
+    ...(r.learningObjective ? { teaches: r.learningObjective } : {}),
+    ...(r.image ? { image: abs(r.image, base) } : {}),
+    audience: { '@type': 'EducationalAudience', educationalRole: 'teacher' },
+    author: { '@type': 'Person', name: r.contributor },
+    publisher: { '@id': abs('/#organization', base) },
+    datePublished: r.dateAdded.toISOString().slice(0, 10),
+    isAccessibleForFree: true,
+    encoding: { '@type': 'MediaObject', contentUrl: abs(r.file, base), encodingFormat: r.fileType },
+    inLanguage: 'en-IN',
+  };
+}
+
 // Safe to place inside a <script> tag.
 export const toJsonLd = (graph: Node[]) =>
   JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');

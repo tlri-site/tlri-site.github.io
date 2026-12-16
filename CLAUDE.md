@@ -26,9 +26,10 @@ Astro 7 (static), Tailwind CSS 4, Motion, Pagefind, GitHub Pages, GitHub Actions
 
 - Menu: **Resources** (Webinars, Blogs, Podcasts, Knowledge Hub), **Training**, **About**; then search, **Enquire** and the light/dark switch.
 - `/` home: hero, Resources cards, latest additions, next event, 400+ strip, Training cards, TLRI story, founder and team, community buttons.
-- `/resources/` overview. `/knowledge-hub/` resources by curriculum (tabs; `#cbse`, `#cambridge`, `#ib-pyp`, `#early-years`, `#every-educator`). `/webinars/` and `/webinars/<slug>/`. `/blog/` and `/YYYY/MM/DD/slug/`. `/podcasts/` (coming soon).
+- `/resources/` overview. `/knowledge-hub/` resources with a search box, three categories (Curriculum, Projects, Skills based) and tag buttons (`?q=`, `?category=`, `?tag=`; old `#cbse` style links open that tag). `/resources/<slug>/` one page per resource. `/webinars/` and `/webinars/<slug>/`. `/blog/` and `/YYYY/MM/DD/slug/`. `/podcasts/` (coming soon).
 - `/training/` (five cards, partnerships, FAQ), `/training/mastery-miles/`, `/training/learning-edge/`, `/training/training-nexus/`, `/training/micro-pds/`, `/training/curriculum-pathways/`. Links to a course, pathway or partnership come from `offeringUrl()` in `src/lib/offerings.ts`.
 - `/enquire/` contact form (`?interest=micro-pd|pathway|partnership|events|other` pre-selects). `/about/`, `/contact/`, `/events/`, `/search/`, `/privacy/`, `/sitemap/`.
+- Short links: `/<slug>/` redirect pages in `public/`, made only by the `tlri-shortlinks` Cloudflare Worker (`tools/shortlinks-worker/`). Admin page `/shortlinks/` (password). Every link goes straight through.
 - Machine files: `/sitemap-index.xml`, `/rss.xml`, `/llms.txt`, structured data (JSON-LD) on every page.
 - Old addresses forward: `src/data/moved.json` (old tlriindia.com pages, `/cbse/` and the other hubs) and `src/pages/work-with-us.astro` (maps `#anchors` to the Training pages).
 
@@ -42,7 +43,7 @@ Astro 7 (static), Tailwind CSS 4, Motion, Pagefind, GitHub Pages, GitHub Actions
 
 ## Checks before every publish
 
-`npx astro check` (0 errors) → `npm run build` → `npm run check:links` → Playwright at 390 and 1280 px, light and dark → commit with a clear message → push → confirm the publish run passed. When others are editing files, commit only the finished files and build that commit in a clean `git worktree` first.
+`git pull` first (the short-link helper commits to `main`) → `npx astro check` (0 errors) → `npm run build` → `npm run check:links` → Playwright at 390 and 1280 px, light and dark → commit with a clear message → push → confirm the publish run passed. When others are editing files, commit only the finished files and build that commit in a clean `git worktree` first.
 
 ## Approvals (Excel workbooks in `TLRI-private`)
 
@@ -67,12 +68,12 @@ Ask for: title, author name and role, audience (educators, parents, students), c
 The 43 posts from the old site were imported with `node scripts/fetch-blog.mjs` and `node scripts/import-blog.mjs` (list in `scripts/blog-posts.json`). Re-running the import rebuilds those files from the saved copies.
 
 ### Add a resource (Knowledge Hub)
-Ask for: the file (PDF), optional editable copy, title, type (lesson plan, activity, idea, task sheet, template, rubric), curriculum, stage, subject, time needed, how to use it, contributor name, and who approved it.
+Ask for: the file (PDF), optional editable copy, title, category (Curriculum, Projects or Skills based), tags (for example CBSE, Grade 5, Mathematics, Lesson plan), a short description, time needed, how to use it, contributor name, and who approved it.
 1. Stop if "approved by" is missing. Only approved items are published.
 2. Stop if the file is above 20 MB.
 3. Put files in `public/files/`. Copy `templates/resource.md` to `src/content/resources/slug.md` and fill it.
 4. Make a preview image of the first page.
-5. Confirm it appears in the Knowledge Hub tab for its curriculum and in search.
+5. Confirm it appears in the Knowledge Hub (search, its category and its tags), at `/resources/<slug>/`, and in site search. The build stops if the file is missing or over 20 MB.
 
 ### Add or refresh webinars
 1. `node scripts/fetch-webinars.mjs` (new videos only) then `node scripts/import-webinars.mjs`. Themes come from the six "Pillar" playlists; series from the series playlists.
@@ -86,6 +87,9 @@ Ask for: title, series (Mastery Miles, The Learning Edge, Training Nexus, Other)
 
 ### Change a fact
 Edit `src/data/site.json` only. Team members: `src/content/team/*.md` (photo in `src/assets/team/`, links: Website, LinkedIn, Instagram).
+
+### Make a short link
+Use `/shortlink` (or `python -I tools/shortlinks.py add <slug> <https-url> --note "..."`). Every link goes straight to its destination. Names used by site pages are refused. The helper commits to `main`; the link works in about two minutes. Madan can also use https://tlri-site.github.io/shortlinks/ with the password. Setup and keys: `tools/shortlinks-worker/README.md` (the GitHub key belongs to the `tlri-site` account; secrets live only in Cloudflare and `TLRI-private`).
 
 ### Enquiry form
 On since 9 Dec 2026: the Web3Forms key for tlri@tipse.info is in `web3formsAccessKey` in `site.json` (public by design). Enquiries arrive by email at tlri@tipse.info. If the key is ever removed, `/enquire/` falls back to email and WhatsApp buttons. Do not send test enquiries without asking Madan.

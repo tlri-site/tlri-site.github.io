@@ -6,29 +6,25 @@ import site from './data/site.json';
 // Shared tags (PRD section 7). The lists live in src/data/site.json.
 const curriculum = z.enum(['CBSE', 'Cambridge', 'IB PYP', 'Early Years', 'General']);
 const theme = z.enum(site.themes as [string, ...string[]]);
-const allStages = site.curricula.flatMap((c) => c.stages);
-const stage = z.enum(allStages as [string, ...string[]]);
-const subject = z.enum(site.subjects as [string, ...string[]]);
-const resourceType = z.enum(site.resourceTypes as [string, ...string[]]);
 
 const resources = defineCollection({
   loader: glob({ base: './src/content/resources', pattern: '**/[^_]*.md' }),
   schema: z.object({
     title: z.string(),
-    type: resourceType,
+    // Exactly one of the three Knowledge Hub categories.
+    category: z.enum(['Curriculum', 'Projects', 'Skills based']),
+    // Free tags: curriculum (CBSE, Cambridge, IB PYP, Early Years), subject, stage, resource type, topics.
+    tags: z.array(z.string().trim().min(1)).min(1, 'Give the resource at least one tag.'),
     description: z.string(),
-    learningObjective: z.string(),
-    curriculum: z.array(curriculum).min(1),
-    stage: z.array(stage).default([]),
-    subject: z.array(subject).min(1),
-    timeNeeded: z.string(),
-    howToUse: z.string(),
-    // Path inside public/, for example /files/my-resource.pdf. The build fails if the file is missing.
+    learningObjective: z.string().optional(),
+    timeNeeded: z.string().optional(),
+    howToUse: z.string().optional(),
+    // Path inside public/, for example /files/my-resource.pdf. The build fails if the file is missing or above 20 MB.
     file: z.string().startsWith('/files/'),
     editableFile: z.string().startsWith('/files/').optional(),
-    previewImage: z.string(),
-    contributor: z.string(),
-    approvedBy: z.string().min(1, 'Only approved resources are published.'),
+    previewImage: z.string().optional(),
+    contributor: z.string().min(1),
+    approvedBy: z.string().trim().min(1, 'Only approved resources are published.'),
     dateAdded: z.coerce.date(),
     relatedWebinar: z.string().optional(),
     relatedBlog: z.string().optional(),

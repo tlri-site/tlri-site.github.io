@@ -1,0 +1,29 @@
+# Short links for tlri-site.github.io (15 Dec 2026). Copied from Madan's portfolio helper, with no cards:
+# every link goes straight through. The /shortlinks/ page and tools/shortlinks.py both call this worker.
+# Deploy from this folder with:  npx wrangler deploy
+# This folder is in the PUBLIC repository: never put a password or token here.
+name = "tlri-shortlinks"
+main = "worker.js"
+compatibility_date = "2025-09-01"
+
+[[kv_namespaces]]
+binding = "DB"
+id = "247242287a7242e3bd4cf10c4b425a91"   # KV namespace titled "TLRI_SHORTLINKS" (its own; not the portfolio's)
+
+[vars]
+ALLOWED_ORIGIN = "https://tlri-site.github.io"
+SITE_REPO = "tlri-site/tlri-site.github.io"
+SITE_BRANCH = "main"
+# The address short links start with. When tlriindia.com moves here: change it, `npx wrangler deploy`, then `rebuild`.
+SITE_URL = "https://tlri-site.github.io/"
+# This worker's own address; the /shortlinks/ page sends its changes here.
+API_URL = "https://tlri-shortlinks.madankumarpc.workers.dev"
+# Public: it sits in the /shortlinks/ page too. The key made from it and the password is the VIEWER_KEY secret.
+VIEWER_SALT = "gtpC+WNFhD3Nz6/D99XC/w=="
+VIEWER_ITERATIONS = "600000"
+
+# Secrets (never in this file). Set once by Madan, see README.md:
+#   ADMIN_PASSWORD  the /shortlinks/ password          (node set-secrets.mjs)
+#   VIEWER_KEY      made from the password and salt     (node set-secrets.mjs)
+#   GITHUB_TOKEN    fine-grained GitHub key: only tlri-site/tlri-site.github.io, Contents read and write
+#                   (npx wrangler secret put GITHUB_TOKEN)

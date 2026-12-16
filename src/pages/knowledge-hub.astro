@@ -1,191 +1,345 @@
 ---
-// Knowledge Hub: resources (activities, lesson plans and more), curriculum by curriculum.
-// One tab per curriculum; /knowledge-hub/#cbse opens the CBSE tab. The old /cbse/ etc. pages forward here.
+// Knowledge Hub: free resources only (not webinars or blogs), like Madan's own blog page.
+// One search box (title, description and tags), three category buttons, a row of tag buttons,
+// clickable tags on each card, 12 per page. Filters live in the address, for example
+// /knowledge-hub/?q=fractions&category=Projects&tag=CBSE&page=2, so a filtered view can be shared.
+// Old links still work: /knowledge-hub/#cbse shows the "CBSE" tag (the slug-to-tag list comes from
+// site.json); #every-educator shows everything.
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeader from '../components/PageHeader.astro';
-import BlogCard from '../components/BlogCard.astro';
-import WebinarCard from '../components/WebinarCard.astro';
-import { allWebinars } from '../lib/webinars';
-import { allPosts } from '../lib/blog';
-import { offeringUrl } from '../lib/offerings';
 import site from '../data/site.json';
 
-const resources = await getCollection('resources');
-const webinars = await allWebinars();
-const posts = await allPosts();
+const CATEGORIES = ['Curriculum', 'Projects', 'Skills based'] as const;
 
-const hubs = site.curricula.map((c) => {
-  const tagged = <T extends { data: { curriculum: string[] } }>(items: T[]) => items.filter((i) => i.data.curriculum.includes(c.tag));
-  const mine = tagged(resources);
-  const isGeneral = c.tag === 'General';
-  return {
-    ...c,
-    isGeneral,
-    groups: site.resourceTypes.map((type) => ({ type, items: mine.filter((r) => r.data.type === type) })).filter((g) => g.items.length),
-    webinars: tagged(webinars),
-    posts: tagged(posts),
-    training: isGeneral
-      ? { title: 'Micro PDs: short courses for every educator', href: '/training/micro-pds/' }
-      : { title: `The ${c.name} training pathway`, href: offeringUrl({ kind: 'pathway', anchor: c.pathway }) },
-  };
-});
+const resources = (await getCollection('resources')).sort(
+  (a, b) => +b.data.dateAdded - +a.data.dateAdded || a.data.title.localeCompare(b.data.title),
+);
+const categories = CATEGORIES.map((c) => ({ value: c, n: resources.filter((r) => r.data.category === c).length }));
+
+// Every tag in use, most used first, then A to Z.
+const tagCounts = new Map<string, number>();
+for (const r of resources) for (const t of new Set(r.data.tags)) tagCounts.set(t, (tagCounts.get(t) ?? 0) + 1);
+const tags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([t]) => t);
+
+// Old hub addresses (#cbse, #cambridge ...) map to a tag; "General" (#every-educator) means no tag.
+const hashTags = Object.fromEntries(site.curricula.map((c) => [c.slug, c.tag === 'General' ? '' : c.tag]));
+
+const categoryClass: Record<string, string> = {
+  Curriculum: 'bg-navy-50 text-navy-800 ring-navy-100',
+  Projects: 'bg-ember-50 text-ember-700 ring-ember-100',
+  'Skills based': 'bg-leaf-50 text-leaf-700 ring-leaf-100',
+};
+const pill =
+  'inline-flex min-h-11 items-center gap-2 rounded-full bg-surface px-4 text-sm font-semibold text-navy-800 ring-1 ring-line transition-colors hover:ring-navy-200 ' +
+  'aria-pressed:bg-navy-800 aria-pressed:text-white aria-pressed:ring-navy-800 dark:aria-pressed:text-navy-950';
 ---
 
 <BaseLayout
   title="Knowledge Hub"
-  description="Free lesson plans, activities, ideas, task sheets, templates and rubrics for CBSE, Cambridge, IB PYP and Early Years teachers, with recordings and blogs for each curriculum."
+  description="Free lesson plans, activities, projects and skill resources for teachers, checked by the TLRI team. Search by topic, or pick a category or tag such as CBSE, Cambridge, IB PYP or Early Years."
   breadcrumbs={[{ name: 'Resources', href: '/resources/' }, { name: 'Knowledge Hub', href: '/knowledge-hub/' }]}>
   <PageHeader
     eyebrow="Knowledge Hub"
-    title="Resources for your curriculum"
-    intro="Lesson plans, activities, ideas, task sheets, templates and rubrics, checked by the TLRI team and free to use in your classroom. Choose your curriculum."
+    title="Free resources for your classroom"
+    intro="Lesson plans, activities, projects and skill resources, checked by the TLRI team and free to use. Search by topic, or pick a category or tag."
   />
 
-  <section class="container-page py-12" data-kh>
-    <div role="tablist" aria-label="Curricula" class="hidden flex-wrap gap-2 [.kh-ready_&]:flex">
-      {
-        hubs.map((h, i) => (
-          <button
-            type="button"
-            role="tab"
-            id={`tab-${h.slug}`}
-            aria-controls={h.slug}
-            aria-selected={i === 0 ? 'true' : 'false'}
-            tabindex={i === 0 ? 0 : -1}
-            class="min-h-11 rounded-full px-5 py-2 font-semibold text-navy-800 ring-1 ring-line transition-colors aria-selected:bg-navy-800 aria-selected:text-white aria-selected:ring-navy-800 hover:ring-navy-200">
-            {h.name}
-          </button>
-        ))
-      }
-    </div>
+  <section class="container-page py-12" aria-label="Resources" data-kh data-hash-tags={JSON.stringify(hashTags)}>
+    {/* Targets for old links such as /knowledge-hub/#cbse. The script turns them into tag filters. */}
+    {site.curricula.map((c) => <span id={c.slug} class="block scroll-mt-28" aria-hidden="true" />)}
 
     {
-      hubs.map((h) => (
-        <div id={h.slug} role="tabpanel" aria-labelledby={`tab-${h.slug}`} class="mt-8 scroll-mt-28" data-kh-panel>
-          <div class="card p-7 sm:p-9">
-            <p class="eyebrow">{h.isGeneral ? 'Any curriculum' : h.blurb}</p>
-            <h2 class="mt-2 text-3xl">{h.name}</h2>
-            <p class="mt-3 max-w-3xl text-lg text-muted">{h.intro}</p>
-            <ul class="mt-6 flex flex-wrap gap-2" aria-label={h.isGeneral ? 'Themes' : 'Stages'}>
-              {(h.isGeneral ? site.themes : h.stages).map((s) => (
-                <li class="rounded-full bg-navy-50 px-4 py-1.5 text-sm font-medium text-navy-800 ring-1 ring-navy-100">{s}</li>
-              ))}
-            </ul>
-          </div>
-
-          <h3 class="mt-12 text-2xl">Resources</h3>
-          {h.groups.length === 0 ? (
-            <div class="card mt-5 flex flex-col gap-4 p-7 sm:flex-row sm:items-center sm:justify-between">
-              <p class="text-lg text-ink">Lesson plans and activities for this curriculum are being added.</p>
-              <a href="/enquire/" class="btn btn-ghost shrink-0">Share a resource</a>
-            </div>
-          ) : (
-            h.groups.map((g) => (
-              <div class="mt-6">
-                <h4 class="font-sans text-sm font-semibold uppercase tracking-[0.12em] text-ember-700">{g.type}s</h4>
-                <ul class="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                  {g.items.map((r) => (
-                    <li>
-                      <a href={`/resources/${r.id}/`} class="card card-lift block h-full p-6">
-                        <span class="font-serif text-lg font-semibold text-navy-900">{r.data.title}</span>
-                        <span class="mt-2 block text-sm text-muted">{r.data.description}</span>
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))
-          )}
-
-          {h.webinars.length > 0 && (
-            <>
-              <h3 class="mt-12 text-2xl">Recordings</h3>
-              <ul class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-                {h.webinars.slice(0, 3).map((w) => (
-                  <li>
-                    <WebinarCard webinar={w} headingLevel="h3" />
-                  </li>
-                ))}
-              </ul>
-              {h.webinars.length > 3 && (
-                <a href={`/webinars/?curriculum=${encodeURIComponent(h.tag)}`} class="btn btn-ghost mt-6">
-                  See all {h.webinars.length} recordings →
-                </a>
-              )}
-            </>
-          )}
-
-          {h.posts.length > 0 && (
-            <>
-              <h3 class="mt-12 text-2xl">Blogs</h3>
-              <ul class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-                {h.posts.slice(0, 3).map((p) => (
-                  <li>
-                    <BlogCard post={p} />
-                  </li>
-                ))}
-              </ul>
-              {h.posts.length > 3 && (
-                <a href={`/blog/?curriculum=${encodeURIComponent(h.tag)}`} class="btn btn-ghost mt-6">
-                  See all {h.posts.length} posts →
-                </a>
-              )}
-            </>
-          )}
-
-          <a
-            href={h.training.href}
-            class="brand-surface group mt-12 flex flex-col gap-3 rounded-[1.5rem] bg-navy-800 p-8 text-white transition-colors hover:bg-navy-900 sm:flex-row sm:items-center sm:justify-between">
-            <span>
-              <span class="eyebrow !text-leaf-500">Training</span>
-              <span class="mt-2 block font-serif text-2xl font-semibold">{h.training.title}</span>
-            </span>
-            <span class="inline-flex items-center gap-2 font-semibold">
-              See how we can help <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">→</span>
-            </span>
-          </a>
+      resources.length === 0 ? (
+        <div class="card flex flex-col gap-4 p-7 sm:flex-row sm:items-center sm:justify-between">
+          <p class="text-lg text-ink">Lesson plans, activities, projects and skill resources are being added.</p>
+          <a href="/enquire/" class="btn btn-ghost shrink-0">Share a resource</a>
         </div>
-      ))
+      ) : (
+        <>
+          <form class="hidden flex-col gap-6 [.kh-ready_&]:flex" role="search" aria-label="Search and filter resources" data-kh-form data-pagefind-ignore>
+            <div class="flex flex-col gap-1.5">
+              <label for="kh-q" class="text-sm font-semibold text-navy-900">Search the Knowledge Hub</label>
+              <div class="relative">
+                <svg aria-hidden="true" viewBox="0 0 24 24" class="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-muted" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                  <circle cx="11" cy="11" r="6.5" />
+                  <path d="m16 16 4 4" />
+                </svg>
+                <input
+                  id="kh-q"
+                  name="q"
+                  type="search"
+                  autocomplete="off"
+                  placeholder="Search by title, topic or tag…"
+                  class="min-h-12 w-full rounded-full border border-line bg-surface pl-11 pr-5 text-base text-ink outline-none placeholder:text-muted focus:border-navy-600"
+                />
+              </div>
+            </div>
+
+            <div role="group" aria-labelledby="kh-cat-label" class="flex flex-wrap items-center gap-2">
+              <span id="kh-cat-label" class="mr-1 w-full text-sm font-semibold text-navy-900 sm:w-auto">Category</span>
+              <button type="button" class={pill} data-category="" aria-pressed="true">
+                All <span class="rounded-full bg-navy-50 px-2 text-xs text-navy-700">{resources.length}</span>
+              </button>
+              {
+                categories.map((c) => (
+                  <button type="button" class={pill} data-category={c.value} aria-pressed="false">
+                    {c.value} <span class="rounded-full bg-navy-50 px-2 text-xs text-navy-700">{c.n}</span>
+                  </button>
+                ))
+              }
+            </div>
+
+            <div role="group" aria-labelledby="kh-tag-label" class="flex flex-wrap items-center gap-2">
+              <span id="kh-tag-label" class="mr-1 w-full text-sm font-semibold text-navy-900 sm:w-auto">Tags</span>
+              <button type="button" class={pill} data-tag="" aria-pressed="true">All tags</button>
+              {
+                tags.map((t) => (
+                  <button type="button" class={pill} data-tag={t} aria-pressed="false">
+                    {t}
+                  </button>
+                ))
+              }
+              <button type="button" class="inline-flex min-h-11 items-center px-3 text-sm font-semibold text-navy-800 underline underline-offset-4 hover:text-ember-700" data-more aria-expanded="false" hidden>
+                Show more tags
+              </button>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+              <p class="text-sm text-muted" aria-live="polite" data-result-count>{resources.length} resources</p>
+              <button type="reset" class="btn btn-ghost !min-h-11 text-sm">Clear</button>
+            </div>
+          </form>
+
+          <ul class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-kh-list>
+            {
+              resources.map((r) => (
+                <li
+                  data-category={r.data.category}
+                  data-tags={r.data.tags.join('|')}
+                  data-text={[r.data.title, r.data.description, ...r.data.tags].join(' ').toLowerCase()}>
+                  <article class="card card-lift flex h-full flex-col p-6">
+                    <span class:list={['inline-flex w-fit items-center rounded-full px-3 py-1 text-xs font-semibold ring-1', categoryClass[r.data.category]]}>{r.data.category}</span>
+                    <h2 class="mt-3 text-xl leading-snug">
+                      <a href={`/resources/${r.id}/`} class="hover:text-ember-700 hover:underline">
+                        {r.data.title}
+                      </a>
+                    </h2>
+                    <p class="mt-2 line-clamp-3 text-[0.95rem] text-muted">{r.data.description}</p>
+                    <ul class="mt-4 flex flex-wrap gap-x-1.5" aria-label="Tags" data-pagefind-ignore>
+                      {r.data.tags.map((t) => (
+                        <li>
+                          <button type="button" data-card-tag={t} aria-pressed="false" aria-label={`Show resources tagged ${t}`} class="group/tag inline-flex min-h-11 items-center">
+                            <span class="rounded-full bg-navy-50 px-3 py-1 text-xs font-medium text-navy-800 ring-1 ring-navy-100 transition-colors group-hover/tag:ring-navy-200 group-aria-pressed/tag:bg-navy-800 group-aria-pressed/tag:text-white dark:group-aria-pressed/tag:text-navy-950">
+                              {t}
+                            </span>
+                          </button>
+                        </li>
+                      ))}
+                    </ul>
+                    <a href={`/resources/${r.id}/`} class="mt-auto inline-flex min-h-11 items-center gap-1 pt-2 text-sm font-semibold text-navy-800 hover:text-ember-700" aria-label={`Open ${r.data.title}`}>
+                      Open the resource <span aria-hidden="true">→</span>
+                    </a>
+                  </article>
+                </li>
+              ))
+            }
+          </ul>
+          <p class="mt-10 hidden text-center text-lg text-muted" data-empty>
+            Nothing matches yet. Try another word, or clear the filters.
+          </p>
+          <nav class="mt-12 hidden flex-wrap items-center justify-center gap-2" aria-label="Pages" data-pager data-pagefind-ignore />
+        </>
+      )
     }
   </section>
 </BaseLayout>
 
 <script>
-  // Tabs: one curriculum at a time; the address (#cbse) opens and remembers the tab.
+  import { animate, stagger } from 'motion';
+
+  const PER_PAGE = 12;
+  const TOP_TAGS = 10;
+  const CATEGORIES = ['Curriculum', 'Projects', 'Skills based'];
+
+  // Set on each visit to the page; the one hashchange listener calls it (old #cbse links clicked here).
+  let onHash: (() => void) | undefined;
+  window.addEventListener('hashchange', () => onHash?.());
+
   document.addEventListener('astro:page-load', () => {
+    onHash = undefined;
     const root = document.querySelector<HTMLElement>('[data-kh]');
-    if (!root) return;
+    const form = root?.querySelector<HTMLFormElement>('[data-kh-form]');
+    const list = root?.querySelector<HTMLElement>('[data-kh-list]');
+    const pager = root?.querySelector<HTMLElement>('[data-pager]');
+    if (!root || !form || !list || !pager) return;
     root.classList.add('kh-ready');
-    const tabs = Array.from(root.querySelectorAll<HTMLButtonElement>('[role="tab"]'));
-    const panels = Array.from(root.querySelectorAll<HTMLElement>('[data-kh-panel]'));
-    const select = (id: string, focus = false) => {
-      if (!panels.some((p) => p.id === id)) id = panels[0].id;
-      tabs.forEach((t) => {
-        const on = t.getAttribute('aria-controls') === id;
-        t.setAttribute('aria-selected', String(on));
-        t.tabIndex = on ? 0 : -1;
-        if (on && focus) t.focus();
+
+    const hashTags = JSON.parse(root.dataset.hashTags || '{}') as Record<string, string>;
+    const items = Array.from(list.children) as HTMLElement[];
+    const search = form.elements.namedItem('q') as HTMLInputElement;
+    const catButtons = Array.from(form.querySelectorAll<HTMLButtonElement>('[data-category]'));
+    const tagButtons = Array.from(form.querySelectorAll<HTMLButtonElement>('[data-tag]')).filter((b) => b.dataset.tag);
+    const allTagsButton = form.querySelector<HTMLButtonElement>('[data-tag=""]')!;
+    const more = form.querySelector<HTMLButtonElement>('[data-more]')!;
+    const count = form.querySelector<HTMLElement>('[data-result-count]')!;
+    const empty = root.querySelector<HTMLElement>('[data-empty]')!;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const knownTags = tagButtons.map((b) => b.dataset.tag!);
+    const findTag = (v: string | null) => (v ? knownTags.find((t) => t.toLowerCase() === v.trim().toLowerCase()) ?? '' : '');
+
+    let category = '';
+    let tag = '';
+    let page = 1;
+    let expanded = false;
+
+    const tagsOf = (li: HTMLElement) => (li.dataset.tags ?? '').split('|');
+
+    // Tag row: only tags used in the chosen category; the first ten, then "Show more tags".
+    const drawTags = () => {
+      const pool = items.filter((li) => !category || li.dataset.category === category);
+      const inUse = new Set(pool.flatMap(tagsOf));
+      const available = tagButtons.filter((b) => inUse.has(b.dataset.tag!) || b.dataset.tag === tag);
+      tagButtons.forEach((b) => {
+        const i = available.indexOf(b);
+        b.hidden = i === -1 || (!expanded && i >= TOP_TAGS && b.dataset.tag !== tag);
+        b.setAttribute('aria-pressed', String(b.dataset.tag === tag));
       });
-      panels.forEach((p) => (p.hidden = p.id !== id));
+      allTagsButton.setAttribute('aria-pressed', String(!tag));
+      const extra = available.length - TOP_TAGS;
+      more.hidden = extra <= 0;
+      more.setAttribute('aria-expanded', String(expanded));
+      more.textContent = expanded ? 'Show fewer tags' : `Show ${extra} more ${extra === 1 ? 'tag' : 'tags'}`;
     };
-    tabs.forEach((t, i) => {
-      t.addEventListener('click', () => {
-        const id = t.getAttribute('aria-controls')!;
-        select(id);
-        history.replaceState(null, '', `#${id}`);
-      });
-      t.addEventListener('keydown', (e) => {
-        const dir = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
-        if (!dir) return;
-        e.preventDefault();
-        const next = tabs[(i + dir + tabs.length) % tabs.length];
-        select(next.getAttribute('aria-controls')!, true);
-        history.replaceState(null, '', `#${next.getAttribute('aria-controls')}`);
-      });
+
+    const apply = (animated: boolean, scroll = false) => {
+      const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
+      const matching = items.filter(
+        (li) =>
+          (!category || li.dataset.category === category) &&
+          (!tag || tagsOf(li).includes(tag)) &&
+          words.every((w) => (li.dataset.text ?? '').includes(w)),
+      );
+      const pages = Math.max(1, Math.ceil(matching.length / PER_PAGE));
+      page = Math.min(Math.max(1, page), pages);
+      const visible = matching.slice((page - 1) * PER_PAGE, page * PER_PAGE);
+      for (const li of items) li.hidden = !visible.includes(li);
+
+      catButtons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.category === category)));
+      drawTags();
+      root.querySelectorAll<HTMLButtonElement>('[data-card-tag]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.cardTag === tag)));
+
+      const from = (page - 1) * PER_PAGE + 1;
+      const to = (page - 1) * PER_PAGE + visible.length;
+      count.textContent =
+        matching.length === 0
+          ? 'No resources match'
+          : matching.length > PER_PAGE
+            ? `Showing ${from}–${to} of ${matching.length} resources`
+            : `${matching.length} ${matching.length === 1 ? 'resource' : 'resources'}`;
+      empty.classList.toggle('hidden', matching.length > 0);
+
+      // Page buttons (same pattern as the blog and webinar pages)
+      pager.replaceChildren();
+      pager.classList.toggle('hidden', pages < 2);
+      pager.classList.toggle('flex', pages > 1);
+      const button = (label: string, target: number, opts: { current?: boolean; disabled?: boolean; aria?: string } = {}) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = label;
+        if (opts.aria) b.setAttribute('aria-label', opts.aria);
+        if (opts.current) b.setAttribute('aria-current', 'page');
+        b.disabled = Boolean(opts.disabled);
+        b.className =
+          'min-h-11 min-w-11 rounded-full px-4 text-sm font-semibold ring-1 transition-colors disabled:opacity-40 ' +
+          (opts.current ? 'bg-navy-800 text-white ring-navy-800 dark:bg-navy-100 dark:text-navy-900 dark:ring-navy-100' : 'bg-surface text-navy-800 ring-line hover:ring-navy-200');
+        b.addEventListener('click', () => {
+          page = target;
+          apply(true, true);
+        });
+        pager.append(b);
+      };
+      if (pages > 1) {
+        button('← Previous', page - 1, { disabled: page === 1, aria: 'Previous page' });
+        for (let n = 1; n <= pages; n++) button(String(n), n, { current: n === page, aria: `Page ${n}` });
+        button('Next →', page + 1, { disabled: page === pages, aria: 'Next page' });
+      }
+
+      // Keep the view in the address so it can be shared.
+      const qs = new URLSearchParams();
+      if (search.value.trim()) qs.set('q', search.value.trim());
+      if (category) qs.set('category', category);
+      if (tag) qs.set('tag', tag);
+      if (page > 1) qs.set('page', String(page));
+      history.replaceState(history.state, '', qs.toString() ? `?${qs}` : location.pathname);
+
+      if (scroll) list.scrollIntoView({ block: 'start', behavior: reduced ? 'auto' : 'smooth' });
+      if (animated && !reduced && visible.length) {
+        animate(visible, { opacity: [0, 1], y: [10, 0] }, { duration: 0.35, delay: stagger(0.03) });
+      }
+    };
+
+    // Start from the address: ?q=, ?category=, ?tag=, ?page=, or an old #cbse style hash.
+    const params = new URLSearchParams(location.search);
+    search.value = params.get('q') ?? '';
+    const cat = params.get('category');
+    category = CATEGORIES.find((c) => c.toLowerCase() === (cat ?? '').trim().toLowerCase()) ?? '';
+    tag = findTag(params.get('tag'));
+    page = Math.max(1, Number(params.get('page')) || 1);
+    const hash = decodeURIComponent(location.hash.slice(1));
+    if (hash in hashTags) tag = findTag(hashTags[hash]);
+
+    catButtons.forEach((b) =>
+      b.addEventListener('click', () => {
+        category = b.dataset.category ?? '';
+        tag = ''; // like the blog page: a new category starts with all its tags
+        page = 1;
+        apply(true);
+      }),
+    );
+    [allTagsButton, ...tagButtons].forEach((b) =>
+      b.addEventListener('click', () => {
+        tag = b.dataset.tag === tag ? '' : (b.dataset.tag ?? '');
+        page = 1;
+        apply(true);
+      }),
+    );
+    list.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-card-tag]');
+      if (!b) return;
+      tag = b.dataset.cardTag === tag ? '' : (b.dataset.cardTag ?? '');
+      page = 1;
+      apply(true);
+      form.scrollIntoView({ block: 'start', behavior: reduced ? 'auto' : 'smooth' });
     });
-    const fromHash = () => select(decodeURIComponent(location.hash.slice(1)));
-    fromHash();
-    window.addEventListener('hashchange', fromHash);
+    more.addEventListener('click', () => {
+      expanded = !expanded;
+      drawTags();
+    });
+    search.addEventListener('input', () => {
+      page = 1;
+      apply(false);
+    });
+    form.addEventListener('submit', (e) => e.preventDefault());
+    form.addEventListener('reset', () =>
+      setTimeout(() => {
+        category = '';
+        tag = '';
+        page = 1;
+        apply(true);
+      }),
+    );
+
+    onHash = () => {
+      const h = decodeURIComponent(location.hash.slice(1));
+      if (!(h in hashTags)) return;
+      search.value = '';
+      category = '';
+      tag = findTag(hashTags[h]);
+      page = 1;
+      apply(true);
+    };
+
+    apply(false);
   });
 </script>

@@ -1,0 +1,226 @@
+---
+// One page per Knowledge Hub resource (PRD F4): what it is, how to use it, and a direct download.
+// The build stops with a clear message if a file is missing from public/ or is above 20 MB.
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import { existsSync, statSync } from 'node:fs';
+import { join, extname } from 'node:path';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { allWebinars, webinarUrl } from '../../lib/webinars';
+import { allPosts, postUrl } from '../../lib/blog';
+import { learningResource } from '../../lib/schema';
+
+type FileInfo = { href: string; type: string; size: string };
+type Link = { href: string; title: string };
+
+export async function getStaticPaths() {
+  const MAX_BYTES = 20 * 1024 * 1024;
+  const resources = await getCollection('resources');
+  const webinars = await allWebinars();
+  const posts = await allPosts();
+
+  const where = (r: CollectionEntry<'resources'>) => `src/content/resources/${r.id}.md`;
+  const fileType = (path: string) => {
+    const ext = extname(path).slice(1).toLowerCase();
+    const names: Record<string, string> = { pdf: 'PDF', doc: 'Word', docx: 'Word', ppt: 'PowerPoint', pptx: 'PowerPoint', xls: 'Excel', xlsx: 'Excel', zip: 'ZIP' };
+    return names[ext] ?? ext.toUpperCase();
+  };
+  const sizeLabel = (bytes: number) => (bytes < 1024 * 1024 ? `${Math.max(1, Math.round(bytes / 1024))} KB` : `${(bytes / (1024 * 1024)).toFixed(1)} MB`);
+
+  // Reads the file from public/ at build time. Missing or too large: stop the build.
+  const checkFile = (r: CollectionEntry<'resources'>, field: string, path: string): FileInfo => {
+    const onDisk = join(process.cwd(), 'public', path.replace(/^\//, ''));
+    if (!existsSync(onDisk) || !statSync(onDisk).isFile()) {
+      throw new Error(`Knowledge Hub: the resource "${r.data.title}" (${where(r)}) lists ${field}: ${path}, but public${path} does not exist. Add the file to public/files/ or correct the path.`);
+    }
+    const bytes = statSync(onDisk).size;
+    if (bytes > MAX_BYTES) {
+      throw new Error(`Knowledge Hub: the ${field} for "${r.data.title}" (${where(r)}) is ${sizeLabel(bytes)}. Files must be 20 MB or less. Make the file smaller or leave this resource out.`);
+    }
+    return { href: path, type: fileType(path), size: sizeLabel(bytes) };
+  };
+
+  // relatedWebinar: the webinar's file name (for example 2024-05-11-play-based-learning) or its address.
+  // relatedBlog: the post's slug (the last part of its address) or its address.
+  const related = (r: CollectionEntry<'resources'>, field: 'relatedWebinar' | 'relatedBlog'): Link | undefined => {
+    const value = r.data[field]?.trim();
+    if (!value) return undefined;
+    const found =
+      field === 'relatedWebinar'
+        ? webinars.filter((w) => w.id === value || webinarUrl(w) === value).map((w) => ({ href: webinarUrl(w), title: w.data.title }))[0]
+        : posts.filter((p) => p.data.slug === value || postUrl(p) === value).map((p) => ({ href: postUrl(p), title: p.data.title }))[0];
+    if (!found) throw new Error(`Knowledge Hub: ${field} "${value}" in ${where(r)} does not match any ${field === 'relatedWebinar' ? 'webinar' : 'blog post'} on the site.`);
+    return found;
+  };
+
+  return resources.map((r) => {
+    if (r.data.previewImage && !existsSync(join(process.cwd(), 'public', r.data.previewImage.replace(/^\//, '')))) {
+      throw new Error(`Knowledge Hub: previewImage ${r.data.previewImage} in ${where(r)} is not in public/.`);
+    }
+    return {
+      params: { slug: r.id },
+      props: {
+        r,
+        file: checkFile(r, 'file', r.data.file),
+        editable: r.data.editableFile ? checkFile(r, 'editableFile', r.data.editableFile) : undefined,
+        webinar: related(r, 'relatedWebinar'),
+        post: related(r, 'relatedBlog'),
+      },
+    };
+  });
+}
+
+interface Props {
+  r: CollectionEntry<'resources'>;
+  file: FileInfo;
+  editable?: FileInfo;
+  webinar?: Link;
+  post?: Link;
+}
+const { r, file, editable, webinar, post } = Astro.props;
+const { title, category, tags, description, learningObjective, timeNeeded, howToUse, previewImage, contributor, dateAdded } = r.data;
+const url = `/resources/${r.id}/`;
+const { Content } = await render(r);
+const hasBody = Boolean(r.body?.trim());
+const tagHref = (t: string) => `/knowledge-hub/?tag=${encodeURIComponent(t)}`;
+const categoryHref = `/knowledge-hub/?category=${encodeURIComponent(category)}`;
+const categoryClass = {
+  Curriculum: 'bg-navy-50 text-navy-800 ring-navy-100',
+  Projects: 'bg-ember-50 text-ember-700 ring-ember-100',
+  'Skills based': 'bg-leaf-50 text-leaf-700 ring-leaf-100',
+}[category];
+const facts = [
+  { label: 'Time needed', value: timeNeeded },
+  { label: 'File', value: `${file.type}, ${file.size}` },
+].filter((f) => f.value);
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  image={previewImage}
+  breadcrumbs={[
+    { name: 'Resources', href: '/resources/' },
+    { name: 'Knowledge Hub', href: '/knowledge-hub/' },
+    { name: title, href: url },
+  ]}
+  schema={[
+    learningResource(
+      { url, title, description, category, tags, file: file.href, fileType: file.type, contributor, dateAdded, timeNeeded, learningObjective, image: previewImage },
+      Astro.site!,
+    ),
+  ]}>
+  <article class="container-page max-w-5xl py-10 sm:py-14">
+    <nav aria-label="Breadcrumb" data-pagefind-ignore>
+      <ol class="-my-3 flex flex-wrap items-center gap-x-2 text-sm text-muted">
+        <li><a href="/resources/" class="inline-flex min-h-11 items-center font-medium text-navy-800 hover:underline">Resources</a></li>
+        <li aria-hidden="true">›</li>
+        <li><a href="/knowledge-hub/" class="inline-flex min-h-11 items-center font-medium text-navy-800 hover:underline">Knowledge Hub</a></li>
+        <li aria-hidden="true">›</li>
+        <li aria-current="page" class="min-w-0 break-words">{title}</li>
+      </ol>
+    </nav>
+
+    <a href={categoryHref} class:list={['mt-6 inline-flex min-h-9 items-center rounded-full px-3 text-sm font-semibold ring-1', categoryClass]}>{category}</a>
+    <h1 class="mt-3 text-[2rem] leading-tight break-words sm:text-[2.6rem]">{title}</h1>
+    <p class="mt-4 max-w-[70ch] text-lg leading-relaxed text-ink">{description}</p>
+
+    <ul class="mt-5 flex flex-wrap gap-2 text-sm" aria-label="Tags">
+      {
+        tags.map((t) => (
+          <li>
+            <a href={tagHref(t)} class="inline-flex min-h-11 items-center rounded-full bg-surface px-4 font-medium text-navy-800 ring-1 ring-line transition-colors hover:ring-navy-200">
+              {t}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <div class="mt-10 grid gap-8 lg:grid-cols-[minmax(0,1fr)_18rem]">
+      <div class="min-w-0">
+        {
+          learningObjective && (
+            <section aria-labelledby="objective-h">
+              <h2 id="objective-h" class="text-2xl">Learning objective</h2>
+              <p class="mt-3 max-w-[70ch] text-lg leading-relaxed text-ink">{learningObjective}</p>
+            </section>
+          )
+        }
+        {
+          howToUse && (
+            <section aria-labelledby="use-h" class:list={[learningObjective && 'mt-10']}>
+              <h2 id="use-h" class="text-2xl">How to use it</h2>
+              <p class="mt-3 max-w-[70ch] whitespace-pre-line text-lg leading-relaxed text-ink">{howToUse}</p>
+            </section>
+          )
+        }
+        {
+          hasBody && (
+            <div class:list={['prose-tlri text-lg', (learningObjective || howToUse) && 'mt-10']}>
+              <Content />
+            </div>
+          )
+        }
+        {
+          previewImage && (
+            <figure class:list={[(learningObjective || howToUse || hasBody) && 'mt-10']}>
+              <img src={previewImage} alt={`First page of ${title}`} loading="lazy" decoding="async" class="w-full max-w-md rounded-2xl border border-line bg-surface" />
+            </figure>
+          )
+        }
+      </div>
+
+      <aside class="card h-fit p-6" aria-label="Download">
+        <dl class="grid gap-3 text-[0.95rem]">
+          {
+            facts.map((f) => (
+              <div>
+                <dt class="text-sm font-semibold text-muted">{f.label}</dt>
+                <dd class="text-ink">{f.value}</dd>
+              </div>
+            ))
+          }
+        </dl>
+        <a href={file.href} download class="btn btn-primary mt-6 w-full" data-pagefind-ignore>
+          Download the {file.type} <span aria-hidden="true">↓</span>
+        </a>
+        {
+          editable && (
+            <a href={editable.href} download class="btn btn-ghost mt-3 w-full" data-pagefind-ignore>
+              Editable copy ({editable.type}, {editable.size})
+            </a>
+          )
+        }
+        <p class="mt-5 text-sm text-muted">Made by {contributor}. Free to use in your classroom. Please credit TLRI.</p>
+      </aside>
+    </div>
+
+    {
+      (webinar || post) && (
+        <section aria-labelledby="related-h" class="mt-12" data-pagefind-ignore>
+          <h2 id="related-h" class="text-2xl">Related</h2>
+          <ul class="mt-4 grid gap-4 sm:grid-cols-2">
+            {webinar && (
+              <li>
+                <a href={webinar.href} class="card card-lift block h-full p-5">
+                  <span class="eyebrow">Recording</span>
+                  <span class="mt-1 block font-serif text-lg font-semibold text-navy-900">{webinar.title}</span>
+                </a>
+              </li>
+            )}
+            {post && (
+              <li>
+                <a href={post.href} class="card card-lift block h-full p-5">
+                  <span class="eyebrow">Blog</span>
+                  <span class="mt-1 block font-serif text-lg font-semibold text-navy-900">{post.title}</span>
+                </a>
+              </li>
+            )}
+          </ul>
+        </section>
+      )
+    }
+
+    <a href="/knowledge-hub/" class="eyebrow mt-12 inline-flex min-h-11 items-center hover:underline" data-pagefind-ignore>← Back to the Knowledge Hub</a>
+  </article>
+</BaseLayout>
