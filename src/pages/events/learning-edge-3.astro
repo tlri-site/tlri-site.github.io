@@ -1,0 +1,47 @@
+---
+// The Learning Edge 3.0, in the site's colours. The same page in the event's own colours,
+// hidden from search, is /learningedgealternate/ (src/pages/learningedgealternate.astro).
+import { getEntry } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import LearningEdge3 from '../../components/events/LearningEdge3.astro';
+import le from '../../data/learning-edge-3.json';
+import site from '../../data/site.json';
+import { event, faqPage } from '../../lib/schema';
+
+const ev = (await getEntry('events', '2027-01-23-learning-edge-3'))!;
+const base = Astro.site!;
+const performers = [
+  ...le.panel.people.map((p) => ('name' in p ? p.name : '')),
+  ...le.talks.items.map((t) => t.speaker),
+  ...le.webinars.items.map((w) => w.speaker),
+].filter((n): n is string => !!n && !/to be announced|^gen z teacher$/i.test(n));
+const team = (await getEntry('team', 'shivkumar-chinnusamy'))!;
+const schema = [
+  event(
+    {
+      name: `${le.name} ${le.edition}: ${le.tagline}`,
+      description: le.description,
+      path: '/events/learning-edge-3/',
+      start: ev.data.startDateTime,
+      end: ev.data.endDateTime,
+      registrationLink: ev.data.registrationLink,
+      performers: [team.data.name, ...performers],
+      free: true,
+    },
+    base,
+  ),
+  faqPage([...le.faq, { q: 'Who do I contact?', a: `Write to ${site.email}.` }]),
+];
+---
+
+<BaseLayout
+  title={`${le.name} ${le.edition}`}
+  seoTitle={`${le.name} ${le.edition}: free online conference, 23 Jan 2027`}
+  description={le.description}
+  schema={schema}
+  breadcrumbs={[
+    { name: 'Events', href: '/events/' },
+    { name: `${le.name} ${le.edition}`, href: '/events/learning-edge-3/' },
+  ]}>
+  <LearningEdge3 look="site" />
+</BaseLayout>

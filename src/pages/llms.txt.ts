@@ -37,6 +37,10 @@ export async function GET(context: APIContext) {
     link('Knowledge Hub', '/knowledge-hub/', 'Lesson plans, activities and other resources, curriculum by curriculum.'),
     link('Contact', '/contact/', `Email ${site.email} and the school address.`),
     link('Search', '/search/', 'Search every blog post, resource and webinar.'),
+    link('Events', '/events/', 'Upcoming and past TLRI events. Times are in IST.'),
+    ...(await getCollection('events'))
+      .filter((e) => e.data.page)
+      .map((e) => link(e.data.title, e.data.page!, `${e.data.series}. ${e.data.mode}, starts ${e.data.startDateTime} (IST).`)),
     '',
     '## Curriculum hubs',
     '',

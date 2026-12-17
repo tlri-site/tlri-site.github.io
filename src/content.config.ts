@@ -86,10 +86,13 @@ const events = defineCollection({
     series: z.enum(['Mastery Miles', 'The Learning Edge', 'Training Nexus', 'Other']),
     // Write it with the IST offset, for example 2027-01-16T18:00:00+05:30
     startDateTime: z.string().regex(/\+05:30$/, 'Write the time in IST with +05:30 at the end.'),
+    endDateTime: z.string().regex(/\+05:30$/, 'Write the time in IST with +05:30 at the end.').optional(),
     mode: z.enum(['Online', 'Onsite', 'Online and onsite']),
     speakers: z.array(z.string()).default([]),
     registrationLink: z.url().optional(),
     recordingLink: z.url().optional(),
+    /** The event's own page on this site, for example /events/learning-edge-3/ */
+    page: z.string().regex(/^\/[a-z0-9/-]+\/$/, 'Write a site address such as /events/learning-edge-3/').optional(),
   }),
 });
 

@@ -1,0 +1,12 @@
+---
+// The Learning Edge 3.0 in the event's own purple and pink. Hidden: reachable only by its address.
+// noindex (no search engines, no site search, no structured data), left out of the sitemap
+// (astro.config.mjs), llms.txt and every menu. The public page is /events/learning-edge-3/.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import LearningEdge3 from '../components/events/LearningEdge3.astro';
+import le from '../data/learning-edge-3.json';
+---
+
+<BaseLayout title={`${le.name} ${le.edition}`} description={le.description} noindex bare>
+  <LearningEdge3 look="brand" />
+</BaseLayout>

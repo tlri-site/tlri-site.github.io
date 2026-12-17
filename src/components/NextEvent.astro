@@ -29,11 +29,14 @@ const fmt = (iso: string) =>
               {e.data.speakers.length > 0 && <> · {e.data.speakers.join(', ')}</>}
             </p>
           </div>
-          {e.data.registrationLink && (
-            <a href={e.data.registrationLink} target="_blank" rel="noopener" class="btn btn-accent shrink-0">
-              Register
-            </a>
-          )}
+          <div class="flex shrink-0 flex-wrap gap-3">
+            {e.data.page && <a href={e.data.page} class="btn btn-ghost">Details</a>}
+            {e.data.registrationLink && (
+              <a href={e.data.registrationLink} target="_blank" rel="noopener" class="btn btn-accent">
+                Register
+              </a>
+            )}
+          </div>
         </article>
       ))}
     </section>

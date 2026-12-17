@@ -5,11 +5,15 @@ title: ""
 series: ""
 # Date and time in IST, with +05:30 at the end, for example 2027-01-16T18:00:00+05:30
 startDateTime: ""
+# Optional: when it ends, in IST with +05:30 (moves it to "past" at the end, not the start, on /events/)
+# endDateTime: ""
 # One of: Online, Onsite, Online and onsite
 mode: ""
 speakers: []
 # The Google Form link
 registrationLink: 
+# Optional: the event's own page on this site, for example /events/learning-edge-3/
+# page: 
 # Add later if there is one
 # recordingLink: 
 ---

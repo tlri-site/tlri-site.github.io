@@ -1,0 +1,377 @@
+---
+// The Learning Edge 3.0 landing page. One markup, two looks:
+//   look="site"  -> /events/learning-edge-3/ in the site's colours (public, in search and the sitemap)
+//   look="brand" -> /learningedgealternate/ in the event's own purple and pink (hidden: noindex, not linked)
+// Text: src/data/learning-edge-3.json. Date, time and registration link: the event file in src/content/events/.
+// The brand look only swaps colour tokens and the font (styles at the end of this file), so both stay in step.
+import '@fontsource/poppins/400.css';
+import '@fontsource/poppins/600.css';
+import '@fontsource/poppins/800.css';
+import { Image } from 'astro:assets';
+import { getEntry } from 'astro:content';
+import logo from '../../assets/brand/tlri-logo.png';
+import site from '../../data/site.json';
+import le from '../../data/learning-edge-3.json';
+
+interface Props {
+  look: 'site' | 'brand';
+}
+const { look } = Astro.props;
+const brand = look === 'brand';
+
+const ev = await getEntry('events', '2027-01-23-learning-edge-3');
+if (!ev) throw new Error('The Learning Edge 3.0: the event file src/content/events/2027-01-23-learning-edge-3.md is missing.');
+const { startDateTime, endDateTime, registrationLink } = ev.data;
+if (!registrationLink) throw new Error('The Learning Edge 3.0: add registrationLink to the event file.');
+
+const dateText = (() => {
+  const parts = new Intl.DateTimeFormat('en-GB', {
+    weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata',
+  }).formatToParts(new Date(startDateTime));
+  const p = (t: string) => parts.find((x) => x.type === t)?.value ?? '';
+  return `${p('weekday')}, ${p('day')} ${p('month')} ${p('year')}`;
+})();
+
+// Panel: a person can come from the team collection ("team": "<file name>"), so names and roles stay in one place.
+const panel = await Promise.all(
+  le.panel.people.map(async (p) => {
+    if ('team' in p && p.team) {
+      const t = await getEntry('team', p.team);
+      if (!t) throw new Error(`The Learning Edge 3.0: no team member "${p.team}".`);
+      return { name: t.data.name, role: Array.isArray(t.data.role) ? t.data.role.join(', ') : t.data.role, initials: p.initials, photo: p.photo };
+    }
+    return p as { name: string; role: string; initials: string; photo: string };
+  }),
+);
+
+const faq = [...le.faq, { q: 'Who do I contact?', a: `Write to ${site.email}.` }];
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+const shareText = `${le.name} ${le.edition}: ${le.tagline}. Free online conference for educators, ${dateText}, ${le.timeText}.`;
+const whatsapp = `https://wa.me/?text=${encodeURIComponent(`${shareText} ${pageUrl}`)}`;
+const icsHref = '/events/learning-edge-3.ics';
+const newTab = { target: '_blank', rel: 'noopener' };
+
+const nav = [
+  { href: '#sessions', label: 'Sessions' },
+  { href: '#schedule', label: 'Schedule' },
+  { href: '#faq', label: 'FAQ' },
+  { href: '#explore', label: `Explore ${site.shortName}` },
+];
+---
+
+<div class:list={['le3', brand ? 'le3-brand' : 'le3-site']} data-le3>
+  {
+    brand && (
+      <div class="le3-bar sticky top-0 z-40">
+        <div class="container-page flex min-h-16 items-center justify-between gap-4">
+          <a href="/" class="font-extrabold tracking-tight text-white">{site.shortName}</a>
+          <nav aria-label="On this page" class="hidden items-center gap-6 md:flex">
+            {nav.map((n) => <a href={n.href} class="text-[0.95rem] font-medium text-white/85 hover:text-white">{n.label}</a>)}
+          </nav>
+          <div class="flex items-center gap-2">
+            <a href={registrationLink} {...newTab} class="btn le3-btn min-h-10 px-5 py-2 text-[0.9rem]">Register free</a>
+            <button type="button" data-theme-toggle class="le3-toggle inline-flex h-10 w-10 items-center justify-center rounded-full text-white ring-1 ring-white/30 hover:bg-white/10" aria-label="Switch to dark mode" aria-pressed="false">
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    )
+  }
+
+  <!-- Hero: dark in both modes -->
+  <section class="le3-hero relative overflow-hidden text-white" aria-labelledby="le3-title">
+    <div aria-hidden="true" class="le3-glow pointer-events-none absolute inset-0"></div>
+    <div class="container-page relative py-14 sm:py-20">
+      {
+        brand && (
+          <div class="le3-logo mb-8 inline-block rounded-2xl px-5 py-4 shadow-lg">
+            <Image src={logo} alt={site.name} width={464} height={112} class="h-12 w-auto sm:h-16" loading="eager" />
+          </div>
+        )
+      }
+      <p class="le3-kicker text-[0.8rem] font-semibold uppercase tracking-[0.2em] text-white/80">{le.eyebrow}</p>
+      <h1 id="le3-title" class="le3-h1 mt-4 text-white">
+        {le.name} <span class="le3-edition">{le.edition}</span>
+      </h1>
+      <p class="le3-ribbon mt-6 inline-block px-5 py-2 text-xl font-bold text-white sm:text-3xl">{le.tagline}</p>
+      <p class="mt-5 max-w-2xl text-lg text-white/85 sm:text-xl">{le.theme}</p>
+      <ul class="mt-7 flex flex-wrap gap-3" aria-label="When and where">
+        {[dateText, le.timeText, le.modeText, 'Free'].map((t) => (
+          <li class="le3-chip rounded-xl px-4 py-2 text-[0.95rem] font-semibold">{t}</li>
+        ))}
+      </ul>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href={registrationLink} {...newTab} class="btn le3-btn">Register free</a>
+        <a href={icsHref} download="the-learning-edge-3.ics" class="btn le3-btn-outline">Add to calendar</a>
+      </div>
+    </div>
+  </section>
+
+  {
+    !brand && (
+      <nav aria-label="On this page" class="border-b border-line bg-surface">
+        <ul class="container-page flex flex-wrap gap-x-6 gap-y-2 py-4 text-[0.95rem] font-semibold">
+          {[...nav, { href: '#register', label: 'Register' }].map((n) => (
+            <li><a href={n.href} class="text-navy-800 underline-offset-4 hover:underline">{n.label}</a></li>
+          ))}
+        </ul>
+      </nav>
+    )
+  }
+
+  <!-- Why attend -->
+  <section class="le3-section container-page py-16 sm:py-20" aria-labelledby="le3-why">
+    <p class="eyebrow">{le.why.eyebrow}</p>
+    <h2 id="le3-why" class="le3-h2 mt-3">{le.why.title}</h2>
+    <p class="mt-4 max-w-3xl text-lg text-muted">{le.why.text}</p>
+    <ul class="mt-10 grid gap-6 md:grid-cols-3" data-reveal-group>
+      {le.why.points.map((pt) => (
+        <li class="card le3-card p-6" data-reveal>
+          <h3 class="le3-h3">{pt.title}</h3>
+          <p class="mt-2 text-muted">{pt.text}</p>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- Panel -->
+  <section id="sessions" class="le3-band py-16 sm:py-20" aria-labelledby="le3-panel">
+    <div class="container-page">
+      <p class="eyebrow">{le.panel.eyebrow}</p>
+      <h2 id="le3-panel" class="le3-h2 mt-3 max-w-4xl">{le.panel.title}</h2>
+      <p class="mt-4 max-w-3xl text-lg text-muted">{le.panel.text}</p>
+      <ul class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4" data-reveal-group>
+        {panel.map((p) => (
+          <li class="card p-6" data-reveal>
+            {p.photo ? (
+              <img src={p.photo} alt={p.name} width="72" height="72" loading="lazy" class="h-18 w-18 rounded-full object-cover" />
+            ) : (
+              <span aria-hidden="true" class="le3-avatar inline-flex h-18 w-18 items-center justify-center rounded-full text-xl font-extrabold">{p.initials}</span>
+            )}
+            <p class="mt-4 font-bold text-navy-900">{p.name}</p>
+            <p class="text-muted">{p.role}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Edu Talks and Webinars: the same card -->
+  {
+    [le.talks, le.webinars].map((group, gi) => (
+      <section class:list={['py-16 sm:py-20', gi === 1 && 'le3-band']} aria-labelledby={`le3-g${gi}`}>
+        <div class="container-page">
+          <p class="eyebrow">{group.eyebrow}</p>
+          <h2 id={`le3-g${gi}`} class="le3-h2 mt-3">{group.title}</h2>
+          <ul class="mt-10 grid gap-6 md:grid-cols-2" data-reveal-group>
+            {group.items.map((it) => (
+              <li class="card le3-card flex flex-col p-6" data-reveal>
+                <p class="le3-label text-[0.78rem] font-bold uppercase tracking-[0.14em]">{group.label}</p>
+                <h3 class="le3-h3 mt-2">{it.title}</h3>
+                <p class="mt-2 mb-5 text-muted">{it.text}</p>
+                <div class="mt-auto flex items-center gap-3 border-t border-line pt-4">
+                  {it.photo ? (
+                    <img src={it.photo} alt={it.speaker} width="48" height="48" loading="lazy" class="h-12 w-12 rounded-full object-cover" />
+                  ) : (
+                    it.initials && <span aria-hidden="true" class="le3-avatar inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-sm font-extrabold">{it.initials}</span>
+                  )}
+                  <div>
+                    <p class="font-bold text-navy-900">{it.speaker}</p>
+                    {it.org && <p class="text-muted">{it.org}</p>}
+                  </div>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    ))
+  }
+
+  <!-- Schedule -->
+  <section id="schedule" class="container-page py-16 sm:py-20" aria-labelledby="le3-schedule">
+    <h2 id="le3-schedule" class="le3-h2">Schedule (IST)</h2>
+    <table class="mt-8 w-full max-w-4xl text-left">
+      <caption class="sr-only">{le.name} {le.edition} schedule, {dateText}, times in IST</caption>
+      <tbody>
+        {le.schedule.map((r) => (
+          <tr class="border-b border-line">
+            <th scope="row" class="w-1/2 py-4 pr-4 align-top font-bold text-navy-900">{r.time}</th>
+            <td class="py-4 text-ink">{r.what}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Questions -->
+  <section id="faq" class="le3-band py-16 sm:py-20" aria-labelledby="le3-faq">
+    <div class="container-page">
+      <h2 id="le3-faq" class="le3-h2">Questions</h2>
+      <div class="mt-8 max-w-4xl">
+        {faq.map((f) => (
+          <details class="group border-b border-line py-4">
+            <summary class="cursor-pointer list-none font-bold text-navy-900 [&::-webkit-details-marker]:hidden">
+              <span aria-hidden="true" class="mr-2 inline-block transition-transform group-open:rotate-90">▸</span>{f.q}
+            </summary>
+            <p class="mt-3 pl-6 text-muted">
+              {f.q === 'Who do I contact?' ? (
+                <>Write to <a href={`mailto:${site.email}`} class="font-semibold text-navy-800 underline underline-offset-4">{site.email}</a>.</>
+              ) : (
+                f.a
+              )}
+            </p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Register: dark in both modes -->
+  <section id="register" class="le3-hero py-16 text-center text-white sm:py-20" aria-labelledby="le3-register">
+    <div class="container-page">
+      <h2 id="le3-register" class="le3-h2 text-white">{le.register.title}</h2>
+      <p class="mx-auto mt-4 max-w-xl text-lg text-white/85">{le.register.text}</p>
+      <div class="mt-8 flex flex-wrap justify-center gap-3">
+        <a href={registrationLink} {...newTab} class="btn le3-btn">Register free</a>
+        <a href={whatsapp} {...newTab} class="btn le3-btn-outline" data-le3-share data-title={`${le.name} ${le.edition}`} data-text={shareText} data-url={pageUrl}>Share with a colleague</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Explore -->
+  <section id="explore" class="container-page py-16 sm:py-20" aria-labelledby="le3-explore">
+    <p class="eyebrow">Keep going</p>
+    <h2 id="le3-explore" class="le3-h2 mt-3">Explore {site.shortName}</h2>
+    <ul class="mt-10 grid gap-6 md:grid-cols-2" data-reveal-group>
+      {le.explore.map((x) => (
+        <li data-reveal>
+          <a href={x.href} class="card card-lift le3-card block h-full p-6">
+            <span class="le3-h3 block">{x.title} <span aria-hidden="true">→</span></span>
+            <span class="mt-2 block text-muted">{x.text}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  {
+    brand && (
+      <footer class="le3-hero py-10 text-white/85">
+        <div class="container-page">
+          {site.name} · <a href={`mailto:${site.email}`} class="underline underline-offset-4 hover:text-white">{site.email}</a>
+        </div>
+      </footer>
+    )
+  }
+</div>
+
+<script>
+  // "Share with a colleague": the phone's own share menu where there is one, otherwise WhatsApp (the link's href).
+  document.addEventListener('astro:page-load', () => {
+    document.querySelectorAll<HTMLAnchorElement>('[data-le3-share]').forEach((a) => {
+      if (!navigator.share) return;
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        const { title, text, url } = a.dataset;
+        navigator.share({ title, text, url }).catch(() => {});
+      });
+    });
+  });
+</script>
+
+<style is:global>
+  /* ---- Shared shape ---- */
+  .le3-h1 { font-size: clamp(2.6rem, 8vw, 5.5rem); line-height: 1.02; letter-spacing: -0.02em; }
+  .le3-edition { display: inline-block; background: var(--le3-edition); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .le3-h2 { font-size: clamp(1.9rem, 4.5vw, 3rem); }
+  .le3-h3 { font-family: var(--font-serif); font-size: 1.3rem; font-weight: 700; color: var(--color-navy-900); line-height: 1.25; }
+  .le3-hero { background: var(--le3-hero); }
+  .le3-logo { background: #ffffff; } /* the logo has dark text: keep its card white in dark mode too */
+  .le3-glow { background: var(--le3-glow); }
+  .le3-ribbon { background: var(--le3-ribbon); transform: rotate(-1.2deg); border-radius: 0.25rem; }
+  .le3-chip { box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.35); background: rgb(255 255 255 / 0.08); }
+  .le3-btn { background: var(--le3-btn); color: var(--le3-btn-ink); font-weight: 700; }
+  .le3-btn:hover { filter: brightness(1.06); }
+  .le3-btn-outline { color: #fff; box-shadow: inset 0 0 0 2px var(--le3-outline); }
+  .le3-btn-outline:hover { background: rgb(255 255 255 / 0.1); }
+  .le3-band { background: var(--color-navy-50); }
+  .le3-card { border-top: 4px solid var(--le3-stripe); }
+  .le3-label { color: var(--le3-label); }
+  .le3-avatar { background: var(--le3-avatar); color: var(--le3-avatar-ink); }
+  .le3 .h-18 { height: 4.5rem; } .le3 .w-18 { width: 4.5rem; }
+
+  /* ---- Site look: TLRI navy, orange and green ---- */
+  .le3-site {
+    --le3-hero: linear-gradient(135deg, #071a26 0%, #0b2536 45%, #113a50 100%);
+    --le3-glow: radial-gradient(40rem 22rem at 100% 0%, rgb(220 110 50 / 0.28), transparent 60%), radial-gradient(36rem 20rem at 0% 100%, rgb(168 206 87 / 0.2), transparent 60%);
+    --le3-edition: linear-gradient(90deg, #f3a072, #a8ce57);
+    --le3-ribbon: #b4531c;
+    --le3-btn: #f3a072;
+    --le3-btn-ink: #071a26;
+    --le3-outline: rgb(255 255 255 / 0.7);
+    --le3-stripe: var(--color-ember-500);
+    --le3-label: var(--color-ember-700);
+    --le3-avatar: linear-gradient(135deg, #a8ce57, #f3a072);
+    --le3-avatar-ink: #071a26;
+  }
+
+  /* ---- Brand look: the event's purple, magenta and peach (light mode) ---- */
+  .le3-brand {
+    --font-sans: "Poppins", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+    --font-serif: "Poppins", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+    --color-navy-900: #2a0a52; /* headings */
+    --color-navy-800: #3b1270; /* links */
+    --color-navy-200: #cdb8ef;
+    --color-navy-50: #f5eefe; /* lavender bands */
+    --color-ember-700: #b0105f; /* eyebrows */
+    --color-ember-500: #d4006a;
+    --color-paper: #ffffff;
+    --color-surface: #ffffff;
+    --color-ink: #241238;
+    --color-muted: #4b3a66;
+    --color-line: #e5dafa;
+    --le3-hero: linear-gradient(135deg, #5b16b5 0%, #2a0a52 40%, #14042b 100%);
+    --le3-glow: radial-gradient(40rem 26rem at 100% 0%, rgb(212 0 106 / 0.45), transparent 60%), radial-gradient(30rem 20rem at 0% 100%, rgb(124 58 237 / 0.45), transparent 60%);
+    --le3-edition: linear-gradient(90deg, #ff5c9a, #ff9e5a);
+    --le3-ribbon: linear-gradient(90deg, #7c3aed, #d4006a);
+    --le3-btn: linear-gradient(90deg, #ff5c9a, #ff9e5a);
+    --le3-btn-ink: #2a0a52;
+    --le3-outline: #ff8cc0;
+    --le3-stripe: #d4006a;
+    --le3-label: #6d28d9;
+    --le3-avatar: linear-gradient(135deg, #ff5c9a, #ff9e5a);
+    --le3-avatar-ink: #2a0a52;
+    font-family: var(--font-sans);
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+  .le3-brand h1, .le3-brand h2, .le3-brand h3 { font-family: "Poppins", ui-sans-serif, system-ui, sans-serif; font-weight: 800; letter-spacing: -0.02em; }
+  .le3-brand .le3-h3 { font-weight: 700; }
+  .le3-brand .le3-bar { background: #14042b; border-bottom: 1px solid rgb(255 255 255 / 0.1); }
+  html:has(.le3-brand) { background: #ffffff; }
+
+  /* ---- Brand look, dark mode ---- */
+  [data-theme="dark"] .le3-brand {
+    --color-navy-900: #f6efff;
+    --color-navy-800: #e3d2ff;
+    --color-navy-200: #6b4fa0;
+    --color-navy-50: #1a0c2d;
+    --color-ember-700: #ff8cc0;
+    --color-ember-500: #e0337f;
+    --color-paper: #110620;
+    --color-surface: #1d0f33;
+    --color-ink: #efe7fb;
+    --color-muted: #c7b8de;
+    --color-line: #3a2559;
+    --le3-stripe: #e0337f;
+    --le3-label: #c4a5ff;
+  }
+  [data-theme="dark"] html:has(.le3-brand), html[data-theme="dark"]:has(.le3-brand) { background: #110620; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .le3 .btn:hover, .le3 .card-lift:hover { transform: none; }
+    .le3 details summary span { transition: none; }
+  }
+</style>

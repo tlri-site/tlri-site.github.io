@@ -1,0 +1,98 @@
+{
+  "_note": "Text for The Learning Edge 3.0 pages (/events/learning-edge-3/ and the hidden /learningedgealternate/). Date, time, mode and the registration link live in src/content/events/2027-01-23-learning-edge-3.md. Speaker photo: put a square WebP in public/images/events/learning-edge-3/ and give its path in \"photo\" (empty = initials).",
+  "eyebrow": "TIPS Learning and Research Institute presents",
+  "name": "The Learning Edge",
+  "edition": "3.0",
+  "tagline": "Sharpen Your Edge: Teach Forward",
+  "theme": "Generations, AI and Purpose in the Modern Classroom",
+  "timeText": "9:30 am to 2:30 pm IST",
+  "modeText": "Online on Microsoft Teams",
+  "description": "The Learning Edge 3.0: a free online conference for teachers and school leaders on Saturday, 23 January 2027, 9:30 am to 2:30 pm IST, on Microsoft Teams. Generations, AI and purpose in the modern classroom.",
+  "why": {
+    "eyebrow": "Why attend",
+    "title": "We learn in the company of people.",
+    "text": "Learning is a social process. Join teachers, school leaders and education thinkers for one day of perspectives, stories and practical examples you can take back to school.",
+    "points": [
+      { "title": "Perspectives", "text": "Hear how different generations in school see work, feedback and growth." },
+      { "title": "Stories", "text": "Learn from educators working on literacy and teacher well-being." },
+      { "title": "Practice", "text": "Take away steps on personal branding and safe use of AI." }
+    ]
+  },
+  "panel": {
+    "eyebrow": "Panel discussion",
+    "title": "Gen Z Teachers, Millennial Leaders: who needs to change, and how?",
+    "text": "A frank conversation on feedback, communication, commitment and career growth across generations, and what each side can do differently.",
+    "people": [
+      { "team": "shivkumar-chinnusamy", "initials": "SC", "photo": "" },
+      { "name": "Ms. Sunanda K", "role": "Principal, Casagrande School", "initials": "SK", "photo": "" },
+      { "name": "Ms. Malava Deshpande", "role": "HR, International Schools", "initials": "MD", "photo": "" },
+      { "name": "Gen Z teacher", "role": "To be announced", "initials": "Z", "photo": "" }
+    ]
+  },
+  "talks": {
+    "eyebrow": "Edu Talks",
+    "title": "Stories and conversations",
+    "label": "Edu Talk",
+    "items": [
+      {
+        "title": "Rebuilding reading and writing skills",
+        "text": "Why learners struggle to read and write with confidence, and what every teacher can do about it.",
+        "speaker": "Ms. Neha Goyal",
+        "org": "Reading Bridge",
+        "initials": "NG",
+        "photo": ""
+      },
+      {
+        "title": "Teacher burnout and well-being",
+        "text": "Recognising the signs of burnout early, and building habits and school cultures that support teachers.",
+        "speaker": "Ms. Ritika Anand",
+        "org": "",
+        "initials": "RA",
+        "photo": ""
+      }
+    ]
+  },
+  "webinars": {
+    "eyebrow": "Webinars",
+    "title": "Skills you can use on Monday",
+    "label": "Webinar",
+    "items": [
+      {
+        "title": "Personal branding in 60 minutes",
+        "text": "A practical session on presenting your strengths and building a professional presence as an educator.",
+        "speaker": "Mr. Ronald Hadrian",
+        "org": "DRH Academy",
+        "initials": "RH",
+        "photo": ""
+      },
+      {
+        "title": "Using AI safely with students",
+        "text": "Classroom guidelines for privacy, honesty and age-appropriate use of AI tools.",
+        "speaker": "Facilitator to be announced",
+        "org": "",
+        "initials": "",
+        "photo": ""
+      }
+    ]
+  },
+  "schedule": [
+    { "time": "9:30 – 10:45 am", "what": "Panel discussion" },
+    { "time": "11:15 am – 12:15 pm", "what": "Webinars" },
+    { "time": "1:30 – 2:30 pm", "what": "Edu Talks" }
+  ],
+  "faq": [
+    { "q": "Who can attend?", "a": "Teachers, school leaders and anyone working in education." },
+    { "q": "Is there a fee?", "a": "No. The conference is free." },
+    { "q": "How do I join?", "a": "The conference is live on Microsoft Teams. Register to receive the joining details." }
+  ],
+  "register": {
+    "title": "Save your seat",
+    "text": "Registration is open. Register free and we will send you the joining details."
+  },
+  "explore": [
+    { "title": "About TLRI", "text": "Who we are and what we work on.", "href": "/about/" },
+    { "title": "Training", "text": "Professional learning for teachers and leaders.", "href": "/training/" },
+    { "title": "Resources", "text": "Articles, research and classroom ideas.", "href": "/resources/" },
+    { "title": "Past editions", "text": "Highlights from earlier Learning Edge events.", "href": "/training/learning-edge/" }
+  ]
+}

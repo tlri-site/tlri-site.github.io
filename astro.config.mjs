@@ -11,6 +11,8 @@ import moved from './src/data/moved.json' with { type: 'json' };
 // When the domain moves: change `site`, add public/CNAME, and update public/robots.txt.
 const SITE = 'https://tlri-site.github.io';
 const movedUrls = new Set(moved.pages.map((p) => `${SITE}/${p.from}/`));
+// Hidden pages: reachable by their address only, never listed (they are also noindex).
+const hiddenUrls = new Set([`${SITE}/learningedgealternate/`]);
 
 // Sitemap update dates for blog posts only, from each post's `date:`.
 // The config cannot use astro:content, so this reads the front matter directly.
@@ -47,7 +49,7 @@ export default defineConfig({
   build: { format: 'directory' },
   integrations: [
     sitemap({
-      filter: (page) => !movedUrls.has(page) && !page.endsWith('/404/'),
+      filter: (page) => !movedUrls.has(page) && !hiddenUrls.has(page) && !page.endsWith('/404/'),
       serialize: (item) => {
         const lastmod = postDates.get(item.url);
         return lastmod ? { ...item, lastmod } : item;

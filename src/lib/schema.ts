@@ -165,3 +165,47 @@ export function learningResource(
 // Safe to place inside a <script> tag.
 export const toJsonLd = (graph: Node[]) =>
   JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
+
+/** An online event, for its own page (for example The Learning Edge 3.0). */
+export function event(
+  e: {
+    name: string;
+    description: string;
+    path: string;
+    start: string;
+    end?: string;
+    registrationLink?: string;
+    performers?: string[];
+    free?: boolean;
+  },
+  base: URL,
+): Node {
+  return {
+    '@type': 'EducationEvent',
+    '@id': abs(e.path, base) + '#event',
+    name: e.name,
+    description: e.description,
+    url: abs(e.path, base),
+    startDate: e.start,
+    ...(e.end ? { endDate: e.end } : {}),
+    eventStatus: 'https://schema.org/EventScheduled',
+    eventAttendanceMode: 'https://schema.org/OnlineEventAttendanceMode',
+    location: { '@type': 'VirtualLocation', url: e.registrationLink ?? abs(e.path, base) },
+    image: abs('/og-default.png', base),
+    organizer: { '@id': abs('/#organization', base) },
+    ...(e.performers?.length ? { performer: e.performers.map((name) => ({ '@type': 'Person', name })) } : {}),
+    ...(e.free
+      ? {
+          isAccessibleForFree: true,
+          offers: {
+            '@type': 'Offer',
+            price: 0,
+            priceCurrency: 'INR',
+            availability: 'https://schema.org/InStock',
+            url: e.registrationLink ?? abs(e.path, base),
+          },
+        }
+      : {}),
+    inLanguage: 'en-IN',
+  };
+}

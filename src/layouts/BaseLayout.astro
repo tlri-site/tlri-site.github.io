@@ -19,9 +19,11 @@ interface Props {
   breadcrumbs?: { name: string; href: string }[];
   /** For blog posts: marks the page as an article for link previews. */
   article?: { published: Date; author: string };
+  /** Leave out the site menu and footer (a page that brings its own, such as an event landing page). */
+  bare?: boolean;
 }
 
-const { title, seoTitle, description = site.description, image, noindex = false, schema = [], breadcrumbs, article } = Astro.props;
+const { title, seoTitle, description = site.description, image, noindex = false, schema = [], breadcrumbs, article, bare = false } = Astro.props;
 
 // Titles: about 60 characters show in Google. Drop the " | TLRI" ending when it would not fit.
 const base = seoTitle ?? title;
@@ -166,11 +168,11 @@ const graph = [
       class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-surface focus:text-navy-900 focus:px-4 focus:py-2 focus:rounded-full focus:shadow-lg"
       >Skip to content</a
     >
-    <Header />
+    {!bare && <Header />}
     <main id="main" class="flex-1" data-pagefind-body={noindex ? undefined : ''} transition:animate="fade">
       <slot />
     </main>
-    <Footer />
+    {!bare && <Footer />}
     <script>
       import '../scripts/motion.ts';
       import '../scripts/menu.ts';
