@@ -177,6 +177,7 @@ export function event(
     registrationLink?: string;
     performers?: string[];
     free?: boolean;
+    image?: string;
   },
   base: URL,
 ): Node {
@@ -191,7 +192,7 @@ export function event(
     eventStatus: 'https://schema.org/EventScheduled',
     eventAttendanceMode: 'https://schema.org/OnlineEventAttendanceMode',
     location: { '@type': 'VirtualLocation', url: e.registrationLink ?? abs(e.path, base) },
-    image: abs('/og-default.png', base),
+    image: abs(e.image ?? '/og-default.png', base),
     organizer: { '@id': abs('/#organization', base) },
     ...(e.performers?.length ? { performer: e.performers.map((name) => ({ '@type': 'Person', name })) } : {}),
     ...(e.free

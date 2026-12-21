@@ -12,6 +12,8 @@ interface Props {
   seoTitle?: string;
   description?: string;
   image?: string;
+  /** Width and height of `image`, for link previews (the default image is 1200 x 630). */
+  imageSize?: [number, number];
   noindex?: boolean;
   /** Extra schema.org nodes for this page (articles, courses, FAQs). */
   schema?: Record<string, unknown>[];
@@ -23,7 +25,7 @@ interface Props {
   bare?: boolean;
 }
 
-const { title, seoTitle, description = site.description, image, noindex = false, schema = [], breadcrumbs, article, bare = false } = Astro.props;
+const { title, seoTitle, description = site.description, image, imageSize, noindex = false, schema = [], breadcrumbs, article, bare = false } = Astro.props;
 
 // Titles: about 60 characters show in Google. Drop the " | TLRI" ending when it would not fit.
 const base = seoTitle ?? title;
@@ -123,10 +125,10 @@ const graph = [
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
     {
-      !image && (
+      (!image || imageSize) && (
         <>
-          <meta property="og:image:width" content="1200" />
-          <meta property="og:image:height" content="630" />
+          <meta property="og:image:width" content={String(imageSize?.[0] ?? 1200)} />
+          <meta property="og:image:height" content={String(imageSize?.[1] ?? 630)} />
         </>
       )
     }

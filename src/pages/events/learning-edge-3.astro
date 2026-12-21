@@ -27,6 +27,7 @@ const schema = [
       registrationLink: ev.data.registrationLink,
       performers: [team.data.name, ...performers],
       free: true,
+      image: '/images/events/learning-edge-3/preview-site.png',
     },
     base,
   ),
@@ -38,6 +39,7 @@ const schema = [
   title={`${le.name} ${le.edition}`}
   seoTitle={`${le.name} ${le.edition}: free online conference, 23 Jan 2027`}
   description={le.description}
+  image="/images/events/learning-edge-3/preview-site.png" imageSize={[1200, 630]}
   schema={schema}
   breadcrumbs={[
     { name: 'Events', href: '/events/' },
