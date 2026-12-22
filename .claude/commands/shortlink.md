@@ -1,9 +1,9 @@
 ---
-description: Make (or change, list or delete) a short link on tlri-site.github.io. Every link goes straight to its destination.
+description: Make (or change, list or delete) a short link on www.tlriindia.com. Every link goes straight to its destination.
 argument-hint: "[destination URL] [slug]"
 ---
 
-Make a short link on tlri-site.github.io. Arguments, if any: $ARGUMENTS
+Make a short link on www.tlriindia.com. Arguments, if any: $ARGUMENTS
 
 Every link is made by the `tlri-shortlinks` Cloudflare Worker (see `tools/shortlinks-worker/README.md`). The commands
 below call it from the project folder. The password comes from `C:\Claude_Projects\TLRI-private\shortlinks-settings.json`;
@@ -17,9 +17,9 @@ never print it or copy it into the repository.
    the password see it). The helper commits the link's page and the updated list page to the site repository; GitHub
    Actions then publishes the site.
 4. Wait about a minute, then check every 30 seconds, for up to 5 minutes, until
-   `curl -s -o /dev/null -w "%{http_code}" https://tlri-site.github.io/<slug>/` returns 200.
+   `curl -s -o /dev/null -w "%{http_code}" https://www.tlriindia.com/<slug>/` returns 200.
    If it does not, look at the publish run with `gh run list -R tlri-site/tlri-site.github.io -L 3` and tell Madan.
-5. Reply with the short link `https://tlri-site.github.io/<slug>/` and where it goes.
+5. Reply with the short link `https://www.tlriindia.com/<slug>/` and where it goes.
 
 Other jobs:
 - List every short link ("show my short links"): `python -I tools/shortlinks.py list`, and show Madan the result.
@@ -28,4 +28,4 @@ Other jobs:
 - After setup, a password change or a change of site address: `python -I tools/shortlinks.py rebuild`.
 
 The helper's commits land on `main` on GitHub, so run `git pull` before committing other work.
-Madan can do all of this himself at https://tlri-site.github.io/shortlinks/ with the password.
+Madan can do all of this himself at https://www.tlriindia.com/shortlinks/ with the password.

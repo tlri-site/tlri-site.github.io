@@ -7,9 +7,9 @@ import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 import moved from './src/data/moved.json' with { type: 'json' };
 
-// The site lives at https://tlri-site.github.io until tlriindia.com is pointed here.
-// When the domain moves: change `site`, add public/CNAME, and update public/robots.txt.
-const SITE = 'https://tlri-site.github.io';
+// The site lives at https://www.tlriindia.com (since 22 Dec 2026). tlriindia.com and tlri-site.github.io forward here.
+// The custom domain is set in the repository's Settings → Pages (the publish workflow needs no CNAME file).
+const SITE = 'https://www.tlriindia.com';
 const movedUrls = new Set(moved.pages.map((p) => `${SITE}/${p.from}/`));
 // Hidden pages: reachable by their address only, never listed (they are also noindex).
 const hiddenUrls = new Set([`${SITE}/learningedgealternate/`]);

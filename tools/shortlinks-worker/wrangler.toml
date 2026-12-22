@@ -1,4 +1,4 @@
-# Short links for tlri-site.github.io (15 Dec 2026). Copied from Madan's portfolio helper, with no cards:
+# Short links for www.tlriindia.com (15 Dec 2026; the site was tlri-site.github.io until 22 Dec 2026). Copied from Madan's portfolio helper, with no cards:
 # every link goes straight through. The /shortlinks/ page and tools/shortlinks.py both call this worker.
 # Deploy from this folder with:  npx wrangler deploy
 # This folder is in the PUBLIC repository: never put a password or token here.
@@ -11,11 +11,12 @@ binding = "DB"
 id = "247242287a7242e3bd4cf10c4b425a91"   # KV namespace titled "TLRI_SHORTLINKS" (its own; not the portfolio's)
 
 [vars]
-ALLOWED_ORIGIN = "https://tlri-site.github.io"
+# Pages allowed to call this worker (comma-separated). The site forwards the other addresses to www.
+ALLOWED_ORIGIN = "https://www.tlriindia.com,https://tlriindia.com"
 SITE_REPO = "tlri-site/tlri-site.github.io"
 SITE_BRANCH = "main"
-# The address short links start with. When tlriindia.com moves here: change it, `npx wrangler deploy`, then `rebuild`.
-SITE_URL = "https://tlri-site.github.io/"
+# The address short links start with (www.tlriindia.com since 22 Dec 2026). If it changes: change it, `npx wrangler deploy`, then `rebuild`.
+SITE_URL = "https://www.tlriindia.com/"
 # This worker's own address; the /shortlinks/ page sends its changes here.
 API_URL = "https://tlri-shortlinks.madankumarpc.workers.dev"
 # Public: it sits in the /shortlinks/ page too. The key made from it and the password is the VIEWER_KEY secret.

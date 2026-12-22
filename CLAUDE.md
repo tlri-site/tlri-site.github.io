@@ -2,7 +2,7 @@
 
 This is the website of TIPS Learning and Research Institute (TLRI): a knowledge hub and training site for teachers. The requirements are in `PRD-TLRI-Website.md` (v0.5). Read the section you need, not the whole file.
 
-Live at https://tlri-site.github.io (GitHub account `tlri-site`, repository `tlri-site.github.io`). Madan pushes from the `pcmadankumar` account as a collaborator. tlriindia.com moves here in phase 1e.
+Live at https://www.tlriindia.com since 22 Dec 2026 (tlriindia.com and the old https://tlri-site.github.io forward there). GitHub account `tlri-site`, repository `tlri-site.github.io`; the custom domain is set in the repository's Settings → Pages (needs the `tlri-site` account). Madan pushes from the `pcmadankumar` account as a collaborator.
 
 ## Ground rules
 
@@ -90,7 +90,7 @@ Ask for: title, series (Mastery Miles, The Learning Edge, Training Nexus, Other)
 Edit `src/data/site.json` only. Team members: `src/content/team/*.md` (photo in `src/assets/team/`, links: Website, LinkedIn, Instagram).
 
 ### Make a short link
-Use `/shortlink` (or `python -I tools/shortlinks.py add <slug> <https-url> --note "..."`). Every link goes straight to its destination. Names used by site pages are refused. The helper commits to `main`; the link works in about two minutes. Madan can also use https://tlri-site.github.io/shortlinks/ with the password. Setup and keys: `tools/shortlinks-worker/README.md` (the GitHub key belongs to the `tlri-site` account; secrets live only in Cloudflare and `TLRI-private`).
+Use `/shortlink` (or `python -I tools/shortlinks.py add <slug> <https-url> --note "..."`). Every link goes straight to its destination. Names used by site pages are refused. The helper commits to `main`; the link works in about two minutes. Madan can also use https://www.tlriindia.com/shortlinks/ with the password. Setup and keys: `tools/shortlinks-worker/README.md` (the GitHub key belongs to the `tlri-site` account; secrets live only in Cloudflare and `TLRI-private`).
 
 ### Enquiry form
 On since 9 Dec 2026: the Web3Forms key for tlri@tipse.info is in `web3formsAccessKey` in `site.json` (public by design). Enquiries arrive by email at tlri@tipse.info. If the key is ever removed, `/enquire/` falls back to email and WhatsApp buttons. Do not send test enquiries without asking Madan.

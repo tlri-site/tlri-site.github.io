@@ -1,12 +1,12 @@
 # Short links for the TLRI website (Cloudflare Worker `tlri-shortlinks`)
 
 This is the one place TLRI short links are made (15 Dec 2026). A short link looks like
-https://tlri-site.github.io/webinar-ai/ and goes straight to its destination: no card, no wait.
+https://www.tlriindia.com/webinar-ai/ and goes straight to its destination: no card, no wait.
 It is a copy of the helper on Madan's portfolio, with its own worker and its own storage.
 
 There are two ways in, and both use this helper:
 
-- **The page:** https://tlri-site.github.io/shortlinks/ . Unlock it with the password, then use
+- **The page:** https://www.tlriindia.com/shortlinks/ . Unlock it with the password, then use
   "+ Make a short link", "Change destination" or "Delete".
 - **Claude Code:** `/shortlink`, which runs `tools/shortlinks.py` (`list`, `add`, `set-url`, `delete`, `rebuild`).
 
@@ -40,7 +40,7 @@ Because the helper commits on GitHub, run `git pull` before committing other wor
 
 - **New password:** change `admin_password` in the private settings file, run `node set-secrets.mjs` again, then
   `rebuild` (the list page is locked again with the new password).
-- **Site moves to tlriindia.com:** change `SITE_URL` in `wrangler.toml`, run `npx wrangler deploy`, then `rebuild`.
+- **Site address changes** (it moved from tlri-site.github.io to www.tlriindia.com on 22 Dec 2026): change `SITE_URL` and `ALLOWED_ORIGIN` in `wrangler.toml`, run `npx wrangler deploy`, then `rebuild`.
 - **Lost device or leaked key:** delete the GitHub key on github.com, make a new one (step 1), then
   `npx wrangler secret put GITHUB_TOKEN`.
 - **Code change here:** `npx wrangler deploy` from this folder. Secrets stay as they are.
@@ -54,7 +54,7 @@ Because the helper commits on GitHub, run `git pull` before committing other wor
 ## Safety
 
 - The password is checked on every change. 8 wrong tries from one address lock it out for 15 minutes.
-- Browser calls are only accepted from https://tlri-site.github.io.
+- Browser calls are only accepted from the addresses in `ALLOWED_ORIGIN` (https://www.tlriindia.com and https://tlriindia.com).
 - The helper refuses short names the site uses (every page, the old tlriindia.com addresses, the curriculum hubs,
   years such as 2026, and anything already in `public/` or `src/pages/`), and destinations that do not start with
   https://. It also refuses wordpress.com and blogspot.com links, which the site's link check does not allow.

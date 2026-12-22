@@ -1,4 +1,4 @@
-// Short links for tlri-site.github.io (15 Dec 2026). The single place TLRI short links are made.
+// Short links for www.tlriindia.com (15 Dec 2026). The single place TLRI short links are made.
 // Every link goes straight through to its destination: no cards, no types.
 //
 // GET  /health                                              -> { ok, configured }
@@ -43,7 +43,8 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const origin = request.headers.get('Origin');
-    if (origin && origin !== env.ALLOWED_ORIGIN) return json({ error: 'forbidden_origin' }, 403);
+    if (origin && !allowedOrigins(env).includes(origin)) return json({ error: 'forbidden_origin' }, 403);
+    env = { ...env, CORS_ORIGIN: origin || allowedOrigins(env)[0] || '' };
     if (request.method === 'OPTIONS') return cors(env, new Response(null, { status: 204 }));
     if (request.method === 'GET' && url.pathname === '/health')
       return cors(env, json({ ok: true, service: 'tlri-shortlinks', configured: configured(env) }));
@@ -99,8 +100,12 @@ async function getLinks(env) {
 function istToday() {
   return new Date(Date.now() + 5.5 * 3600 * 1000).toISOString().slice(0, 10);
 }
+// ALLOWED_ORIGIN is a comma-separated list of the pages that may call this worker.
+function allowedOrigins(env) {
+  return String(env.ALLOWED_ORIGIN || '').split(',').map((s) => s.trim()).filter(Boolean);
+}
 function siteUrl(env) {
-  return String(env.SITE_URL || 'https://tlri-site.github.io/').replace(/\/?$/, '/');
+  return String(env.SITE_URL || 'https://www.tlriindia.com/').replace(/\/?$/, '/');
 }
 function checkDestination(env, d, slug) {
   const bad = (message) => json({ error: 'bad_destination', message }, 400);
@@ -289,7 +294,7 @@ function json(obj, status = 200) {
 }
 function cors(env, res) {
   const h = new Headers(res.headers);
-  h.set('Access-Control-Allow-Origin', env.ALLOWED_ORIGIN || '');
+  h.set('Access-Control-Allow-Origin', env.CORS_ORIGIN || '');
   h.set('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
   h.set('Access-Control-Allow-Headers', 'Content-Type');
   h.set('Access-Control-Max-Age', '600');

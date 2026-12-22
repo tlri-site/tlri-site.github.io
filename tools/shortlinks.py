@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Short links for tlri-site.github.io, from Claude Code (15 Dec 2026).
+"""Short links for www.tlriindia.com, from Claude Code (15 Dec 2026).
 
 Every TLRI short link is made by the `tlri-shortlinks` Cloudflare Worker (tools/shortlinks-worker), the same
 helper the /shortlinks/ page uses. It keeps the master list, writes public/<slug>/index.html and the
@@ -27,7 +27,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SETTINGS = os.environ.get('TLRI_SHORTLINKS_SETTINGS') or os.path.normpath(
     os.path.join(HERE, '..', '..', 'TLRI-private', 'shortlinks-settings.json'))
 WORKER_URL = 'https://tlri-shortlinks.madankumarpc.workers.dev'
-SITE_URL = 'https://tlri-site.github.io/'
+SITE_URL = 'https://www.tlriindia.com/'
 MESSAGES = {
     'wrong_password': 'the password in shortlinks-settings.json does not match the helper',
     'too_many_attempts': 'too many wrong passwords from this computer; wait 15 minutes',

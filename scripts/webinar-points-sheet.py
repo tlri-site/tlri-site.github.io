@@ -14,7 +14,7 @@ from openpyxl.worksheet.datavalidation import DataValidation
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT.parent / "TLRI-private" / "TLRI-Webinar-Key-Points-For-Approval.xlsx"
-SITE = "https://tlri-site.github.io"
+SITE = "https://www.tlriindia.com"
 
 drafts = {}
 for f in sorted((ROOT / "drafts").glob("webinar-key-points-*.json")):
