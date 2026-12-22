@@ -93,7 +93,7 @@
         <div>
           <span class="brand">TLRI</span>
           <h1>Short links</h1>
-          <p class="sub">Every short link on tlri-site.github.io, newest first. Each one goes straight to its address.</p>
+          <p class="sub">Every short link on www.tlriindia.com, newest first. Each one goes straight to its address.</p>
         </div>
         <button class="ghost" type="button" id="relock">Lock</button>
       </div>
@@ -109,7 +109,7 @@
             </div>
             <div>
               <label for="slug">Short name</label>
-              <div class="slugrow"><span>tlri-site.github.io/</span><input id="slug" required maxlength="40" autocapitalize="none" autocomplete="off" spellcheck="false" placeholder="webinar-ai"></div>
+              <div class="slugrow"><span>www.tlriindia.com/</span><input id="slug" required maxlength="40" autocapitalize="none" autocomplete="off" spellcheck="false" placeholder="webinar-ai"></div>
               <p class="hint">2 to 40 lowercase letters, numbers and dashes. Names the site already uses are refused.</p>
             </div>
             <div>
@@ -133,7 +133,7 @@
   </main>
   <script>
     (function () {
-      var DATA = {"salt":"gtpC+WNFhD3Nz6/D99XC/w==","iv":"9y2IrGU5a6sXd0Dj","iterations":600000,"ct":"VBHvfBubhLjW2uqOsudHmvB5KxpL3OCo9xeBMZjoWYf79tSTtVYL61+zkobpp2YdEihvRKmavRubOu36H80RFDP9zaTxJLCVNSJ9QxcVqTXoouTnKhHPhmLUIMja1SS1s3ZvCCL8xp5JWF5dvG3xQbBq3P8GCr2ZkDcearWHmnuMj8S1l6T+K6fhlR5teUnZ0BEwdveGsRAEau3M+0tJPnCH8GWiJH3RAuVumEW2MFo3xlu8YkaDANkOgDL9gqJkTyfNSMiCT0onAu21CIMd57234HftSNWC+sQzGfkzFZrwhQq4oiINjm9QPQEB6s2glLULt4+R39Yyh9K7kdCjJggEECNQQE8NoI0nmqGaz8lzmNAB14n7IDS/6C2p5ECd/HqQrhTeFZt4YuXijec39w80xvoNyhYPPtohTkW3Pcvtsw6i/zrae0uRyglCQdI="}, API = "https://tlri-shortlinks.madankumarpc.workers.dev", BASE = "https://tlri-site.github.io/";
+      var DATA = {"salt":"gtpC+WNFhD3Nz6/D99XC/w==","iv":"nrFgiAS25juhfhaL","iterations":600000,"ct":"QU3l1UKGQXY/CsclmEdoNrUcss7Ut3Pa7PpM6bT6PdEW3TXXJGUhrq7237PgyNmyd/EmpDY6Rhnu6exa3TvxXmwu7a+si6QX0vfNf71vbmQ3rfiU6qgYFkL+dezQFBdmtXnOqIphiv92fPGjH+HgFnGkec/VSXmpE0kilmhYMCzm74ad+FQYHpVCbjeAqY+kwf3tdr/xnlZRAf8T974xaUxc8mQWDrdlv+XmFqWLLOBi2hmtk3ggyTPbgDjh+epdjYac5zCVk7fRQ2tI22tZL+JJHWDTcI2DfcNFtdtKoQSHn7AFFub0QwfNAHcVH/NY+JVUw+x2tu7M7OY+nvY8JJI1qGWkoMUpLqLwAMfkXZQLqDXATgxW/sr9st+7/4g9SK8QNdxIUvYVECezYDBxe9Q7GsIlnk+fXMasJmyMnIzqWjL3MFT/LCqZWAVj1Sybm6SlvnXHy7szcUKMmZzx50uZTeQ="}, API = "https://tlri-shortlinks.madankumarpc.workers.dev", BASE = "https://www.tlriindia.com/";
       var LIVE = 'It works in about two minutes, once the site has published.';
       var $ = function (id) { return document.getElementById(id); };
       var form = $('lock'), pin = $('pin'), msg = $('msg'), list = $('list'), items = $('items'), q = $('q'), count = $('count'), btn = $('open');
