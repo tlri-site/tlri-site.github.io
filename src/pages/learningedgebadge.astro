@@ -219,10 +219,10 @@ const newTab = { target: '_blank', rel: 'noopener' };
 
       // "I'm attending" and the event name, with "3.0" in the orange-to-green gradient.
       ctx.textBaseline = 'alphabetic';
-      ctx.fillStyle = 'rgba(255, 255, 255, 0.82)';
-      ctx.font = `600 30px ${SANS}`;
+      ctx.fillStyle = '#ffffff';
+      ctx.font = `800 40px ${SANS}`;
       if ('letterSpacing' in ctx) (ctx as CanvasRenderingContext2D & { letterSpacing: string }).letterSpacing = '5px';
-      ctx.fillText(cfg.kicker.toUpperCase(), 72, 262);
+      ctx.fillText(cfg.kicker.toUpperCase(), 72, 264);
       if ('letterSpacing' in ctx) (ctx as CanvasRenderingContext2D & { letterSpacing: string }).letterSpacing = '0px';
 
       let size = 100;
@@ -442,7 +442,7 @@ const newTab = { target: '_blank', rel: 'noopener' };
     });
 
     // Draw once the badge fonts are in (the canvas cannot wait for them on its own).
-    const fonts = ['400 30px "Inter Variable"', '600 30px "Inter Variable"', '700 60px "Source Serif 4 Variable"'];
+    const fonts = ['400 30px "Inter Variable"', '600 30px "Inter Variable"', '800 40px "Inter Variable"', '700 60px "Source Serif 4 Variable"'];
     Promise.all(fonts.map((f) => document.fonts.load(f, 'The Learning Edge 3.0'))).catch(() => {}).then(draw);
     draw();
   }
