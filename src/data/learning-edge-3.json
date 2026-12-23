@@ -133,7 +133,9 @@
   ],
   "register": {
     "title": "Save your seat",
-    "text": "Registration is open. Register free and we will send you the joining details."
+    "text": "Registration is open. Register free and we will send you the joining details.",
+    "soonTitle": "Save the date",
+    "soonText": "Registration opens soon. Add the date to your calendar now."
   },
   "explore": [
     {

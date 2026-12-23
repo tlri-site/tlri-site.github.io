@@ -37,10 +37,12 @@ const fmt = (iso: string) =>
               </p>
             </div>
             <div class="flex shrink-0 flex-wrap gap-3">
-              {e.data.registrationLink && (
+              {e.data.registrationLink ? (
                 <a href={e.data.registrationLink} target="_blank" rel="noopener" class="btn btn-accent">
                   Register
                 </a>
+              ) : (
+                <span class="inline-flex min-h-11 items-center rounded-full bg-white/10 px-5 font-semibold text-white ring-1 ring-white/45">Registration opens soon</span>
               )}
               {e.data.page && <a href={e.data.page} class="btn bg-white text-navy-900 hover:bg-navy-50">Details</a>}
             </div>

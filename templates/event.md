@@ -11,6 +11,7 @@ startDateTime: ""
 mode: ""
 speakers: []
 # The Google Form link
+# Google Form link. Leave it out (or comment it) and every Register button says "Registration opens soon".
 registrationLink: 
 # Optional: the event's own page on this site, for example /events/learning-edge-3/
 # page: 
