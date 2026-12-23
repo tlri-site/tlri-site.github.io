@@ -158,12 +158,16 @@
     }
   ],
   "badge": {
-    "_note": "Text for the badge page /learningedgebadge/ (hidden; the link goes out in the registration email). {page} in post is filled in with the event page address.",
+    "_note": "Text for the badge page /learningedgebadge/ (hidden; the link goes out in the registration email). In the messages, {page} is the event page and {joining} is one of the joining lines (or nothing when role and school are empty).",
     "title": "Make your Learning Edge 3.0 badge",
     "text": "Add your photo, name, role and school. Download your badge and share it on LinkedIn or WhatsApp, so your colleagues know you are attending.",
     "privacy": "Your photo and details stay on your device. Nothing you add here is uploaded or saved.",
     "kicker": "I'm attending",
     "footer": "Free and online · www.tlriindia.com",
-    "post": "I'm attending The Learning Edge 3.0, a free online conference by TIPS Learning and Research Institute (TLRI), on Saturday, 23 January 2027.\n\nThe theme is Sharpen Your Edge: Teach Forward. Join me: {page}\n\n#TheLearningEdge #TLRI #Teachers #TeacherDevelopment"
+    "linkedin": "I'm attending The Learning Edge 3.0, a free online conference for educators by TIPS Learning and Research Institute (TLRI), on Saturday, 23 January 2027, 9:30 am to 2:30 pm IST.{joining}\n\nThis year's theme: Sharpen Your Edge: Teach Forward. Generations, AI and purpose in the modern classroom.\n\nJoin me. Register free: {page}\n\n#TheLearningEdge #TLRI #Teachers #TeacherDevelopment",
+    "whatsapp": "Hi! I'm attending The Learning Edge 3.0, a free online conference for teachers on Saturday, 23 January 2027 (9:30 am to 2:30 pm IST, on Microsoft Teams).{joining} Join me! Register free: {page}",
+    "joiningBoth": " I'm joining as {role} at {school}.",
+    "joiningRole": " I'm joining as {role}.",
+    "joiningSchool": " I'm joining from {school}."
   }
 }

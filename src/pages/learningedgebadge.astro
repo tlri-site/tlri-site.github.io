@@ -23,7 +23,6 @@ const dateText = (() => {
 })();
 
 const b = le.badge;
-const post = b.post.replace('{page}', eventUrl);
 const config = {
   logo: logo.src,
   logoRatio: logo.width / logo.height,
@@ -33,11 +32,16 @@ const config = {
   tagline: le.tagline,
   chips: [dateText, le.timeText, 'Microsoft Teams'],
   footer: b.footer,
+  // Share messages: {joining} becomes one of the joining lines, filled with the role and school typed in the form.
+  linkedin: b.linkedin.replace('{page}', eventUrl),
+  whatsapp: b.whatsapp.replace('{page}', eventUrl),
+  joiningBoth: b.joiningBoth,
+  joiningRole: b.joiningRole,
+  joiningSchool: b.joiningSchool,
 };
-const linkedin = `https://www.linkedin.com/feed/?shareActive=true&text=${encodeURIComponent(post)}`;
+const firstMessage = (t: string) => t.replace('{joining}', '');
 const field = 'block w-full min-w-0 min-h-11 rounded-xl border border-line bg-surface px-4 py-2.5 text-base text-ink placeholder:text-muted focus:border-navy-600';
 const label = 'block font-semibold text-ink';
-const newTab = { target: '_blank', rel: 'noopener' };
 ---
 
 <BaseLayout title={b.title} description={b.text} image="/images/events/learning-edge-3/preview-site.png" imageSize={[1200, 630]} noindex>
@@ -101,7 +105,14 @@ const newTab = { target: '_blank', rel: 'noopener' };
         <canvas width="1080" height="1080" class="mt-4 block aspect-square w-full rounded-2xl shadow-xl" role="img" aria-label="Preview of your badge" data-badge-canvas></canvas>
         <div class="mt-6 flex flex-wrap gap-3">
           <button type="button" class="btn btn-accent" data-badge-download>Download badge</button>
-          <button type="button" class="btn btn-ghost" data-badge-share hidden>Share badge</button>
+          <button type="button" class="btn btn-ghost gap-2" data-badge-share="linkedin">
+            <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6a3.8 3.8 0 0 1 3.4-1.9c3.6 0 4.3 2.4 4.3 5.5v6.3ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2ZM7.1 20.5H3.5V9h3.6v11.5ZM22.2 0H1.8A1.8 1.8 0 0 0 0 1.7v20.6A1.8 1.8 0 0 0 1.8 24h20.4a1.8 1.8 0 0 0 1.8-1.7V1.7A1.8 1.8 0 0 0 22.2 0Z" /></svg>
+            Share on LinkedIn
+          </button>
+          <button type="button" class="btn btn-ghost gap-2" data-badge-share="whatsapp">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.4.4 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z" /></svg>
+            Share on WhatsApp
+          </button>
         </div>
         <p class="mt-3 min-h-6 text-sm text-muted" role="status" aria-live="polite" data-badge-status></p>
       </div>
@@ -109,19 +120,12 @@ const newTab = { target: '_blank', rel: 'noopener' };
 
     <section class="le3-band py-12 sm:py-16" aria-labelledby="badge-post">
       <div class="container-page max-w-3xl">
-        <h2 id="badge-post" class="le3-h2">Share it on LinkedIn</h2>
-        <ol class="mt-5 list-decimal space-y-2 pl-6 text-lg text-ink">
-          <li>Download your badge.</li>
-          <li>Copy the post text below.</li>
-          <li>Open LinkedIn, start a post, add your badge picture and paste the text.</li>
-        </ol>
-        <label for="badge-post-text" class="sr-only">Post text</label>
-        <textarea id="badge-post-text" readonly rows="6" class:list={[field, 'mt-6 resize-y leading-relaxed']} data-badge-post>{post}</textarea>
-        <div class="mt-4 flex flex-wrap gap-3">
-          <button type="button" class="btn btn-accent" data-badge-copy>Copy post text</button>
-          <a href={linkedin} {...newTab} class="btn btn-ghost">Open LinkedIn</a>
-        </div>
-        <p class="mt-3 min-h-6 text-sm text-muted" role="status" aria-live="polite" data-badge-copy-status></p>
+        <h2 id="badge-post" class="le3-h2">Your messages</h2>
+        <p class="mt-4 text-lg text-muted">The share buttons send your badge with these words. Change them if you like.</p>
+        <label for="badge-msg-linkedin" class:list={[label, 'mt-8']}>LinkedIn message</label>
+        <textarea id="badge-msg-linkedin" rows="6" class:list={[field, 'mt-2 resize-y leading-relaxed']} data-badge-msg="linkedin">{firstMessage(config.linkedin)}</textarea>
+        <label for="badge-msg-whatsapp" class:list={[label, 'mt-6']}>WhatsApp message</label>
+        <textarea id="badge-msg-whatsapp" rows="4" class:list={[field, 'mt-2 resize-y leading-relaxed']} data-badge-msg="whatsapp">{firstMessage(config.whatsapp)}</textarea>
       </div>
     </section>
   </div>
@@ -132,6 +136,7 @@ const newTab = { target: '_blank', rel: 'noopener' };
   type Config = {
     logo: string; logoRatio: number; kicker: string; name: string; edition: string;
     tagline: string; chips: string[]; footer: string;
+    linkedin: string; whatsapp: string; joiningBoth: string; joiningRole: string; joiningSchool: string;
   };
   const W = 1080;
   const SANS = '"Inter Variable", "Segoe UI", system-ui, sans-serif';
@@ -191,7 +196,6 @@ const newTab = { target: '_blank', rel: 'noopener' };
     const xIn = $<HTMLInputElement>('[data-badge-x]');
     const yIn = $<HTMLInputElement>('[data-badge-y]');
     const status = $<HTMLElement>('[data-badge-status]');
-    const shareBtn = $<HTMLButtonElement>('[data-badge-share]');
 
     let photo: HTMLCanvasElement | null = null;
     const logo = new Image();
@@ -351,6 +355,7 @@ const newTab = { target: '_blank', rel: 'noopener' };
         adjust.hidden = false; removeBtn.hidden = false; photoText.textContent = 'Change photo';
         status.textContent = '';
         redraw();
+        refreshFile();
       };
       img.onerror = () => {
         URL.revokeObjectURL(url);
@@ -413,37 +418,85 @@ const newTab = { target: '_blank', rel: 'noopener' };
       setTimeout(() => URL.revokeObjectURL(a.href), 4000);
       status.textContent = 'Your badge is downloaded. Look in your Downloads folder or Photos.';
     });
-    const probe = new File([new Blob(['x'], { type: 'image/png' })], 'badge.png', { type: 'image/png' });
-    if (navigator.canShare && navigator.canShare({ files: [probe] })) {
-      shareBtn.hidden = false;
-      shareBtn.addEventListener('click', async () => {
-        if (!ready()) return;
-        const file = await badgeFile();
-        if (!file) return;
-        const text = root.querySelector<HTMLTextAreaElement>('[data-badge-post]')!.value;
-        navigator.share({ files: [file], text }).catch(() => {});
+    // The two messages. They follow the role and school typed above until the visitor edits one by hand.
+    type App = 'linkedin' | 'whatsapp';
+    const boxes = {
+      linkedin: $<HTMLTextAreaElement>('[data-badge-msg="linkedin"]'),
+      whatsapp: $<HTMLTextAreaElement>('[data-badge-msg="whatsapp"]'),
+    };
+    const edited = { linkedin: false, whatsapp: false };
+    const joining = () => {
+      const role = roleIn.value.trim(), school = schoolIn.value.trim();
+      const line = role && school ? cfg.joiningBoth : role ? cfg.joiningRole : school ? cfg.joiningSchool : '';
+      return line.replace('{role}', role).replace('{school}', school);
+    };
+    const fit = (t: HTMLTextAreaElement) => { t.style.height = 'auto'; t.style.height = `${t.scrollHeight + 4}px`; };
+    const fillMessages = () => {
+      (['linkedin', 'whatsapp'] as App[]).forEach((app) => {
+        if (!edited[app]) boxes[app].value = cfg[app].replace('{joining}', joining());
+        fit(boxes[app]);
       });
-    }
+    };
+    (['linkedin', 'whatsapp'] as App[]).forEach((app) => {
+      boxes[app].addEventListener('input', () => { edited[app] = true; fit(boxes[app]); });
+    });
+    [roleIn, schoolIn].forEach((el) => el.addEventListener('input', fillMessages));
+    window.addEventListener('resize', fillMessages);
+    fillMessages();
 
-    // Copy the LinkedIn post text.
-    const postBox = $<HTMLTextAreaElement>('[data-badge-post]');
-    const copyStatus = $<HTMLElement>('[data-badge-copy-status]');
-    const fit = () => { postBox.style.height = 'auto'; postBox.style.height = `${postBox.scrollHeight + 4}px`; };
-    fit();
-    window.addEventListener('resize', fit);
-    $<HTMLButtonElement>('[data-badge-copy]').addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(postBox.value);
-      } catch {
-        postBox.select();
-        document.execCommand('copy');
-      }
-      copyStatus.textContent = 'Copied. Paste it into your LinkedIn post.';
+    // A ready-made copy of the badge, so a phone's share panel can open straight away
+    // (some phones only open it if nothing is waited for after the tap).
+    let readyFile: File | null = null;
+    let fileTimer = 0;
+    const refreshFile = () => {
+      readyFile = null;
+      clearTimeout(fileTimer);
+      fileTimer = window.setTimeout(() => { badgeFile().then((f) => { readyFile = f; }); }, 400);
+    };
+    [nameIn, roleIn, schoolIn, zoomIn, xIn, yIn].forEach((el) => el.addEventListener('input', refreshFile));
+    removeBtn.addEventListener('click', refreshFile);
+
+    // Phones and tablets: the device's share panel, with the badge and the message.
+    // Computers: download the badge and open LinkedIn or WhatsApp Web with the message filled in.
+    const probe = new File([new Blob(['x'], { type: 'image/png' })], 'badge.png', { type: 'image/png' });
+    const panel = !!navigator.canShare && navigator.canShare({ files: [probe] }) && matchMedia('(pointer: coarse)').matches;
+    const copy = (text: string) => navigator.clipboard?.writeText(text).catch(() => {});
+    const download = (file: File) => {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(file); a.download = file.name;
+      document.body.append(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    };
+    const name = { linkedin: 'LinkedIn', whatsapp: 'WhatsApp' };
+    root.querySelectorAll<HTMLButtonElement>('[data-badge-share]').forEach((btn) => {
+      const app = btn.dataset.badgeShare as App;
+      btn.addEventListener('click', async () => {
+        if (!ready()) return;
+        const text = boxes[app].value.trim();
+        copy(text);
+        if (panel) {
+          const file = readyFile ?? (await badgeFile());
+          if (!file) { status.textContent = 'The badge could not be made. Please try again.'; return; }
+          status.textContent = `Choose ${name[app]} in the list. Your message is copied too: paste it if it is missing.`;
+          navigator.share({ files: [file], text }).catch(() => {});
+          return;
+        }
+        // Open the app's page first, while the click still counts, so the browser does not block it.
+        const url = app === 'linkedin'
+          ? `https://www.linkedin.com/feed/?shareActive=true&text=${encodeURIComponent(text)}`
+          : `https://wa.me/?text=${encodeURIComponent(text)}`;
+        window.open(url, '_blank', 'noopener');
+        const file = await badgeFile();
+        if (file) download(file);
+        status.textContent = app === 'linkedin'
+          ? 'Your badge is downloaded and your message is copied. In LinkedIn, add the badge picture to your post (paste the message if it is missing).'
+          : 'Your badge is downloaded. In WhatsApp, choose a chat, then attach the badge picture to your message.';
+      });
     });
 
     // Draw once the badge fonts are in (the canvas cannot wait for them on its own).
     const fonts = ['400 30px "Inter Variable"', '600 30px "Inter Variable"', '800 40px "Inter Variable"', '700 60px "Source Serif 4 Variable"'];
-    Promise.all(fonts.map((f) => document.fonts.load(f, 'The Learning Edge 3.0'))).catch(() => {}).then(draw);
+    Promise.all(fonts.map((f) => document.fonts.load(f, 'The Learning Edge 3.0'))).catch(() => {}).then(() => { draw(); refreshFile(); });
     draw();
   }
 
