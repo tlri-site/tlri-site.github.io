@@ -79,6 +79,9 @@ const latest = [
     </div>
   </section>
 
+  <!-- Next event: highlighted, just above Resources (shows only when one is coming up) -->
+  <NextEvent />
+
   <!-- Resources -->
   <section class="container-page py-20 sm:py-24" aria-labelledby="resources-h">
     <div class="max-w-2xl" data-reveal>
@@ -109,7 +112,6 @@ const latest = [
     )
   }
 
-  <NextEvent />
 
   <!-- Proof strip -->
   <section class="relative overflow-hidden bg-navy-800 text-white" aria-label="TLRI in numbers">
@@ -149,7 +151,7 @@ const latest = [
   <AboutSections />
 
   <!-- Community -->
-  <section class="container-page" aria-labelledby="community">
+  <section class="container-page pb-16 sm:pb-20" aria-labelledby="community">
     <div class="card relative overflow-hidden px-6 py-12 text-center sm:px-12" data-reveal>
       <div aria-hidden="true" class="absolute inset-x-0 top-0 h-1.5 bg-[linear-gradient(90deg,var(--color-navy-700)_0_33%,var(--color-ember-500)_33%_66%,var(--color-leaf-500)_66%)]"></div>
       <h2 id="community" class="text-3xl">Learn with the TLRI community</h2>

@@ -1,0 +1,453 @@
+---
+// The Learning Edge 3.0 badge maker (23 Dec 2026). Hidden: noindex, left out of the sitemap (astro.config.mjs),
+// site search, llms.txt and every menu. Its link goes out in the registration email (Madan's Make.com automation).
+// Everything happens in the visitor's browser: the photo and details are drawn on a canvas and never uploaded.
+// Text: "badge" in src/data/learning-edge-3.json. Look: the site's colours and fonts, like /events/learning-edge-3/
+// (.le3-site in src/styles/le3.css), with the site header and footer.
+import '../styles/le3.css';
+import { getEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import logo from '../assets/brand/tlri-logo.png';
+import le from '../data/learning-edge-3.json';
+
+const ev = (await getEntry('events', '2027-01-23-learning-edge-3'))!;
+const eventPath = ev.data.page ?? '/events/';
+const eventUrl = new URL(eventPath, Astro.site).href;
+
+const dateText = (() => {
+  const parts = new Intl.DateTimeFormat('en-GB', {
+    weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata',
+  }).formatToParts(new Date(ev.data.startDateTime));
+  const p = (t: string) => parts.find((x) => x.type === t)?.value ?? '';
+  return `${p('weekday')}, ${p('day')} ${p('month')} ${p('year')}`;
+})();
+
+const b = le.badge;
+const post = b.post.replace('{page}', eventUrl);
+const config = {
+  logo: logo.src,
+  logoRatio: logo.width / logo.height,
+  kicker: b.kicker,
+  name: le.name,
+  edition: le.edition,
+  tagline: le.tagline,
+  chips: [dateText, le.timeText, 'Microsoft Teams'],
+  footer: b.footer,
+};
+const linkedin = `https://www.linkedin.com/feed/?shareActive=true&text=${encodeURIComponent(post)}`;
+const field = 'block w-full min-w-0 min-h-11 rounded-xl border border-line bg-surface px-4 py-2.5 text-base text-ink placeholder:text-muted focus:border-navy-600';
+const label = 'block font-semibold text-ink';
+const newTab = { target: '_blank', rel: 'noopener' };
+---
+
+<BaseLayout title={b.title} description={b.text} image="/images/events/learning-edge-3/preview-site.png" imageSize={[1200, 630]} noindex>
+  <div class="le3 le3-site" data-badge data-config={JSON.stringify(config)}>
+    <section class="le3-hero relative overflow-hidden text-white" aria-labelledby="badge-title">
+      <div aria-hidden="true" class="le3-glow pointer-events-none absolute inset-0"></div>
+      <div class="container-page relative py-12 sm:py-16">
+        <p class="text-[0.8rem] font-semibold uppercase tracking-[0.2em] text-white/80">{le.name} {le.edition}</p>
+        <h1 id="badge-title" class="le3-h2 mt-3 text-white">{b.title}</h1>
+        <p class="mt-4 max-w-2xl text-lg text-white/85">{b.text}</p>
+        <a href={eventPath} class="btn le3-btn-outline mt-7">Event details</a>
+      </div>
+    </section>
+
+    <section class="container-page grid gap-8 py-12 sm:py-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] lg:items-start">
+      <form class="card min-w-0 p-6 sm:p-8" data-badge-form novalidate>
+        <h2 class="le3-h3">Your details</h2>
+
+        <div class="mt-6">
+          <span class={label} id="badge-photo-label">Photo</span>
+          <div class="mt-2 flex flex-wrap items-center gap-3">
+            <label class="btn btn-ghost cursor-pointer">
+              <input type="file" accept="image/*" class="sr-only" data-badge-photo aria-labelledby="badge-photo-label" />
+              <span data-badge-photo-text>Choose a photo</span>
+            </label>
+            <button type="button" class="btn btn-ghost" data-badge-remove hidden>Remove photo</button>
+          </div>
+          <p class="mt-2 text-sm text-muted">A clear photo of your face works best. Without one, the badge shows your initials.</p>
+          <div class="mt-4 grid gap-3" data-badge-adjust hidden>
+            <label class="block text-sm font-semibold text-ink">Zoom
+              <input type="range" min="100" max="300" value="100" class="mt-1 block w-full" data-badge-zoom />
+            </label>
+            <label class="block text-sm font-semibold text-ink">Move left or right
+              <input type="range" min="-100" max="100" value="0" class="mt-1 block w-full" data-badge-x />
+            </label>
+            <label class="block text-sm font-semibold text-ink">Move up or down
+              <input type="range" min="-100" max="100" value="-30" class="mt-1 block w-full" data-badge-y />
+            </label>
+            <p class="text-sm text-muted">On a computer you can also drag the photo in the preview.</p>
+          </div>
+        </div>
+
+        <div class="mt-6">
+          <label for="badge-name" class={label}>Your name</label>
+          <input id="badge-name" class:list={[field, 'mt-2']} maxlength="40" autocomplete="name" data-badge-name />
+        </div>
+        <div class="mt-5">
+          <label for="badge-role" class={label}>Your role</label>
+          <input id="badge-role" class:list={[field, 'mt-2']} maxlength="60" placeholder="For example: Grade 4 teacher" autocomplete="organization-title" data-badge-role />
+        </div>
+        <div class="mt-5">
+          <label for="badge-school" class={label}>School</label>
+          <input id="badge-school" class:list={[field, 'mt-2']} maxlength="70" autocomplete="organization" data-badge-school />
+        </div>
+
+        <p class="mt-6 rounded-xl bg-navy-50 px-4 py-3 text-sm text-ink">{b.privacy}</p>
+      </form>
+
+      <div class="min-w-0">
+        <h2 class="le3-h3">Your badge</h2>
+        <canvas width="1080" height="1080" class="mt-4 block aspect-square w-full rounded-2xl shadow-xl" role="img" aria-label="Preview of your badge" data-badge-canvas></canvas>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <button type="button" class="btn btn-accent" data-badge-download>Download badge</button>
+          <button type="button" class="btn btn-ghost" data-badge-share hidden>Share badge</button>
+        </div>
+        <p class="mt-3 min-h-6 text-sm text-muted" role="status" aria-live="polite" data-badge-status></p>
+      </div>
+    </section>
+
+    <section class="le3-band py-12 sm:py-16" aria-labelledby="badge-post">
+      <div class="container-page max-w-3xl">
+        <h2 id="badge-post" class="le3-h2">Share it on LinkedIn</h2>
+        <ol class="mt-5 list-decimal space-y-2 pl-6 text-lg text-ink">
+          <li>Download your badge.</li>
+          <li>Copy the post text below.</li>
+          <li>Open LinkedIn, start a post, add your badge picture and paste the text.</li>
+        </ol>
+        <label for="badge-post-text" class="sr-only">Post text</label>
+        <textarea id="badge-post-text" readonly rows="6" class:list={[field, 'mt-6 resize-y leading-relaxed']} data-badge-post>{post}</textarea>
+        <div class="mt-4 flex flex-wrap gap-3">
+          <button type="button" class="btn btn-accent" data-badge-copy>Copy post text</button>
+          <a href={linkedin} {...newTab} class="btn btn-ghost">Open LinkedIn</a>
+        </div>
+        <p class="mt-3 min-h-6 text-sm text-muted" role="status" aria-live="polite" data-badge-copy-status></p>
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<script>
+  // Draws the badge on a 1080 x 1080 canvas. Nothing leaves the browser.
+  type Config = {
+    logo: string; logoRatio: number; kicker: string; name: string; edition: string;
+    tagline: string; chips: string[]; footer: string;
+  };
+  const W = 1080;
+  const SANS = '"Inter Variable", "Segoe UI", system-ui, sans-serif';
+  const SERIF = '"Source Serif 4 Variable", Georgia, serif';
+
+  function rr(ctx: CanvasRenderingContext2D, x: number, y: number, w: number, h: number, r: number) {
+    ctx.beginPath();
+    ctx.roundRect(x, y, w, h, r);
+  }
+
+  // Splits text into at most `max` lines that fit `width`; the last line gets "…" if text is left over.
+  function wrap(ctx: CanvasRenderingContext2D, text: string, width: number, max: number): string[] {
+    const words = text.trim().split(/\s+/).filter(Boolean);
+    const lines: string[] = [];
+    let line = '';
+    for (let i = 0; i < words.length; i++) {
+      const test = line ? `${line} ${words[i]}` : words[i];
+      if (ctx.measureText(test).width <= width || !line) {
+        line = test;
+      } else {
+        lines.push(line);
+        line = words[i];
+        if (lines.length === max) { line = ''; lines[max - 1] = ellipsis(ctx, `${lines[max - 1]} ${words.slice(i).join(' ')}`, width); break; }
+      }
+    }
+    if (line) lines.push(line);
+    return lines.map((l) => (ctx.measureText(l).width > width ? ellipsis(ctx, l, width) : l));
+  }
+  function ellipsis(ctx: CanvasRenderingContext2D, text: string, width: number) {
+    let t = text;
+    while (t.length > 1 && ctx.measureText(`${t}…`).width > width) t = t.slice(0, -1);
+    return t === text ? t : `${t.trimEnd()}…`;
+  }
+  function initials(name: string) {
+    const parts = name.trim().split(/\s+/).filter((w) => /\p{L}/u.test(w) && !/^(dr|mr|mrs|ms|prof)\.?$/i.test(w));
+    return (parts.slice(0, 2).map((w) => w[0]).join('') || '').toUpperCase();
+  }
+  function slug(s: string) {
+    return s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) || 'attendee';
+  }
+
+  function setup(root: HTMLElement) {
+    if (root.dataset.ready) return;
+    root.dataset.ready = '1';
+    const cfg = JSON.parse(root.dataset.config!) as Config;
+    const $ = <T extends Element>(s: string) => root.querySelector<T>(s)!;
+    const canvas = $<HTMLCanvasElement>('[data-badge-canvas]');
+    const ctx = canvas.getContext('2d')!;
+    const nameIn = $<HTMLInputElement>('[data-badge-name]');
+    const roleIn = $<HTMLInputElement>('[data-badge-role]');
+    const schoolIn = $<HTMLInputElement>('[data-badge-school]');
+    const photoIn = $<HTMLInputElement>('[data-badge-photo]');
+    const photoText = $<HTMLElement>('[data-badge-photo-text]');
+    const removeBtn = $<HTMLButtonElement>('[data-badge-remove]');
+    const adjust = $<HTMLElement>('[data-badge-adjust]');
+    const zoomIn = $<HTMLInputElement>('[data-badge-zoom]');
+    const xIn = $<HTMLInputElement>('[data-badge-x]');
+    const yIn = $<HTMLInputElement>('[data-badge-y]');
+    const status = $<HTMLElement>('[data-badge-status]');
+    const shareBtn = $<HTMLButtonElement>('[data-badge-share]');
+
+    let photo: HTMLCanvasElement | null = null;
+    const logo = new Image();
+    logo.src = cfg.logo;
+
+    // The photo circle, in canvas pixels (used for drawing and for dragging).
+    const C = { x: 242, y: 825, r: 130 };
+
+    function draw() {
+      ctx.clearRect(0, 0, W, W);
+      // Background: the site's dark navy with orange and green glows (as on the event page).
+      const bg = ctx.createLinearGradient(0, 0, W, W);
+      bg.addColorStop(0, '#071a26'); bg.addColorStop(0.45, '#0b2536'); bg.addColorStop(1, '#113a50');
+      ctx.fillStyle = bg; ctx.fillRect(0, 0, W, W);
+      for (const [x, y, r, c, a] of [[W, 0, 680, '220, 110, 50', 0.34], [0, W, 600, '168, 206, 87', 0.26]] as const) {
+        const g = ctx.createRadialGradient(x, y, 0, x, y, r);
+        g.addColorStop(0, `rgba(${c}, ${a})`); g.addColorStop(1, `rgba(${c}, 0)`);
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, W);
+      }
+
+      // Logo on a white card.
+      const lh = 80, lw = lh * cfg.logoRatio;
+      ctx.fillStyle = '#ffffff'; rr(ctx, 72, 72, lw + 56, lh + 44, 24); ctx.fill();
+      if (logo.complete && logo.naturalWidth) ctx.drawImage(logo, 100, 94, lw, lh);
+
+      // "I'm attending" and the event name, with "3.0" in the orange-to-green gradient.
+      ctx.textBaseline = 'alphabetic';
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.82)';
+      ctx.font = `600 30px ${SANS}`;
+      if ('letterSpacing' in ctx) (ctx as CanvasRenderingContext2D & { letterSpacing: string }).letterSpacing = '5px';
+      ctx.fillText(cfg.kicker.toUpperCase(), 72, 262);
+      if ('letterSpacing' in ctx) (ctx as CanvasRenderingContext2D & { letterSpacing: string }).letterSpacing = '0px';
+
+      let size = 100;
+      const first = `${cfg.name} `;
+      do {
+        ctx.font = `700 ${size}px ${SERIF}`;
+        if (ctx.measureText(first + cfg.edition).width <= W - 144) break;
+        size -= 2;
+      } while (size > 48);
+      ctx.fillStyle = '#ffffff';
+      ctx.fillText(first, 72, 360);
+      const ex = 72 + ctx.measureText(first).width;
+      const ew = ctx.measureText(cfg.edition).width;
+      const eg = ctx.createLinearGradient(ex, 0, ex + ew, 0);
+      eg.addColorStop(0, '#f3a072'); eg.addColorStop(1, '#a8ce57');
+      ctx.fillStyle = eg; ctx.fillText(cfg.edition, ex, 360);
+
+      // Tagline ribbon, slightly tilted like the event page.
+      ctx.font = `700 40px ${SERIF}`;
+      const tw = Math.min(ctx.measureText(cfg.tagline).width, W - 144 - 48);
+      ctx.save();
+      ctx.translate(72, 400);
+      ctx.rotate((-1.2 * Math.PI) / 180);
+      const rg = ctx.createLinearGradient(0, 0, tw + 48, 0);
+      rg.addColorStop(0, '#b4531c'); rg.addColorStop(1, '#b4531c');
+      ctx.fillStyle = rg; rr(ctx, 0, 0, tw + 48, 68, 6); ctx.fill();
+      ctx.fillStyle = '#ffffff'; ctx.fillText(cfg.tagline, 24, 47, tw);
+      ctx.restore();
+
+      // Date, time and place chips (they wrap to a second row if needed).
+      ctx.font = `600 28px ${SANS}`;
+      let cx = 72, cy = 510;
+      for (const chip of cfg.chips) {
+        const w = ctx.measureText(chip).width + 44;
+        if (cx + w > W - 72 && cx > 72) { cx = 72; cy += 66; }
+        rr(ctx, cx, cy, w, 54, 14);
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.08)'; ctx.fill();
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.4)'; ctx.lineWidth = 2; ctx.stroke();
+        ctx.fillStyle = '#ffffff'; ctx.fillText(chip, cx + 22, cy + 37);
+        cx += w + 14;
+      }
+
+      // The attendee card.
+      const cardY = Math.max(660, cy + 54 + 40);
+      const cardH = 990 - cardY;
+      C.y = cardY + cardH / 2;
+      ctx.fillStyle = '#ffffff'; rr(ctx, 72, cardY, W - 144, cardH, 36); ctx.fill();
+
+      // Photo (or initials) in a gradient ring.
+      const ring = ctx.createLinearGradient(C.x - C.r, C.y - C.r, C.x + C.r, C.y + C.r);
+      ring.addColorStop(0, '#a8ce57'); ring.addColorStop(1, '#f3a072');
+      ctx.fillStyle = ring; ctx.beginPath(); ctx.arc(C.x, C.y, C.r + 9, 0, Math.PI * 2); ctx.fill();
+      ctx.save();
+      ctx.beginPath(); ctx.arc(C.x, C.y, C.r, 0, Math.PI * 2); ctx.clip();
+      if (photo) {
+        const d = C.r * 2;
+        const s = Math.max(d / photo.width, d / photo.height) * (Number(zoomIn.value) / 100);
+        const dw = photo.width * s, dh = photo.height * s;
+        const ox = (dw - d) / 2, oy = (dh - d) / 2;
+        ctx.drawImage(photo, C.x - dw / 2 - (Number(xIn.value) / 100) * ox, C.y - dh / 2 - (Number(yIn.value) / 100) * oy, dw, dh);
+      } else {
+        ctx.fillStyle = ring; ctx.fillRect(C.x - C.r, C.y - C.r, C.r * 2, C.r * 2);
+        const ini = initials(nameIn.value);
+        ctx.fillStyle = '#071a26'; ctx.textAlign = 'center';
+        if (ini) { ctx.font = `700 112px ${SERIF}`; ctx.fillText(ini, C.x, C.y + 39); }
+        else { ctx.font = `600 34px ${SANS}`; ctx.fillText('Your photo', C.x, C.y + 12); }
+        ctx.textAlign = 'left';
+      }
+      ctx.restore();
+
+      // Name, role and school, centred beside the photo.
+      const tx = C.x + C.r + 48, tW = W - 72 - 40 - tx;
+      const name = nameIn.value.trim(), role = roleIn.value.trim(), school = schoolIn.value.trim();
+      const blocks: { lines: string[]; font: string; color: string; lh: number }[] = [];
+      let ns = 56;
+      let nameLines: string[] = [];
+      do {
+        ctx.font = `700 ${ns}px ${SERIF}`;
+        nameLines = wrap(ctx, name || 'Your name', tW, 2);
+        if (nameLines.length === 1 || ns <= 44) break;
+        ns -= 4;
+      } while (true);
+      blocks.push({ lines: nameLines, font: `700 ${ns}px ${SERIF}`, color: name ? '#0b2536' : '#a3b1bd', lh: ns * 1.12 });
+      ctx.font = `600 32px ${SANS}`;
+      blocks.push({ lines: wrap(ctx, role || 'Your role', tW, 2), font: `600 32px ${SANS}`, color: role ? '#a9481a' : '#b8c3cc', lh: 40 });
+      ctx.font = `400 30px ${SANS}`;
+      blocks.push({ lines: wrap(ctx, school || 'Your school', tW, 2), font: `400 30px ${SANS}`, color: school ? '#4a5867' : '#b8c3cc', lh: 38 });
+      const gap = 12;
+      const total = blocks.reduce((t, bl) => t + bl.lines.length * bl.lh, 0) + gap * (blocks.length - 1);
+      let y = C.y - total / 2;
+      for (const bl of blocks) {
+        ctx.font = bl.font; ctx.fillStyle = bl.color;
+        for (const l of bl.lines) { ctx.fillText(l, tx, y + bl.lh * 0.8); y += bl.lh; }
+        y += gap;
+      }
+
+      // Footer line.
+      ctx.font = `600 26px ${SANS}`;
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.82)';
+      ctx.fillText(cfg.footer, 72, 1042);
+    }
+
+    let queued = false;
+    const redraw = () => {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(() => { queued = false; draw(); });
+    };
+    [nameIn, roleIn, schoolIn, zoomIn, xIn, yIn].forEach((el) => el.addEventListener('input', redraw));
+    logo.addEventListener('load', redraw);
+
+    // Load the photo, scaled down so drawing stays quick. It never leaves the browser.
+    photoIn.addEventListener('change', () => {
+      const file = photoIn.files?.[0];
+      if (!file) return;
+      const url = URL.createObjectURL(file);
+      const img = new Image();
+      img.onload = () => {
+        const max = 1200, s = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight));
+        const c = document.createElement('canvas');
+        c.width = Math.round(img.naturalWidth * s); c.height = Math.round(img.naturalHeight * s);
+        c.getContext('2d')!.drawImage(img, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        photo = c;
+        zoomIn.value = '100'; xIn.value = '0'; yIn.value = '-30';
+        adjust.hidden = false; removeBtn.hidden = false; photoText.textContent = 'Change photo';
+        status.textContent = '';
+        redraw();
+      };
+      img.onerror = () => {
+        URL.revokeObjectURL(url);
+        status.textContent = 'That photo could not be opened. Try a JPG or PNG photo.';
+      };
+      img.src = url;
+    });
+    removeBtn.addEventListener('click', () => {
+      photo = null; photoIn.value = '';
+      adjust.hidden = true; removeBtn.hidden = true; photoText.textContent = 'Choose a photo';
+      redraw();
+    });
+
+    // Drag the photo with a mouse (on phones, the sliders move it so the page still scrolls).
+    let drag: { x: number; y: number } | null = null;
+    const toCanvas = (e: PointerEvent) => {
+      const r = canvas.getBoundingClientRect();
+      return { x: ((e.clientX - r.left) / r.width) * W, y: ((e.clientY - r.top) / r.height) * W };
+    };
+    canvas.addEventListener('pointerdown', (e) => {
+      if (!photo || e.pointerType !== 'mouse') return;
+      const p = toCanvas(e);
+      if (Math.hypot(p.x - C.x, p.y - C.y) > C.r) return;
+      drag = p; canvas.setPointerCapture(e.pointerId); canvas.style.cursor = 'grabbing';
+    });
+    canvas.addEventListener('pointermove', (e) => {
+      if (!photo) return;
+      const p = toCanvas(e);
+      if (!drag) { canvas.style.cursor = Math.hypot(p.x - C.x, p.y - C.y) <= C.r ? 'grab' : ''; return; }
+      const d = C.r * 2;
+      const s = Math.max(d / photo.width, d / photo.height) * (Number(zoomIn.value) / 100);
+      const ox = (photo.width * s - d) / 2, oy = (photo.height * s - d) / 2;
+      const clamp = (v: number) => String(Math.max(-100, Math.min(100, Math.round(v))));
+      if (ox > 0) xIn.value = clamp(Number(xIn.value) - ((p.x - drag.x) / ox) * 100);
+      if (oy > 0) yIn.value = clamp(Number(yIn.value) - ((p.y - drag.y) / oy) * 100);
+      drag = p; redraw();
+    });
+    const endDrag = () => { drag = null; canvas.style.cursor = ''; };
+    canvas.addEventListener('pointerup', endDrag);
+    canvas.addEventListener('pointercancel', endDrag);
+
+    // Download and share.
+    const badgeFile = () => new Promise<File | null>((resolve) => {
+      draw();
+      canvas.toBlob((blob) => resolve(blob ? new File([blob], `learning-edge-3-badge-${slug(nameIn.value)}.png`, { type: 'image/png' }) : null), 'image/png');
+    });
+    const ready = () => {
+      if (nameIn.value.trim()) return true;
+      status.textContent = 'Add your name first.';
+      nameIn.focus();
+      return false;
+    };
+    $<HTMLButtonElement>('[data-badge-download]').addEventListener('click', async () => {
+      if (!ready()) return;
+      const file = await badgeFile();
+      if (!file) { status.textContent = 'The badge could not be made. Please try again.'; return; }
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(file); a.download = file.name;
+      document.body.append(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+      status.textContent = 'Your badge is downloaded. Look in your Downloads folder or Photos.';
+    });
+    const probe = new File([new Blob(['x'], { type: 'image/png' })], 'badge.png', { type: 'image/png' });
+    if (navigator.canShare && navigator.canShare({ files: [probe] })) {
+      shareBtn.hidden = false;
+      shareBtn.addEventListener('click', async () => {
+        if (!ready()) return;
+        const file = await badgeFile();
+        if (!file) return;
+        const text = root.querySelector<HTMLTextAreaElement>('[data-badge-post]')!.value;
+        navigator.share({ files: [file], text }).catch(() => {});
+      });
+    }
+
+    // Copy the LinkedIn post text.
+    const postBox = $<HTMLTextAreaElement>('[data-badge-post]');
+    const copyStatus = $<HTMLElement>('[data-badge-copy-status]');
+    const fit = () => { postBox.style.height = 'auto'; postBox.style.height = `${postBox.scrollHeight + 4}px`; };
+    fit();
+    window.addEventListener('resize', fit);
+    $<HTMLButtonElement>('[data-badge-copy]').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(postBox.value);
+      } catch {
+        postBox.select();
+        document.execCommand('copy');
+      }
+      copyStatus.textContent = 'Copied. Paste it into your LinkedIn post.';
+    });
+
+    // Draw once the badge fonts are in (the canvas cannot wait for them on its own).
+    const fonts = ['400 30px "Inter Variable"', '600 30px "Inter Variable"', '700 60px "Source Serif 4 Variable"'];
+    Promise.all(fonts.map((f) => document.fonts.load(f, 'The Learning Edge 3.0'))).catch(() => {}).then(draw);
+    draw();
+  }
+
+  document.addEventListener('astro:page-load', () => {
+    document.querySelectorAll<HTMLElement>('[data-badge]').forEach(setup);
+  });
+</script>

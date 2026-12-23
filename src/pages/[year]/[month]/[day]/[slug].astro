@@ -66,22 +66,22 @@ const training = pick
         <a href="/blog/" class="eyebrow -my-3 inline-flex min-h-11 items-center hover:underline">The Learning Loop</a>
         <h1 class="mt-4 text-[2.1rem] leading-tight sm:text-5xl">{title}</h1>
         <div class="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-[0.95rem]">
-          <p class="flex items-center gap-3">
-            <span>
-              <span class="font-semibold text-navy-900">{author}</span>{authorRole && <span class="text-muted">, {authorRole}</span>}
-            </span>
+          <p class="flex items-start gap-2.5">
             {
               authorPhoto && (
                 <img
                   src={authorPhoto}
                   alt={author}
-                  width="48"
-                  height="48"
+                  width="32"
+                  height="32"
                   loading="eager"
-                  class="h-12 w-12 shrink-0 rounded-full object-cover object-top ring-2 ring-surface shadow-md shadow-navy-900/15"
+                  class="mt-[-0.1rem] h-8 w-8 shrink-0 rounded-full object-cover object-top ring-1 ring-line"
                 />
               )
             }
+            <span>
+              <span class="font-semibold text-navy-900">{author}</span>{authorRole && <span class="text-muted">, {authorRole}</span>}
+            </span>
           </p>
           <p class="text-muted">
             <time datetime={post.data.date.toISOString().slice(0, 10)}>{postDate(post)}</time> · {readingMinutes(post)} min read
@@ -143,7 +143,7 @@ const training = pick
 
   {
     related.length > 0 && (
-      <section class="container-page pb-4" aria-labelledby="related-h" data-pagefind-ignore>
+      <section class="container-page pb-16 sm:pb-20" aria-labelledby="related-h" data-pagefind-ignore>
         <h2 id="related-h" class="text-3xl">
           Related posts
         </h2>

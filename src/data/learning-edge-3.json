@@ -1,5 +1,5 @@
 {
-  "_note": "Text for The Learning Edge 3.0 pages (/events/learning-edge-3/ and the hidden /learningedgealternate/). Date, time, mode and the registration link live in src/content/events/2027-01-23-learning-edge-3.md. Speaker photo: put a square WebP in public/images/events/learning-edge-3/ and give its path in \"photo\" (empty = initials).",
+  "_note": "Text for The Learning Edge 3.0 pages (/events/learning-edge-3/, the hidden /learningedgealternate/ and the hidden badge page /learningedgebadge/). Date, time, mode and the registration link live in src/content/events/2027-01-23-learning-edge-3.md. Speaker photo: put a square WebP in public/images/events/learning-edge-3/ and give its path in \"photo\" (empty = initials).",
   "eyebrow": "TIPS Learning and Research Institute presents",
   "name": "The Learning Edge",
   "edition": "3.0",
@@ -13,9 +13,18 @@
     "title": "We learn in the company of people.",
     "text": "Learning is a social process. Join teachers, school leaders and education thinkers for one day of perspectives, stories and practical examples you can take back to school.",
     "points": [
-      { "title": "Perspectives", "text": "Hear how different generations in school see work, feedback and growth." },
-      { "title": "Stories", "text": "Learn from educators working on literacy and teacher well-being." },
-      { "title": "Practice", "text": "Take away steps on personal branding and safe use of AI." }
+      {
+        "title": "Perspectives",
+        "text": "Hear how different generations in school see work, feedback and growth."
+      },
+      {
+        "title": "Stories",
+        "text": "Learn from educators working on literacy and teacher well-being."
+      },
+      {
+        "title": "Practice",
+        "text": "Take away steps on personal branding and safe use of AI."
+      }
     ]
   },
   "panel": {
@@ -23,10 +32,29 @@
     "title": "Gen Z Teachers, Millennial Leaders: who needs to change, and how?",
     "text": "A frank conversation on feedback, communication, commitment and career growth across generations, and what each side can do differently.",
     "people": [
-      { "team": "shivkumar-chinnusamy", "initials": "SC", "photo": "" },
-      { "name": "Ms. Sunanda K", "role": "Principal, Casagrande School", "initials": "SK", "photo": "" },
-      { "name": "Ms. Malava Deshpande", "role": "HR, International Schools", "initials": "MD", "photo": "" },
-      { "name": "Gen Z teacher", "role": "To be announced", "initials": "Z", "photo": "" }
+      {
+        "team": "shivkumar-chinnusamy",
+        "initials": "SC",
+        "photo": ""
+      },
+      {
+        "name": "Ms. Sunanda K",
+        "role": "Principal, Casagrande School",
+        "initials": "SK",
+        "photo": ""
+      },
+      {
+        "name": "Ms. Malava Deshpande",
+        "role": "HR, International Schools",
+        "initials": "MD",
+        "photo": ""
+      },
+      {
+        "name": "Gen Z teacher",
+        "role": "To be announced",
+        "initials": "Z",
+        "photo": ""
+      }
     ]
   },
   "talks": {
@@ -76,23 +104,66 @@
     ]
   },
   "schedule": [
-    { "time": "9:30 – 10:45 am", "what": "Panel discussion" },
-    { "time": "11:15 am – 12:15 pm", "what": "Webinars" },
-    { "time": "1:30 – 2:30 pm", "what": "Edu Talks" }
+    {
+      "time": "9:30 – 10:45 am",
+      "what": "Panel discussion"
+    },
+    {
+      "time": "11:15 am – 12:15 pm",
+      "what": "Webinars"
+    },
+    {
+      "time": "1:30 – 2:30 pm",
+      "what": "Edu Talks"
+    }
   ],
   "faq": [
-    { "q": "Who can attend?", "a": "Teachers, school leaders and anyone working in education." },
-    { "q": "Is there a fee?", "a": "No. The conference is free." },
-    { "q": "How do I join?", "a": "The conference is live on Microsoft Teams. Register to receive the joining details." }
+    {
+      "q": "Who can attend?",
+      "a": "Teachers, school leaders and anyone working in education."
+    },
+    {
+      "q": "Is there a fee?",
+      "a": "No. The conference is free."
+    },
+    {
+      "q": "How do I join?",
+      "a": "The conference is live on Microsoft Teams. Register to receive the joining details."
+    }
   ],
   "register": {
     "title": "Save your seat",
     "text": "Registration is open. Register free and we will send you the joining details."
   },
   "explore": [
-    { "title": "About TLRI", "text": "Who we are and what we work on.", "href": "/about/" },
-    { "title": "Training", "text": "Professional learning for teachers and leaders.", "href": "/training/" },
-    { "title": "Resources", "text": "Articles, research and classroom ideas.", "href": "/resources/" },
-    { "title": "Past editions", "text": "Highlights from earlier Learning Edge events.", "href": "/training/learning-edge/" }
-  ]
+    {
+      "title": "About TLRI",
+      "text": "Who we are and what we work on.",
+      "href": "/about/"
+    },
+    {
+      "title": "Training",
+      "text": "Professional learning for teachers and leaders.",
+      "href": "/training/"
+    },
+    {
+      "title": "Resources",
+      "text": "Articles, research and classroom ideas.",
+      "href": "/resources/"
+    },
+    {
+      "title": "Past editions",
+      "text": "Highlights from earlier Learning Edge events.",
+      "href": "/training/learning-edge/"
+    }
+  ],
+  "badge": {
+    "_note": "Text for the badge page /learningedgebadge/ (hidden; the link goes out in the registration email). {page} in post is filled in with the event page address.",
+    "title": "Make your Learning Edge 3.0 badge",
+    "text": "Add your photo, name, role and school. Download your badge and share it on LinkedIn or WhatsApp, so your colleagues know you are attending.",
+    "privacy": "Your photo and details stay on your device. Nothing you add here is uploaded or saved.",
+    "kicker": "I'm attending",
+    "footer": "Free and online · www.tlriindia.com",
+    "post": "I'm attending The Learning Edge 3.0, a free online conference by TIPS Learning and Research Institute (TLRI), on Saturday, 23 January 2027.\n\nThe theme is Sharpen Your Edge: Teach Forward. Join me: {page}\n\n#TheLearningEdge #TLRI #Teachers #TeacherDevelopment"
+  }
 }

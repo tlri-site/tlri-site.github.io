@@ -12,7 +12,7 @@ const fold = (line: string) => line.match(/.{1,73}/g)!.join('\r\n ');
 export async function GET(context: APIContext) {
   const ev = await getEntry('events', '2027-01-23-learning-edge-3');
   if (!ev?.data.endDateTime) throw new Error('learning-edge-3.ics: the event file needs startDateTime and endDateTime.');
-  const page = new URL('/events/learning-edge-3/', context.site).href;
+  const page = new URL(ev.data.page ?? '/events/', context.site).href;
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
